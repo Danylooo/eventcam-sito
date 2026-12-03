@@ -285,17 +285,45 @@ h2{font-weight:800;font-size:clamp(32px,2.6vw + 18px,56px);line-height:1.06;lett
 .prezzo .fine a{color:var(--accent);display:inline-block;margin-top:2px;padding-block:11px}
 .nota{text-align:center;margin-top:20px}
 /* ---------- domande ---------- */
+#domande{--rise:10px;--stagger:45ms}
 .faqs{max-width:760px;margin-inline:auto;border-top:1px solid var(--line)}
 details.faq{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding-block:18px;font:600 18px/1.35 var(--f-sans)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding-block:18px;font:600 18px/1.35 var(--f-sans);text-wrap:balance;-webkit-tap-highlight-color:transparent}
 summary::-webkit-details-marker{display:none}
-summary .ico{color:var(--text-faint);transition:rotate 260ms var(--ease-out)}
-details[open]>summary .ico{rotate:180deg}
-details.faq p{padding:0 40px 24px 0;color:var(--text-dim);line-height:1.6}
-@supports selector(::details-content){details::details-content{block-size:0;overflow:clip;transition:block-size 260ms var(--ease-out),content-visibility 260ms allow-discrete}details[open]::details-content{block-size:auto}}
+summary .ico{width:32px;height:32px;margin-block:-6px;padding:6px;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 24%,transparent);color:var(--text-dim)}
+details[open]>summary .ico{rotate:180deg;background:var(--accent-soft);box-shadow:none;color:var(--accent)}
+summary:active .ico{background:var(--accent-soft);color:var(--accent)}
+details.faq p{max-width:28em;padding:0 8px 22px 0;color:var(--text-dim);line-height:1.6;text-wrap:pretty}
+@supports selector(::details-content){details::details-content{block-size:0;overflow:clip;opacity:0}details[open]::details-content{block-size:auto;opacity:1}}
+@media (prefers-reduced-motion:no-preference){
+ summary{transition:color var(--t-ui)}
+ summary .ico{transition:rotate 320ms var(--ease-out),color var(--t-ui),background-color var(--t-ui)}
+ @supports selector(::details-content){
+  details::details-content{transition:block-size 220ms var(--ease-io),opacity 140ms linear,content-visibility 220ms allow-discrete}
+  details[open]::details-content{transition:block-size 320ms var(--ease-out),opacity 240ms linear 60ms,content-visibility 320ms allow-discrete}
+ }
+}
 details.spec{max-width:760px;margin:48px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:0 24px}
 details.spec summary{font-size:16px}
+@media (min-width:600px){details.faq p{padding:0 0 26px}}
+@media (min-width:600px) and (max-width:959px){#domande .faqs,#domande details.spec{max-width:620px}}
+@media (min-width:960px){
+ #domande>.wrap{display:grid;grid-template-columns:5fr 7fr;column-gap:24px;align-items:start}
+ #domande>.wrap>*{min-width:0}
+ #domande .head{grid-column:1;grid-row:1/span 2;position:sticky;top:68px;align-self:start;margin:0;max-width:none;padding:28px clamp(24px,3vw,56px) 0 0;text-align:left}
+ #domande .head .eyebrow{justify-content:flex-start}
+ #domande .head h2{margin-inline:0;font-size:clamp(36px,1.6vw + 22px,50px);max-width:12ch}
+ #domande .faqs{grid-column:2;grid-row:1;max-width:none;margin-inline:0}
+ #domande details.spec{grid-column:2;grid-row:2;max-width:none;margin:48px 0 0}
+ #domande .faq>summary{min-height:72px;padding-block:22px;gap:24px}
+}
+@media (hover:hover) and (pointer:fine){
+ #domande summary:hover{color:var(--accent-ink)}
+ #domande summary:hover .ico{color:var(--accent)}
+}
 .spec dl{margin:0;padding-bottom:16px}
+.spec dd{text-wrap:pretty}
+.spec dd a{display:inline-block;padding-block:12px;margin-block:-12px}
 .spec dl div{display:grid;gap:4px;padding-block:14px;border-top:1px solid var(--line)}
 @media (min-width:600px){.spec dl div{grid-template-columns:150px 1fr;gap:24px}}
 .spec dt{font:500 12.5px/1.6 var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--text-faint)}
@@ -839,7 +867,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <dl>
     <div id="requisiti"><dt>Dispositivi</dt><dd>iPhone con iOS 17 o successivo, iPad con iPadOS 17 o successivo, Android 8 o successivo.</dd></div>
     <div><dt>Fotocamera</dt><dd>Foto JPEG o HEIF (iPhone); 4:3, 16:9, 4:5; video fino a 4K a 120 fps dove disponibile; zoom 0,5×–8×; due fotocamere sui telefoni che lo supportano; teleprompter con i tuoi testi, solo sullo schermo e non nel video.</dd></div>
-    <div><dt>Formati di uscita</dt><dd>Reel 9:16, 4:5, 16:9 · Vlog 16:9 o 9:16 · Discorso: intero e momenti migliori in 9:16, 4:5 o 16:9.</dd></div>
+    <div><dt>Formati di uscita</dt><dd><span class="nw">Reel 9:16, 4:5, 16:9 ·</span> <span class="nw">Vlog 16:9 o 9:16 ·</span> Discorso: intero e momenti migliori in 9:16, 4:5 o 16:9.</dd></div>
     <div><dt>Sottotitoli</dt><dd>Riconoscimento sul telefono, traduzione in italiano, file .srt e capitoli.</dd></div>
     <div><dt>Importazione</dt><dd>Dal selettore di EventCam, che nasconde il già importato, con ricerca per luogo, mese e anno e scelta strisciando; tre alla volta, con ripresa automatica e doppioni identici saltati.</dd></div>
     <div><dt>Persone</dt><dd>Volti trovati e riconosciuti sul telefono, con gli stessi modelli su iPhone e Android.</dd></div>
