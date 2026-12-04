@@ -117,7 +117,7 @@ h2{font-weight:800;font-size:clamp(32px,2.6vw + 18px,56px);line-height:1.06;lett
 .split>*,.blocchi>*{min-width:0}
 @media (min-width:960px){.split h2{font-size:clamp(36px,1.6vw + 22px,50px);max-width:16ch}.split{grid-template-columns:5fr 7fr;gap:24px}.split>.txt{padding-right:clamp(24px,3vw,56px)}.split.inv{grid-template-columns:7fr 5fr}.split.inv>.txt{order:2;padding:0 0 0 clamp(24px,3vw,56px)}}
 .ticks{margin-top:28px;display:grid;gap:12px}
-.ticks li{display:flex;gap:12px;font-size:15.5px;line-height:1.55;color:var(--text-dim)}
+.ticks li{display:flex;gap:12px;font-size:15.5px;line-height:1.55;color:var(--text-dim);text-wrap:pretty}
 .ticks .ico{color:var(--accent);margin-top:2px}
 /* ---------- pulsanti e badge ---------- */
 .btn{position:relative;display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:var(--r-s);background:#5238F2;color:#fff;font:600 15px/1 var(--f-sans);text-decoration:none;transition:background-color var(--t-ui)}
@@ -207,7 +207,7 @@ h2{font-weight:800;font-size:clamp(32px,2.6vw + 18px,56px);line-height:1.06;lett
 .tile{display:grid;align-content:start}
 .tile .ico{color:var(--accent);width:22px;height:22px;margin-bottom:12px}
 .tile h3{font:600 16px/1.3 var(--f-sans);letter-spacing:0;text-wrap:balance}
-.tile p{font-size:14px;line-height:1.5;color:var(--text-dim);margin-top:6px}
+.tile p{font-size:14px;line-height:1.5;color:var(--text-dim);margin-top:6px;text-wrap:pretty}
 @media (min-width:600px){.tile h3{font-size:17px}.tile p{font-size:15px}}
 /* ---------- bento ---------- */
 .bento{display:grid;gap:16px}
@@ -345,11 +345,11 @@ details.spec summary{font-size:16px}
 .piede .logo+p{margin-top:8px;color:var(--deep-dim)}
 .copy{margin-top:56px;padding-top:24px;border-top:1px solid var(--deep-line);color:var(--deep-faint);font-size:13.5px}
 /* ---------- barra in basso ---------- */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(13,11,32,.95);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--deep-line);color:var(--deep-text);padding:10px 0 calc(10px + env(safe-area-inset-bottom));translate:0 110%;visibility:hidden;transition:translate .3s var(--ease-io),visibility 0s .3s}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(13,11,32,.95);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-top:1px solid var(--deep-line);color:var(--deep-text);padding:8px 0 calc(8px + env(safe-area-inset-bottom));translate:0 110%;visibility:hidden;transition:translate .3s var(--ease-io),visibility 0s .3s}
 .barra.su{translate:0 0;visibility:visible;transition:translate .6s var(--ease-out),visibility 0s}
 .barra .wrap{display:flex;align-items:center;justify-content:center;gap:16px}
 .barra p{font-weight:600;font-size:15px;margin-right:auto;display:none}
-.barra .badge img{height:40px}.barra .badges{gap:10px}
+.barra .badge{padding-block:2px}.barra .badge img{height:40px}.barra .badges{gap:10px}
 @media (min-width:600px){.barra p{display:block}.barra .wrap{justify-content:space-between}}
 .con-barra .piede{padding-bottom:calc(40px + 72px + env(safe-area-inset-bottom))}
 /* su desktop basta il pulsante della testata */
@@ -693,7 +693,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <li class="tile"><svg class="ico"><use href="#i-shot"/></svg><h3>Foto e video con un tocco</h3><p>Un pulsante per la foto, uno per il video. E scatti anche mentre giri.</p></li>
    <li class="tile"><svg class="ico"><use href="#i-zoom"/></svg><h3>Zoom fino a&nbsp;8×</h3><p>Tutti gli obiettivi del tuo telefono, da uno all'altro senza sobbalzi, anche mentre registri.</p></li>
    <li class="tile"><svg class="ico"><use href="#i-4k"/></svg><h3>4K a&nbsp;120&nbsp;fps</h3><p>Fin dove arriva il telefono, per i rallenty. E pausa senza spezzare la ripresa.</p></li>
-   <li class="tile"><svg class="ico"><use href="#i-45"/></svg><h3>Già in 4:5</h3><p>Foto e video pronti per il feed, senza ritagliare dopo.</p></li>
+   <li class="tile"><svg class="ico"><use href="#i-45"/></svg><h3>Già in 4:5</h3><p>Foto e video pronti per il feed, senza ritagliare&nbsp;dopo.</p></li>
   </ul>
   <!-- TELEPROMPTER: uscirà con la versione 1.8.1 (NON è nella 1.8.0 inviata ad Apple): pubblicare questa parte solo quando la 1.8.1 è sugli store.
        "Segui la voce" (il testo che avanza mentre leggi) non è ancora pronto: non scriverlo finché non esce. -->
@@ -833,7 +833,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     <p class="h4" style="font-size:16px;font-family:var(--f-sans)">Cosa include</p>
     <ul class="ticks" style="margin-top:14px">
      <li><svg class="ico"><use href="#i-ok"/></svg>Eventi senza limiti, con fotocamera e importazione</li>
-     <li><svg class="ico"><use href="#i-ok"/></svg>Reel, vlog e discorsi che si montano da soli</li>
+     <li><svg class="ico"><use href="#i-ok"/></svg>Reel, vlog e discorsi che si montano da&nbsp;soli</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>Persone, doppioni ed esportazione ZIP</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>Tutte le novità che arrivano</li>
     </ul>
@@ -896,12 +896,12 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
 <footer class="deep piede">
  <div class="wrap">
   <div class="piede-g">
-   <div><a class="logo" href="#top"><img src="favicon.svg" width="28" height="28" alt="">EventCam</a><p>La fotocamera degli eventi.</p></div>
+   <div><a class="logo" href="#top"><img src="favicon.svg" width="28" height="28" alt="">EventCam</a><p>La fotocamera degli&nbsp;eventi.</p></div>
    <div><h2>Prodotto</h2><ul><li><a href="#come-funziona">Come funziona</a></li><li><a href="#monta">Monta</a></li><li><a href="#fotocamera">Fotocamera</a></li><li><a href="#archivio">Archivio</a></li><li><a href="#prezzo">Prezzo</a></li><li><a href="#domande">Domande</a></li></ul></div>
    <div><h2>Legale</h2><ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/condizioni.html">Condizioni d'uso</a></li><li><a href="/crediti.html">Crediti fotografici</a></li></ul></div>
    <div><h2>Supporto</h2><ul><li><a href="mailto:86andro@gmail.com">Scrivici</a></li><li><a href="#requisiti">Requisiti di sistema</a></li></ul></div>
   </div>
-  <p class="copy">© 2026 Lascia il Tuo Segno LLC. Tutti i diritti riservati.<br><span class="cred">Foto degli eventi da <a href="https://unsplash.com/">Unsplash</a> e <a href="https://www.pexels.com/">Pexels</a>, di Alexander Mass, Pedro Pulido, Céline Druguet, Fotógrafo Samuel Cruz, Tijs van Leur, Viktorya Sergeeva, Reiseuhu, Elisabeth Arnold e altri: <a href="/crediti.html">tutti i crediti</a>.</span></p>
+  <p class="copy">© 2026 Lascia il Tuo Segno LLC. Tutti i diritti riservati.<br><span class="cred">Foto degli eventi da <a href="https://unsplash.com/">Unsplash</a> e <a href="https://www.pexels.com/">Pexels</a>, di Alexander Mass, Pedro Pulido, Céline Druguet, Fotógrafo Samuel Cruz, Tijs van Leur, Viktorya Sergeeva, Reiseuhu, Elisabeth Arnold e altri: <a href="/crediti.html">tutti&nbsp;i&nbsp;crediti</a>.</span></p>
  </div>
 </footer>
 
