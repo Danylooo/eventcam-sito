@@ -137,7 +137,7 @@
     {
      "codice": "B5",
      "titolo": "Pausa, stop e riprese al sicuro",
-     "durata": 40,
+     "durata": 41,
      "parole": [
       "pausa",
       "stop",
@@ -147,8 +147,8 @@
       "app chiusa",
       "schermo acceso"
      ],
-     "ios": "ae4b7c73-b40c-4803-9752-2a817f28e7b6",
-     "android": "ae4b7c73-b40c-4803-9752-2a817f28e7b6"
+     "ios": "4f43cd52-cc04-4116-8069-f87210726958",
+     "android": "4f43cd52-cc04-4116-8069-f87210726958"
     },
     {
      "codice": "B6",
