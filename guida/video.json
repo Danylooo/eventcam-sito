@@ -206,7 +206,7 @@
     {
      "codice": "C2",
      "titolo": "Velocità, grandezza e posto del testo",
-     "durata": 75,
+     "durata": 71,
      "parole": [
       "velocità del testo",
       "scorrimento",
@@ -216,8 +216,8 @@
       "rallenta",
       "riparti"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "224842d7-e21c-43e2-bc2d-d0d1c2462839",
+     "android": "224842d7-e21c-43e2-bc2d-d0d1c2462839"
     },
     {
      "codice": "C3",
