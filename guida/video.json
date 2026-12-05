@@ -115,7 +115,7 @@
     {
      "codice": "B4",
      "titolo": "Impostazioni della fotocamera",
-     "durata": 90,
+     "durata": 62,
      "parole": [
       "impostazioni",
       "qualità",
@@ -128,7 +128,7 @@
       "formato file",
       "risoluzione"
      ],
-     "ios": "",
+     "ios": "15b49e2a-1208-4761-9c0e-56af41771184",
      "android": "",
      "piattaforme": [
       "ios"
