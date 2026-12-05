@@ -80,7 +80,7 @@
     {
      "codice": "B2",
      "titolo": "Zoom, obiettivi e messa a fuoco",
-     "durata": 60,
+     "durata": 40,
      "parole": [
       "zoom",
       "ingrandisci",
@@ -92,8 +92,8 @@
       "selfie",
       "fotocamera frontale"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "f8eb12ad-02c2-4639-86ab-699db30728ce",
+     "android": "f8eb12ad-02c2-4639-86ab-699db30728ce"
     },
     {
      "codice": "B3",
