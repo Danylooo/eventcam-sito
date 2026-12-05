@@ -836,7 +836,7 @@
     {
      "codice": "F15",
      "titolo": "Salvare, bozze e ricominciare",
-     "durata": 60,
+     "durata": 50,
      "parole": [
       "salva",
       "bozze",
@@ -846,8 +846,8 @@
       "progetto salvato",
       "riprendi"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "183b1631-f360-44c4-8f2b-ee86b9e2c951",
+     "android": "183b1631-f360-44c4-8f2b-ee86b9e2c951"
     }
    ]
   },
