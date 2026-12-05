@@ -339,7 +339,7 @@
     {
      "codice": "D5",
      "titolo": "Seleziona, condividi ed elimina",
-     "durata": 75,
+     "durata": 59,
      "parole": [
       "seleziona",
       "selezione multipla",
@@ -351,8 +351,8 @@
       "AirDrop",
       "WhatsApp"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "0d31e202-240e-438e-b159-1f4f6664315c",
+     "android": "0d31e202-240e-438e-b159-1f4f6664315c"
     },
     {
      "codice": "D6",
