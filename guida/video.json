@@ -805,7 +805,7 @@
     {
      "codice": "F13",
      "titolo": "Taglia i silenzi",
-     "durata": 60,
+     "durata": 47,
      "parole": [
       "silenzi",
       "pause",
@@ -815,8 +815,8 @@
       "velocizza",
       "respiri"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf",
+     "android": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf"
     },
     {
      "codice": "F14",
