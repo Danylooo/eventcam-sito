@@ -63,7 +63,7 @@
     {
      "codice": "B1",
      "titolo": "Foto e video: i due pulsanti di scatto",
-     "durata": 75,
+     "durata": 48,
      "parole": [
       "scatta",
       "foto",
@@ -74,8 +74,8 @@
       "scatto",
       "foto durante il video"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "a2cca1af-39ab-4980-9e66-c1b10396dbc2",
+     "android": "a2cca1af-39ab-4980-9e66-c1b10396dbc2"
     },
     {
      "codice": "B2",
