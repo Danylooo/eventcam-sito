@@ -191,7 +191,7 @@
     {
      "codice": "C1",
      "titolo": "Il teleprompter: scrivi, incolla e salva i testi",
-     "durata": 69,
+     "durata": 73,
      "parole": [
       "teleprompter",
       "gobbo",
@@ -200,8 +200,8 @@
       "script",
       "leggere in camera"
      ],
-     "ios": "d892f0a5-5cec-40c5-80ad-48811ad98df0",
-     "android": "d892f0a5-5cec-40c5-80ad-48811ad98df0"
+     "ios": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa",
+     "android": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa"
     },
     {
      "codice": "C2",
