@@ -522,7 +522,7 @@
     {
      "codice": "E8",
      "titolo": "Vlog con più brani",
-     "durata": 75,
+     "durata": 41,
      "parole": [
       "più brani",
       "più canzoni",
@@ -531,8 +531,8 @@
       "dissolvenza musica",
       "vlog lungo"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "0c648564-5cf9-4c32-9fd9-c45b8f179c40",
+     "android": "0c648564-5cf9-4c32-9fd9-c45b8f179c40"
     },
     {
      "codice": "E9",
