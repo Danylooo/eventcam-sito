@@ -626,7 +626,7 @@
     {
      "codice": "F2",
      "titolo": "Aggiungi e sostituisci riprese",
-     "durata": 75,
+     "durata": 73,
      "parole": [
       "aggiungi clip",
       "inserisci video",
@@ -635,8 +635,8 @@
       "altro evento",
       "galleria"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "ef7972fd-ab87-4ac0-847a-ef21c5762a64",
+     "android": "ef7972fd-ab87-4ac0-847a-ef21c5762a64"
     },
     {
      "codice": "F3",
