@@ -690,7 +690,7 @@
     {
      "codice": "F6",
      "titolo": "Il gancio nella sala",
-     "durata": 120,
+     "durata": 87,
      "parole": [
       "gancio",
       "hook",
@@ -699,8 +699,8 @@
       "gancio alternativo",
       "titolo iniziale"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "87d9e620-28f3-4e07-a4a9-7be77604526d",
+     "android": "87d9e620-28f3-4e07-a4a9-7be77604526d"
     },
     {
      "codice": "F7",
