@@ -874,7 +874,7 @@
     {
      "codice": "G2",
      "titolo": "Esporta un evento",
-     "durata": 75,
+     "durata": 31,
      "parole": [
       "esporta",
       "consegna",
@@ -885,8 +885,8 @@
       "invia tutto",
       "cliente"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "ff68811c-dae8-4884-affa-15baae33da6a",
+     "android": "ff68811c-dae8-4884-affa-15baae33da6a"
     },
     {
      "codice": "G3",
