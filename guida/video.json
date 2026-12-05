@@ -289,7 +289,7 @@
     {
      "codice": "D2",
      "titolo": "Raccolte: Tutto, Foto, Video, Uniti, Montaggi",
-     "durata": 60,
+     "durata": 29,
      "parole": [
       "raccolte",
       "filtri",
@@ -299,8 +299,8 @@
       "uniti",
       "album"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "0deb64a1-d3a7-46b5-bfd0-482cf4ca1877",
+     "android": "0deb64a1-d3a7-46b5-bfd0-482cf4ca1877"
     },
     {
      "codice": "D3",
