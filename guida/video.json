@@ -170,7 +170,7 @@
     {
      "codice": "B7",
      "titolo": "Cambiare disposizione mentre giri",
-     "durata": 75,
+     "durata": 64,
      "parole": [
       "cambia disposizione",
       "durante la ripresa",
@@ -179,8 +179,8 @@
       "video unito",
       "composto"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "1068d758-7f2b-4963-b7bf-513860c176c4",
+     "android": "1068d758-7f2b-4963-b7bf-513860c176c4"
     }
    ]
   },
