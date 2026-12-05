@@ -925,7 +925,7 @@
     {
      "codice": "G5",
      "titolo": "Lasciare una recensione e chiedere aiuto",
-     "durata": 60,
+     "durata": 34,
      "parole": [
       "aiuto",
       "supporto",
@@ -935,8 +935,8 @@
       "licenze",
       "recensione"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "34d05bb1-4c11-4b92-bf7b-62f2ffbc0900",
+     "android": "34d05bb1-4c11-4b92-bf7b-62f2ffbc0900"
     }
    ]
   }
