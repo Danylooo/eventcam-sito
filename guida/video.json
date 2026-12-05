@@ -473,7 +473,7 @@
     {
      "codice": "E5",
      "titolo": "«Scegli il montaggio»: due versioni",
-     "durata": 75,
+     "durata": 53,
      "parole": [
       "scegli il montaggio",
       "due versioni",
@@ -482,8 +482,8 @@
       "in ordine",
       "momento migliore"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f",
+     "android": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f"
     },
     {
      "codice": "E6",
