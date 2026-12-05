@@ -273,7 +273,7 @@
     {
      "codice": "D1",
      "titolo": "Importa dal rullino",
-     "durata": 46,
+     "durata": 50,
      "parole": [
       "importa",
       "rullino",
@@ -283,8 +283,8 @@
       "doppioni",
       "duplicati"
      ],
-     "ios": "8f3b0e8e-050e-45e6-bbeb-c2037c9c378b",
-     "android": "8f3b0e8e-050e-45e6-bbeb-c2037c9c378b"
+     "ios": "3e492814-0ae2-436f-9949-6c061b61172b",
+     "android": "3e492814-0ae2-436f-9949-6c061b61172b"
     },
     {
      "codice": "D2",
