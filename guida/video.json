@@ -1,944 +1,944 @@
 {
- "libreria": "832748",
- "capitoli": [
-  {
-   "codice": "A",
-   "titolo": "Per iniziare",
-   "video": [
+  "libreria": "832748",
+  "capitoli": [
     {
-     "codice": "A1",
-     "titolo": "EventCam in 2 minuti",
-     "durata": 93,
-     "parole": [
-      "panoramica",
-      "introduzione",
-      "come funziona",
-      "primi passi",
-      "tour",
-      "inizio"
-     ],
-     "ios": "e3966998-d59f-4243-ab3a-bd2ec1832342",
-     "android": "e3966998-d59f-4243-ab3a-bd2ec1832342"
+      "codice": "A",
+      "titolo": "Per iniziare",
+      "video": [
+        {
+          "codice": "A1",
+          "titolo": "EventCam in 2 minuti",
+          "durata": 93,
+          "parole": [
+            "panoramica",
+            "introduzione",
+            "come funziona",
+            "primi passi",
+            "tour",
+            "inizio"
+          ],
+          "ios": "e3966998-d59f-4243-ab3a-bd2ec1832342",
+          "android": "e3966998-d59f-4243-ab3a-bd2ec1832342"
+        },
+        {
+          "codice": "A2",
+          "titolo": "Crea, rinomina ed elimina un evento",
+          "durata": 49,
+          "parole": [
+            "nuovo evento",
+            "crea",
+            "cartella",
+            "rinomina",
+            "cambia nome",
+            "elimina evento",
+            "cancella",
+            "progetto"
+          ],
+          "ios": "115cb23a-e029-4a4d-9d36-b407db71e19b",
+          "android": "115cb23a-e029-4a4d-9d36-b407db71e19b"
+        },
+        {
+          "codice": "A3",
+          "titolo": "Prova gratuita, EventCam Pro e abbonamento",
+          "durata": 57,
+          "parole": [
+            "abbonamento",
+            "Pro",
+            "prova gratuita",
+            "prezzo",
+            "pagamento",
+            "ripristina acquisti",
+            "disdici",
+            "rinnovo"
+          ],
+          "ios": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c",
+          "android": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c"
+        }
+      ]
     },
     {
-     "codice": "A2",
-     "titolo": "Crea, rinomina ed elimina un evento",
-     "durata": 49,
-     "parole": [
-      "nuovo evento",
-      "crea",
-      "cartella",
-      "rinomina",
-      "cambia nome",
-      "elimina evento",
-      "cancella",
-      "progetto"
-     ],
-     "ios": "115cb23a-e029-4a4d-9d36-b407db71e19b",
-     "android": "115cb23a-e029-4a4d-9d36-b407db71e19b"
+      "codice": "B",
+      "titolo": "La fotocamera",
+      "video": [
+        {
+          "codice": "B1",
+          "titolo": "Foto e video: i due pulsanti di scatto",
+          "durata": 49,
+          "parole": [
+            "scatta",
+            "foto",
+            "video",
+            "registra",
+            "girare",
+            "pulsante rosso",
+            "scatto",
+            "foto durante il video"
+          ],
+          "ios": "64305606-6003-498f-8082-4865af13c3f8",
+          "android": "64305606-6003-498f-8082-4865af13c3f8"
+        },
+        {
+          "codice": "B2",
+          "titolo": "Zoom, obiettivi e messa a fuoco",
+          "durata": 41,
+          "parole": [
+            "zoom",
+            "ingrandisci",
+            "grandangolo",
+            "0",
+            "5",
+            "obiettivo",
+            "messa a fuoco",
+            "selfie",
+            "fotocamera frontale"
+          ],
+          "ios": "91d8a9d4-2911-4dcb-bc9d-763af145618c",
+          "android": "91d8a9d4-2911-4dcb-bc9d-763af145618c"
+        },
+        {
+          "codice": "B3",
+          "titolo": "Formato: 16:9, 4:3 e 4:5",
+          "durata": 46,
+          "parole": [
+            "formato",
+            "proporzioni",
+            "4:5",
+            "16:9",
+            "4:3",
+            "quadrato",
+            "feed Instagram",
+            "verticale"
+          ],
+          "ios": "3bb75cae-cd63-4fce-a287-f53aa4494984",
+          "android": "3bb75cae-cd63-4fce-a287-f53aa4494984"
+        },
+        {
+          "codice": "B4",
+          "titolo": "Impostazioni della fotocamera",
+          "durata": 62,
+          "parole": [
+            "impostazioni",
+            "qualità",
+            "4K",
+            "120 fps",
+            "fotogrammi",
+            "griglia",
+            "flash",
+            "HEIC",
+            "formato file",
+            "risoluzione"
+          ],
+          "ios": "15b49e2a-1208-4761-9c0e-56af41771184",
+          "android": "",
+          "piattaforme": [
+            "ios"
+          ]
+        },
+        {
+          "codice": "B5",
+          "titolo": "Pausa, stop e riprese al sicuro",
+          "durata": 41,
+          "parole": [
+            "pausa",
+            "stop",
+            "interrompi",
+            "recupero",
+            "ripresa persa",
+            "app chiusa",
+            "schermo acceso"
+          ],
+          "ios": "4f43cd52-cc04-4116-8069-f87210726958",
+          "android": "4f43cd52-cc04-4116-8069-f87210726958"
+        },
+        {
+          "codice": "B6",
+          "titolo": "Due fotocamere: Due file, Riquadro, Diviso",
+          "durata": 72,
+          "parole": [
+            "due fotocamere",
+            "doppia",
+            "selfie e posteriore",
+            "riquadro",
+            "picture in picture",
+            "schermo diviso",
+            "split",
+            "reaction"
+          ],
+          "ios": "e3c9f99c-339e-44c0-9119-eaccf6e48f36",
+          "android": "e3c9f99c-339e-44c0-9119-eaccf6e48f36"
+        },
+        {
+          "codice": "B7",
+          "titolo": "Cambiare disposizione mentre giri",
+          "durata": 64,
+          "parole": [
+            "cambia disposizione",
+            "durante la ripresa",
+            "scambia",
+            "passa a riquadro",
+            "video unito",
+            "composto"
+          ],
+          "ios": "1068d758-7f2b-4963-b7bf-513860c176c4",
+          "android": "1068d758-7f2b-4963-b7bf-513860c176c4"
+        }
+      ]
     },
     {
-     "codice": "A3",
-     "titolo": "Prova gratuita, EventCam Pro e abbonamento",
-     "durata": 57,
-     "parole": [
-      "abbonamento",
-      "Pro",
-      "prova gratuita",
-      "prezzo",
-      "pagamento",
-      "ripristina acquisti",
-      "disdici",
-      "rinnovo"
-     ],
-     "ios": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c",
-     "android": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c"
+      "codice": "C",
+      "titolo": "Il teleprompter",
+      "video": [
+        {
+          "codice": "C1",
+          "titolo": "Il teleprompter: scrivi, incolla e salva i testi",
+          "durata": 73,
+          "parole": [
+            "teleprompter",
+            "gobbo",
+            "testo da leggere",
+            "copione",
+            "script",
+            "leggere in camera"
+          ],
+          "ios": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa",
+          "android": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa"
+        },
+        {
+          "codice": "C2",
+          "titolo": "Velocità, grandezza e posto del testo",
+          "durata": 71,
+          "parole": [
+            "velocità del testo",
+            "scorrimento",
+            "grandezza",
+            "carattere",
+            "posizione",
+            "rallenta",
+            "riparti"
+          ],
+          "ios": "224842d7-e21c-43e2-bc2d-d0d1c2462839",
+          "android": "224842d7-e21c-43e2-bc2d-d0d1c2462839"
+        },
+        {
+          "codice": "C3",
+          "titolo": "Segui la voce",
+          "durata": 58,
+          "parole": [
+            "segui la voce",
+            "scorre da solo",
+            "riconoscimento voce",
+            "automatico",
+            "parla e scorre"
+          ],
+          "ios": "a426d3f5-151c-473c-82c1-dc07077b2d46",
+          "android": "a426d3f5-151c-473c-82c1-dc07077b2d46"
+        },
+        {
+          "codice": "C4",
+          "titolo": "Crea un gancio",
+          "durata": 90,
+          "parole": [
+            "gancio",
+            "hook",
+            "inizio",
+            "prime parole",
+            "attirare attenzione",
+            "AI",
+            "intelligenza artificiale"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "C5",
+          "titolo": "Gira a ganci: più inizi per lo stesso video",
+          "durata": 120,
+          "parole": [
+            "più ganci",
+            "ganci alternativi",
+            "varianti",
+            "A/B test",
+            "hook multipli",
+            "video per ogni gancio"
+          ],
+          "ios": "",
+          "android": ""
+        }
+      ]
+    },
+    {
+      "codice": "D",
+      "titolo": "L'album dell'evento",
+      "video": [
+        {
+          "codice": "D1",
+          "titolo": "Importa dal rullino",
+          "durata": 50,
+          "parole": [
+            "importa",
+            "rullino",
+            "galleria",
+            "aggiungi foto",
+            "carica video",
+            "doppioni",
+            "duplicati"
+          ],
+          "ios": "3e492814-0ae2-436f-9949-6c061b61172b",
+          "android": "3e492814-0ae2-436f-9949-6c061b61172b"
+        },
+        {
+          "codice": "D2",
+          "titolo": "Raccolte: Tutto, Foto, Video, Uniti, Montaggi",
+          "durata": 34,
+          "parole": [
+            "raccolte",
+            "filtri",
+            "solo video",
+            "solo foto",
+            "montaggi",
+            "uniti",
+            "album"
+          ],
+          "ios": "3d3f763e-0e4c-40ed-8be5-af8e4c06bec5",
+          "android": "3d3f763e-0e4c-40ed-8be5-af8e4c06bec5"
+        },
+        {
+          "codice": "D3",
+          "titolo": "Giornate e formato",
+          "durata": 53,
+          "parole": [
+            "giornata",
+            "giorno",
+            "data",
+            "formato",
+            "9:16",
+            "16:9",
+            "4:5",
+            "filtra",
+            "verticale",
+            "orizzontale"
+          ],
+          "ios": "ebe7e03e-02a1-4879-a5de-794eaae20874",
+          "android": "ebe7e03e-02a1-4879-a5de-794eaae20874"
+        },
+        {
+          "codice": "D4",
+          "titolo": "Guardare a schermo intero",
+          "durata": 45,
+          "parole": [
+            "schermo intero",
+            "ingrandisci",
+            "zoom foto",
+            "sfoglia",
+            "guarda video",
+            "riproduci"
+          ],
+          "ios": "d16909cf-7d80-4b32-8875-f2e72798bb6d",
+          "android": "d16909cf-7d80-4b32-8875-f2e72798bb6d"
+        },
+        {
+          "codice": "D5",
+          "titolo": "Seleziona, condividi ed elimina",
+          "durata": 59,
+          "parole": [
+            "seleziona",
+            "selezione multipla",
+            "tutti",
+            "condividi",
+            "invia",
+            "elimina",
+            "cancella",
+            "AirDrop",
+            "WhatsApp"
+          ],
+          "ios": "0d31e202-240e-438e-b159-1f4f6664315c",
+          "android": "0d31e202-240e-438e-b159-1f4f6664315c"
+        },
+        {
+          "codice": "D6",
+          "titolo": "Taglia una ripresa",
+          "durata": 53,
+          "parole": [
+            "taglia",
+            "accorcia",
+            "trim",
+            "rifila",
+            "clip",
+            "pezzo di video",
+            "ritaglia video"
+          ],
+          "ios": "99ffb433-f106-4084-b214-d7b9be43a289",
+          "android": "99ffb433-f106-4084-b214-d7b9be43a289"
+        },
+        {
+          "codice": "D7",
+          "titolo": "Persone: dai un nome ai volti",
+          "durata": 105,
+          "parole": [
+            "persone",
+            "volti",
+            "facce",
+            "riconoscimento",
+            "nomi",
+            "trova una persona",
+            "tag"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "D8",
+          "titolo": "Esporta le foto di una persona",
+          "durata": 45,
+          "parole": [
+            "esporta persona",
+            "foto di una persona",
+            "zip",
+            "cartella persona",
+            "consegna a un ospite"
+          ],
+          "ios": "",
+          "android": ""
+        }
+      ]
+    },
+    {
+      "codice": "E",
+      "titolo": "Monta (i montaggi automatici)",
+      "video": [
+        {
+          "codice": "E1",
+          "titolo": "Il pulsante «Monta»: cosa scegliere",
+          "durata": 51,
+          "parole": [
+            "monta",
+            "montaggio",
+            "bacchetta",
+            "crea video",
+            "edita",
+            "editing automatico"
+          ],
+          "ios": "91512adf-7047-44bf-bcab-0ec4cb558981",
+          "android": "91512adf-7047-44bf-bcab-0ec4cb558981"
+        },
+        {
+          "codice": "E2",
+          "titolo": "Il reels: musica, durata e formato",
+          "durata": 89,
+          "parole": [
+            "reels",
+            "reel",
+            "TikTok",
+            "short",
+            "montaggio automatico",
+            "durata",
+            "a tempo di musica",
+            "beat"
+          ],
+          "ios": "4e7c4e0a-930d-4a35-9129-8a96f5e2627d",
+          "android": "4e7c4e0a-930d-4a35-9129-8a96f5e2627d"
+        },
+        {
+          "codice": "E3",
+          "titolo": "Brani di EventCam e i tuoi brani",
+          "durata": 58,
+          "parole": [
+            "musica",
+            "brano",
+            "canzone",
+            "sottofondo",
+            "colonna sonora",
+            "audio",
+            "brani gratis",
+            "copyright"
+          ],
+          "ios": "e1818a8e-8443-40c1-a90f-087626fba042",
+          "android": "e1818a8e-8443-40c1-a90f-087626fba042"
+        },
+        {
+          "codice": "E4",
+          "titolo": "Il gancio prima del montaggio",
+          "durata": 75,
+          "parole": [
+            "gancio",
+            "hook",
+            "titolo iniziale",
+            "scritta all'inizio",
+            "prime parole",
+            "stile del testo"
+          ],
+          "ios": "1fe11917-d2cb-48e9-85c5-04bc5cdc4ad0",
+          "android": "1fe11917-d2cb-48e9-85c5-04bc5cdc4ad0"
+        },
+        {
+          "codice": "E5",
+          "titolo": "«Scegli il montaggio»: due versioni",
+          "durata": 53,
+          "parole": [
+            "scegli il montaggio",
+            "due versioni",
+            "varianti",
+            "alternativa",
+            "in ordine",
+            "momento migliore"
+          ],
+          "ios": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f",
+          "android": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f"
+        },
+        {
+          "codice": "E6",
+          "titolo": "Reels pronto: altre versioni, altri formati e copertina",
+          "durata": 67,
+          "parole": [
+            "crea anche in",
+            "altri formati",
+            "4:5",
+            "16:9",
+            "copertina",
+            "miniatura",
+            "didascalia",
+            "hashtag"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "E7",
+          "titolo": "Il vlog di viaggio per YouTube",
+          "durata": 88,
+          "parole": [
+            "vlog",
+            "YouTube",
+            "viaggio",
+            "16:9",
+            "orizzontale",
+            "capitoli",
+            "srt",
+            "racconto"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "E8",
+          "titolo": "Vlog con più brani",
+          "durata": 41,
+          "parole": [
+            "più brani",
+            "più canzoni",
+            "playlist",
+            "cambia musica",
+            "dissolvenza musica",
+            "vlog lungo"
+          ],
+          "ios": "0c648564-5cf9-4c32-9fd9-c45b8f179c40",
+          "android": "0c648564-5cf9-4c32-9fd9-c45b8f179c40"
+        },
+        {
+          "codice": "E9",
+          "titolo": "Teaser, trailer e miniatura per YouTube",
+          "durata": 105,
+          "parole": [
+            "trailer",
+            "teaser",
+            "anteprima",
+            "promo",
+            "miniatura",
+            "thumbnail",
+            "copertina YouTube"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "E10",
+          "titolo": "Il discorso: chi parla e il riempimento",
+          "durata": 78,
+          "parole": [
+            "discorso",
+            "intervento",
+            "conferenza",
+            "presentazione",
+            "chi parla",
+            "pubblico",
+            "applausi",
+            "talk"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "E11",
+          "titolo": "Il discorso nella sala: inquadrature e momenti migliori",
+          "durata": 89,
+          "parole": [
+            "momenti migliori",
+            "discorso corto",
+            "highlights",
+            "inquadratura",
+            "primo piano",
+            "stretto",
+            "largo",
+            "frasi"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "E12",
+          "titolo": "Montaggio libero",
+          "durata": 58,
+          "parole": [
+            "montaggio libero",
+            "a mano",
+            "manuale",
+            "slideshow",
+            "solo foto",
+            "video da zero",
+            "presentazione foto"
+          ],
+          "ios": "d61ae92e-10fa-40ac-863d-b96847de9b01",
+          "android": "d61ae92e-10fa-40ac-863d-b96847de9b01"
+        }
+      ]
+    },
+    {
+      "codice": "F",
+      "titolo": "La sala di montaggio",
+      "video": [
+        {
+          "codice": "F1",
+          "titolo": "La sala e la linea del tempo",
+          "durata": 104,
+          "parole": [
+            "sala di montaggio",
+            "editor",
+            "linea del tempo",
+            "timeline",
+            "taglia",
+            "dividi",
+            "sposta",
+            "duplica"
+          ],
+          "ios": "29eb2b62-a30a-4785-8ecb-86c524ac15ee",
+          "android": "29eb2b62-a30a-4785-8ecb-86c524ac15ee"
+        },
+        {
+          "codice": "F2",
+          "titolo": "Aggiungi e sostituisci riprese",
+          "durata": 73,
+          "parole": [
+            "aggiungi clip",
+            "inserisci video",
+            "sostituisci",
+            "cambia ripresa",
+            "altro evento",
+            "galleria"
+          ],
+          "ios": "ef7972fd-ab87-4ac0-847a-ef21c5762a64",
+          "android": "ef7972fd-ab87-4ac0-847a-ef21c5762a64"
+        },
+        {
+          "codice": "F3",
+          "titolo": "Velocità e rallentatore",
+          "durata": 54,
+          "parole": [
+            "velocità",
+            "rallentatore",
+            "slow motion",
+            "accelera",
+            "veloce",
+            "time lapse"
+          ],
+          "ios": "71d00fb7-fe70-402b-9f92-c3d4dc4b63d6",
+          "android": "71d00fb7-fe70-402b-9f92-c3d4dc4b63d6"
+        },
+        {
+          "codice": "F4",
+          "titolo": "Inquadratura del pezzo e transizioni",
+          "durata": 105,
+          "parole": [
+            "transizione",
+            "dissolvenza",
+            "zoom lento",
+            "Ken Burns",
+            "riempi",
+            "intera",
+            "ritaglio",
+            "a tempo",
+            "ritmo"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "F5",
+          "titolo": "Le scritte",
+          "durata": 69,
+          "parole": [
+            "scritte",
+            "testo",
+            "titolo",
+            "didascalia sul video",
+            "carattere",
+            "font",
+            "sposta testo"
+          ],
+          "ios": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5",
+          "android": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5"
+        },
+        {
+          "codice": "F6",
+          "titolo": "Il gancio nella sala",
+          "durata": 87,
+          "parole": [
+            "gancio",
+            "hook",
+            "stile",
+            "etichetta",
+            "gancio alternativo",
+            "titolo iniziale"
+          ],
+          "ios": "87d9e620-28f3-4e07-a4a9-7be77604526d",
+          "android": "87d9e620-28f3-4e07-a4a9-7be77604526d"
+        },
+        {
+          "codice": "F7",
+          "titolo": "«Sopra»: immagini e video sopra il video",
+          "durata": 90,
+          "parole": [
+            "sopra",
+            "copertura",
+            "b-roll",
+            "overlay",
+            "picture in picture",
+            "riquadro",
+            "schermo diviso",
+            "immagine sopra"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "F8",
+          "titolo": "La musica nella sala",
+          "durata": 75,
+          "parole": [
+            "musica",
+            "volume musica",
+            "canzone",
+            "brano",
+            "abbassa musica",
+            "sottofondo",
+            "togli musica"
+          ],
+          "ios": "cbd4b150-f253-46a6-bd9e-f744af84f4a6",
+          "android": "cbd4b150-f253-46a6-bd9e-f744af84f4a6"
+        },
+        {
+          "codice": "F9",
+          "titolo": "Il suono delle riprese",
+          "durata": 43,
+          "parole": [
+            "audio originale",
+            "suono della clip",
+            "volume",
+            "muto",
+            "parlato",
+            "togli audio",
+            "mixer"
+          ],
+          "ios": "8bca31fd-ecff-4a46-8af3-bb227df58622",
+          "android": "8bca31fd-ecff-4a46-8af3-bb227df58622"
+        },
+        {
+          "codice": "F10",
+          "titolo": "La voce fuori campo",
+          "durata": 58,
+          "parole": [
+            "voce fuori campo",
+            "voiceover",
+            "narrazione",
+            "registra voce",
+            "racconta",
+            "commento",
+            "microfono"
+          ],
+          "ios": "16318f56-ed45-4b08-af69-04ab956085fe",
+          "android": "",
+          "piattaforme": [
+            "ios"
+          ]
+        },
+        {
+          "codice": "F11",
+          "titolo": "Sottotitoli: dalla voce e dalle riprese",
+          "durata": 150,
+          "parole": [
+            "sottotitoli",
+            "didascalie",
+            "captions",
+            "trascrizione",
+            "testo parlato",
+            "correggi",
+            "srt"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "F12",
+          "titolo": "Lo stile dei sottotitoli e «Parola per parola»",
+          "durata": 75,
+          "parole": [
+            "stile sottotitoli",
+            "colore",
+            "carattere",
+            "parola per parola",
+            "karaoke",
+            "evidenzia",
+            "giallo"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "F13",
+          "titolo": "Taglia i silenzi",
+          "durata": 47,
+          "parole": [
+            "silenzi",
+            "pause",
+            "taglia pause",
+            "jump cut",
+            "parlato",
+            "velocizza",
+            "respiri"
+          ],
+          "ios": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf",
+          "android": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf"
+        },
+        {
+          "codice": "F14",
+          "titolo": "Effetti sonori",
+          "durata": 60,
+          "parole": [
+            "effetti sonori",
+            "suoni",
+            "whoosh",
+            "sfx",
+            "rumori",
+            "transizione sonora"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "F15",
+          "titolo": "Salvare, bozze e ricominciare",
+          "durata": 60,
+          "parole": [
+            "salva",
+            "bozze",
+            "esporta video",
+            "ricomincia",
+            "elimina bozza",
+            "progetto salvato",
+            "riprendi"
+          ],
+          "ios": "",
+          "android": ""
+        }
+      ]
+    },
+    {
+      "codice": "G",
+      "titolo": "Il tuo marchio e la consegna",
+      "video": [
+        {
+          "codice": "G1",
+          "titolo": "Il mio marchio",
+          "durata": 44,
+          "parole": [
+            "marchio",
+            "logo",
+            "firma",
+            "watermark",
+            "brand",
+            "studio",
+            "nome dello studio"
+          ],
+          "ios": "99d97b98-432c-48dd-9619-1889bd3cde4d",
+          "android": "99d97b98-432c-48dd-9619-1889bd3cde4d"
+        },
+        {
+          "codice": "G2",
+          "titolo": "Esporta un evento",
+          "durata": 31,
+          "parole": [
+            "esporta",
+            "consegna",
+            "zip",
+            "archivio",
+            "cartella",
+            "backup",
+            "invia tutto",
+            "cliente"
+          ],
+          "ios": "ff68811c-dae8-4884-affa-15baae33da6a",
+          "android": "ff68811c-dae8-4884-affa-15baae33da6a"
+        },
+        {
+          "codice": "G3",
+          "titolo": "«Esporta tutto» e gli eventi da mettere al sicuro",
+          "durata": 60,
+          "parole": [
+            "esporta tutto",
+            "backup",
+            "al sicuro",
+            "avviso",
+            "solo su questo telefono",
+            "copia di sicurezza"
+          ],
+          "ios": "",
+          "android": ""
+        },
+        {
+          "codice": "G4",
+          "titolo": "Dove trovo i miei file",
+          "durata": 50,
+          "parole": [
+            "file",
+            "cartella",
+            "dove sono",
+            "computer",
+            "Finder",
+            "trasferisci",
+            "spazio"
+          ],
+          "ios": "",
+          "android": "",
+          "piattaforme": [
+            "ios"
+          ]
+        },
+        {
+          "codice": "G5",
+          "titolo": "Lasciare una recensione e chiedere aiuto",
+          "durata": 60,
+          "parole": [
+            "aiuto",
+            "supporto",
+            "contatti",
+            "problema",
+            "versione",
+            "licenze",
+            "recensione"
+          ],
+          "ios": "",
+          "android": ""
+        }
+      ]
     }
-   ]
-  },
-  {
-   "codice": "B",
-   "titolo": "La fotocamera",
-   "video": [
-    {
-     "codice": "B1",
-     "titolo": "Foto e video: i due pulsanti di scatto",
-     "durata": 49,
-     "parole": [
-      "scatta",
-      "foto",
-      "video",
-      "registra",
-      "girare",
-      "pulsante rosso",
-      "scatto",
-      "foto durante il video"
-     ],
-     "ios": "64305606-6003-498f-8082-4865af13c3f8",
-     "android": "64305606-6003-498f-8082-4865af13c3f8"
-    },
-    {
-     "codice": "B2",
-     "titolo": "Zoom, obiettivi e messa a fuoco",
-     "durata": 41,
-     "parole": [
-      "zoom",
-      "ingrandisci",
-      "grandangolo",
-      "0",
-      "5",
-      "obiettivo",
-      "messa a fuoco",
-      "selfie",
-      "fotocamera frontale"
-     ],
-     "ios": "91d8a9d4-2911-4dcb-bc9d-763af145618c",
-     "android": "91d8a9d4-2911-4dcb-bc9d-763af145618c"
-    },
-    {
-     "codice": "B3",
-     "titolo": "Formato: 16:9, 4:3 e 4:5",
-     "durata": 46,
-     "parole": [
-      "formato",
-      "proporzioni",
-      "4:5",
-      "16:9",
-      "4:3",
-      "quadrato",
-      "feed Instagram",
-      "verticale"
-     ],
-     "ios": "3bb75cae-cd63-4fce-a287-f53aa4494984",
-     "android": "3bb75cae-cd63-4fce-a287-f53aa4494984"
-    },
-    {
-     "codice": "B4",
-     "titolo": "Impostazioni della fotocamera",
-     "durata": 62,
-     "parole": [
-      "impostazioni",
-      "qualità",
-      "4K",
-      "120 fps",
-      "fotogrammi",
-      "griglia",
-      "flash",
-      "HEIC",
-      "formato file",
-      "risoluzione"
-     ],
-     "ios": "15b49e2a-1208-4761-9c0e-56af41771184",
-     "android": "",
-     "piattaforme": [
-      "ios"
-     ]
-    },
-    {
-     "codice": "B5",
-     "titolo": "Pausa, stop e riprese al sicuro",
-     "durata": 41,
-     "parole": [
-      "pausa",
-      "stop",
-      "interrompi",
-      "recupero",
-      "ripresa persa",
-      "app chiusa",
-      "schermo acceso"
-     ],
-     "ios": "4f43cd52-cc04-4116-8069-f87210726958",
-     "android": "4f43cd52-cc04-4116-8069-f87210726958"
-    },
-    {
-     "codice": "B6",
-     "titolo": "Due fotocamere: Due file, Riquadro, Diviso",
-     "durata": 72,
-     "parole": [
-      "due fotocamere",
-      "doppia",
-      "selfie e posteriore",
-      "riquadro",
-      "picture in picture",
-      "schermo diviso",
-      "split",
-      "reaction"
-     ],
-     "ios": "e3c9f99c-339e-44c0-9119-eaccf6e48f36",
-     "android": "e3c9f99c-339e-44c0-9119-eaccf6e48f36"
-    },
-    {
-     "codice": "B7",
-     "titolo": "Cambiare disposizione mentre giri",
-     "durata": 64,
-     "parole": [
-      "cambia disposizione",
-      "durante la ripresa",
-      "scambia",
-      "passa a riquadro",
-      "video unito",
-      "composto"
-     ],
-     "ios": "1068d758-7f2b-4963-b7bf-513860c176c4",
-     "android": "1068d758-7f2b-4963-b7bf-513860c176c4"
-    }
-   ]
-  },
-  {
-   "codice": "C",
-   "titolo": "Il teleprompter",
-   "video": [
-    {
-     "codice": "C1",
-     "titolo": "Il teleprompter: scrivi, incolla e salva i testi",
-     "durata": 73,
-     "parole": [
-      "teleprompter",
-      "gobbo",
-      "testo da leggere",
-      "copione",
-      "script",
-      "leggere in camera"
-     ],
-     "ios": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa",
-     "android": "19dcf2e0-c1d5-445a-ac76-3ff11d2f59fa"
-    },
-    {
-     "codice": "C2",
-     "titolo": "Velocità, grandezza e posto del testo",
-     "durata": 71,
-     "parole": [
-      "velocità del testo",
-      "scorrimento",
-      "grandezza",
-      "carattere",
-      "posizione",
-      "rallenta",
-      "riparti"
-     ],
-     "ios": "224842d7-e21c-43e2-bc2d-d0d1c2462839",
-     "android": "224842d7-e21c-43e2-bc2d-d0d1c2462839"
-    },
-    {
-     "codice": "C3",
-     "titolo": "Segui la voce",
-     "durata": 58,
-     "parole": [
-      "segui la voce",
-      "scorre da solo",
-      "riconoscimento voce",
-      "automatico",
-      "parla e scorre"
-     ],
-     "ios": "a426d3f5-151c-473c-82c1-dc07077b2d46",
-     "android": "a426d3f5-151c-473c-82c1-dc07077b2d46"
-    },
-    {
-     "codice": "C4",
-     "titolo": "Crea un gancio",
-     "durata": 90,
-     "parole": [
-      "gancio",
-      "hook",
-      "inizio",
-      "prime parole",
-      "attirare attenzione",
-      "AI",
-      "intelligenza artificiale"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "C5",
-     "titolo": "Gira a ganci: più inizi per lo stesso video",
-     "durata": 120,
-     "parole": [
-      "più ganci",
-      "ganci alternativi",
-      "varianti",
-      "A/B test",
-      "hook multipli",
-      "video per ogni gancio"
-     ],
-     "ios": "",
-     "android": ""
-    }
-   ]
-  },
-  {
-   "codice": "D",
-   "titolo": "L'album dell'evento",
-   "video": [
-    {
-     "codice": "D1",
-     "titolo": "Importa dal rullino",
-     "durata": 50,
-     "parole": [
-      "importa",
-      "rullino",
-      "galleria",
-      "aggiungi foto",
-      "carica video",
-      "doppioni",
-      "duplicati"
-     ],
-     "ios": "3e492814-0ae2-436f-9949-6c061b61172b",
-     "android": "3e492814-0ae2-436f-9949-6c061b61172b"
-    },
-    {
-     "codice": "D2",
-     "titolo": "Raccolte: Tutto, Foto, Video, Uniti, Montaggi",
-     "durata": 34,
-     "parole": [
-      "raccolte",
-      "filtri",
-      "solo video",
-      "solo foto",
-      "montaggi",
-      "uniti",
-      "album"
-     ],
-     "ios": "3d3f763e-0e4c-40ed-8be5-af8e4c06bec5",
-     "android": "3d3f763e-0e4c-40ed-8be5-af8e4c06bec5"
-    },
-    {
-     "codice": "D3",
-     "titolo": "Giornate e formato",
-     "durata": 53,
-     "parole": [
-      "giornata",
-      "giorno",
-      "data",
-      "formato",
-      "9:16",
-      "16:9",
-      "4:5",
-      "filtra",
-      "verticale",
-      "orizzontale"
-     ],
-     "ios": "ebe7e03e-02a1-4879-a5de-794eaae20874",
-     "android": "ebe7e03e-02a1-4879-a5de-794eaae20874"
-    },
-    {
-     "codice": "D4",
-     "titolo": "Guardare a schermo intero",
-     "durata": 45,
-     "parole": [
-      "schermo intero",
-      "ingrandisci",
-      "zoom foto",
-      "sfoglia",
-      "guarda video",
-      "riproduci"
-     ],
-     "ios": "d16909cf-7d80-4b32-8875-f2e72798bb6d",
-     "android": "d16909cf-7d80-4b32-8875-f2e72798bb6d"
-    },
-    {
-     "codice": "D5",
-     "titolo": "Seleziona, condividi ed elimina",
-     "durata": 59,
-     "parole": [
-      "seleziona",
-      "selezione multipla",
-      "tutti",
-      "condividi",
-      "invia",
-      "elimina",
-      "cancella",
-      "AirDrop",
-      "WhatsApp"
-     ],
-     "ios": "0d31e202-240e-438e-b159-1f4f6664315c",
-     "android": "0d31e202-240e-438e-b159-1f4f6664315c"
-    },
-    {
-     "codice": "D6",
-     "titolo": "Taglia una ripresa",
-     "durata": 53,
-     "parole": [
-      "taglia",
-      "accorcia",
-      "trim",
-      "rifila",
-      "clip",
-      "pezzo di video",
-      "ritaglia video"
-     ],
-     "ios": "99ffb433-f106-4084-b214-d7b9be43a289",
-     "android": "99ffb433-f106-4084-b214-d7b9be43a289"
-    },
-    {
-     "codice": "D7",
-     "titolo": "Persone: dai un nome ai volti",
-     "durata": 105,
-     "parole": [
-      "persone",
-      "volti",
-      "facce",
-      "riconoscimento",
-      "nomi",
-      "trova una persona",
-      "tag"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "D8",
-     "titolo": "Esporta le foto di una persona",
-     "durata": 45,
-     "parole": [
-      "esporta persona",
-      "foto di una persona",
-      "zip",
-      "cartella persona",
-      "consegna a un ospite"
-     ],
-     "ios": "",
-     "android": ""
-    }
-   ]
-  },
-  {
-   "codice": "E",
-   "titolo": "Monta (i montaggi automatici)",
-   "video": [
-    {
-     "codice": "E1",
-     "titolo": "Il pulsante «Monta»: cosa scegliere",
-     "durata": 51,
-     "parole": [
-      "monta",
-      "montaggio",
-      "bacchetta",
-      "crea video",
-      "edita",
-      "editing automatico"
-     ],
-     "ios": "91512adf-7047-44bf-bcab-0ec4cb558981",
-     "android": "91512adf-7047-44bf-bcab-0ec4cb558981"
-    },
-    {
-     "codice": "E2",
-     "titolo": "Il reels: musica, durata e formato",
-     "durata": 89,
-     "parole": [
-      "reels",
-      "reel",
-      "TikTok",
-      "short",
-      "montaggio automatico",
-      "durata",
-      "a tempo di musica",
-      "beat"
-     ],
-     "ios": "4e7c4e0a-930d-4a35-9129-8a96f5e2627d",
-     "android": "4e7c4e0a-930d-4a35-9129-8a96f5e2627d"
-    },
-    {
-     "codice": "E3",
-     "titolo": "Brani di EventCam e i tuoi brani",
-     "durata": 58,
-     "parole": [
-      "musica",
-      "brano",
-      "canzone",
-      "sottofondo",
-      "colonna sonora",
-      "audio",
-      "brani gratis",
-      "copyright"
-     ],
-     "ios": "e1818a8e-8443-40c1-a90f-087626fba042",
-     "android": "e1818a8e-8443-40c1-a90f-087626fba042"
-    },
-    {
-     "codice": "E4",
-     "titolo": "Il gancio prima del montaggio",
-     "durata": 75,
-     "parole": [
-      "gancio",
-      "hook",
-      "titolo iniziale",
-      "scritta all'inizio",
-      "prime parole",
-      "stile del testo"
-     ],
-     "ios": "1fe11917-d2cb-48e9-85c5-04bc5cdc4ad0",
-     "android": "1fe11917-d2cb-48e9-85c5-04bc5cdc4ad0"
-    },
-    {
-     "codice": "E5",
-     "titolo": "«Scegli il montaggio»: due versioni",
-     "durata": 53,
-     "parole": [
-      "scegli il montaggio",
-      "due versioni",
-      "varianti",
-      "alternativa",
-      "in ordine",
-      "momento migliore"
-     ],
-     "ios": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f",
-     "android": "34ec4c97-f248-464b-a0fb-fd9a25ecfe9f"
-    },
-    {
-     "codice": "E6",
-     "titolo": "Reels pronto: altre versioni, altri formati e copertina",
-     "durata": 67,
-     "parole": [
-      "crea anche in",
-      "altri formati",
-      "4:5",
-      "16:9",
-      "copertina",
-      "miniatura",
-      "didascalia",
-      "hashtag"
-     ],
-     "ios": "cee15d38-8f2d-45c4-848e-72d621847628",
-     "android": "cee15d38-8f2d-45c4-848e-72d621847628"
-    },
-    {
-     "codice": "E7",
-     "titolo": "Il vlog di viaggio per YouTube",
-     "durata": 88,
-     "parole": [
-      "vlog",
-      "YouTube",
-      "viaggio",
-      "16:9",
-      "orizzontale",
-      "capitoli",
-      "srt",
-      "racconto"
-     ],
-     "ios": "4225868f-f73b-4798-90be-44a9b122f087",
-     "android": "4225868f-f73b-4798-90be-44a9b122f087"
-    },
-    {
-     "codice": "E8",
-     "titolo": "Vlog con più brani",
-     "durata": 41,
-     "parole": [
-      "più brani",
-      "più canzoni",
-      "playlist",
-      "cambia musica",
-      "dissolvenza musica",
-      "vlog lungo"
-     ],
-     "ios": "0c648564-5cf9-4c32-9fd9-c45b8f179c40",
-     "android": "0c648564-5cf9-4c32-9fd9-c45b8f179c40"
-    },
-    {
-     "codice": "E9",
-     "titolo": "Teaser, trailer e miniatura per YouTube",
-     "durata": 105,
-     "parole": [
-      "trailer",
-      "teaser",
-      "anteprima",
-      "promo",
-      "miniatura",
-      "thumbnail",
-      "copertina YouTube"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "E10",
-     "titolo": "Il discorso: chi parla e il riempimento",
-     "durata": 78,
-     "parole": [
-      "discorso",
-      "intervento",
-      "conferenza",
-      "presentazione",
-      "chi parla",
-      "pubblico",
-      "applausi",
-      "talk"
-     ],
-     "ios": "01bdf732-00c3-47d2-8a1c-0b57772c647b",
-     "android": "01bdf732-00c3-47d2-8a1c-0b57772c647b"
-    },
-    {
-     "codice": "E11",
-     "titolo": "Il discorso nella sala: inquadrature e momenti migliori",
-     "durata": 89,
-     "parole": [
-      "momenti migliori",
-      "discorso corto",
-      "highlights",
-      "inquadratura",
-      "primo piano",
-      "stretto",
-      "largo",
-      "frasi"
-     ],
-     "ios": "5a2b9fa2-526d-4b65-a9c5-b95a754a167a",
-     "android": "5a2b9fa2-526d-4b65-a9c5-b95a754a167a"
-    },
-    {
-     "codice": "E12",
-     "titolo": "Montaggio libero",
-     "durata": 58,
-     "parole": [
-      "montaggio libero",
-      "a mano",
-      "manuale",
-      "slideshow",
-      "solo foto",
-      "video da zero",
-      "presentazione foto"
-     ],
-     "ios": "d61ae92e-10fa-40ac-863d-b96847de9b01",
-     "android": "d61ae92e-10fa-40ac-863d-b96847de9b01"
-    }
-   ]
-  },
-  {
-   "codice": "F",
-   "titolo": "La sala di montaggio",
-   "video": [
-    {
-     "codice": "F1",
-     "titolo": "La sala e la linea del tempo",
-     "durata": 104,
-     "parole": [
-      "sala di montaggio",
-      "editor",
-      "linea del tempo",
-      "timeline",
-      "taglia",
-      "dividi",
-      "sposta",
-      "duplica"
-     ],
-     "ios": "29eb2b62-a30a-4785-8ecb-86c524ac15ee",
-     "android": "29eb2b62-a30a-4785-8ecb-86c524ac15ee"
-    },
-    {
-     "codice": "F2",
-     "titolo": "Aggiungi e sostituisci riprese",
-     "durata": 73,
-     "parole": [
-      "aggiungi clip",
-      "inserisci video",
-      "sostituisci",
-      "cambia ripresa",
-      "altro evento",
-      "galleria"
-     ],
-     "ios": "ef7972fd-ab87-4ac0-847a-ef21c5762a64",
-     "android": "ef7972fd-ab87-4ac0-847a-ef21c5762a64"
-    },
-    {
-     "codice": "F3",
-     "titolo": "Velocità e rallentatore",
-     "durata": 54,
-     "parole": [
-      "velocità",
-      "rallentatore",
-      "slow motion",
-      "accelera",
-      "veloce",
-      "time lapse"
-     ],
-     "ios": "71d00fb7-fe70-402b-9f92-c3d4dc4b63d6",
-     "android": "71d00fb7-fe70-402b-9f92-c3d4dc4b63d6"
-    },
-    {
-     "codice": "F4",
-     "titolo": "Inquadratura del pezzo e transizioni",
-     "durata": 105,
-     "parole": [
-      "transizione",
-      "dissolvenza",
-      "zoom lento",
-      "Ken Burns",
-      "riempi",
-      "intera",
-      "ritaglio",
-      "a tempo",
-      "ritmo"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "F5",
-     "titolo": "Le scritte",
-     "durata": 69,
-     "parole": [
-      "scritte",
-      "testo",
-      "titolo",
-      "didascalia sul video",
-      "carattere",
-      "font",
-      "sposta testo"
-     ],
-     "ios": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5",
-     "android": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5"
-    },
-    {
-     "codice": "F6",
-     "titolo": "Il gancio nella sala",
-     "durata": 87,
-     "parole": [
-      "gancio",
-      "hook",
-      "stile",
-      "etichetta",
-      "gancio alternativo",
-      "titolo iniziale"
-     ],
-     "ios": "87d9e620-28f3-4e07-a4a9-7be77604526d",
-     "android": "87d9e620-28f3-4e07-a4a9-7be77604526d"
-    },
-    {
-     "codice": "F7",
-     "titolo": "«Sopra»: immagini e video sopra il video",
-     "durata": 90,
-     "parole": [
-      "sopra",
-      "copertura",
-      "b-roll",
-      "overlay",
-      "picture in picture",
-      "riquadro",
-      "schermo diviso",
-      "immagine sopra"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "F8",
-     "titolo": "La musica nella sala",
-     "durata": 75,
-     "parole": [
-      "musica",
-      "volume musica",
-      "canzone",
-      "brano",
-      "abbassa musica",
-      "sottofondo",
-      "togli musica"
-     ],
-     "ios": "cbd4b150-f253-46a6-bd9e-f744af84f4a6",
-     "android": "cbd4b150-f253-46a6-bd9e-f744af84f4a6"
-    },
-    {
-     "codice": "F9",
-     "titolo": "Il suono delle riprese",
-     "durata": 43,
-     "parole": [
-      "audio originale",
-      "suono della clip",
-      "volume",
-      "muto",
-      "parlato",
-      "togli audio",
-      "mixer"
-     ],
-     "ios": "8bca31fd-ecff-4a46-8af3-bb227df58622",
-     "android": "8bca31fd-ecff-4a46-8af3-bb227df58622"
-    },
-    {
-     "codice": "F10",
-     "titolo": "La voce fuori campo",
-     "durata": 58,
-     "parole": [
-      "voce fuori campo",
-      "voiceover",
-      "narrazione",
-      "registra voce",
-      "racconta",
-      "commento",
-      "microfono"
-     ],
-     "ios": "16318f56-ed45-4b08-af69-04ab956085fe",
-     "android": "",
-     "piattaforme": [
-      "ios"
-     ]
-    },
-    {
-     "codice": "F11",
-     "titolo": "Sottotitoli: dalla voce e dalle riprese",
-     "durata": 150,
-     "parole": [
-      "sottotitoli",
-      "didascalie",
-      "captions",
-      "trascrizione",
-      "testo parlato",
-      "correggi",
-      "srt"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "F12",
-     "titolo": "Lo stile dei sottotitoli e «Parola per parola»",
-     "durata": 75,
-     "parole": [
-      "stile sottotitoli",
-      "colore",
-      "carattere",
-      "parola per parola",
-      "karaoke",
-      "evidenzia",
-      "giallo"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "F13",
-     "titolo": "Taglia i silenzi",
-     "durata": 47,
-     "parole": [
-      "silenzi",
-      "pause",
-      "taglia pause",
-      "jump cut",
-      "parlato",
-      "velocizza",
-      "respiri"
-     ],
-     "ios": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf",
-     "android": "f7769b14-b77d-43bd-b4cd-ed4a39dc9eaf"
-    },
-    {
-     "codice": "F14",
-     "titolo": "Effetti sonori",
-     "durata": 60,
-     "parole": [
-      "effetti sonori",
-      "suoni",
-      "whoosh",
-      "sfx",
-      "rumori",
-      "transizione sonora"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "F15",
-     "titolo": "Salvare, bozze e ricominciare",
-     "durata": 60,
-     "parole": [
-      "salva",
-      "bozze",
-      "esporta video",
-      "ricomincia",
-      "elimina bozza",
-      "progetto salvato",
-      "riprendi"
-     ],
-     "ios": "",
-     "android": ""
-    }
-   ]
-  },
-  {
-   "codice": "G",
-   "titolo": "Il tuo marchio e la consegna",
-   "video": [
-    {
-     "codice": "G1",
-     "titolo": "Il mio marchio",
-     "durata": 44,
-     "parole": [
-      "marchio",
-      "logo",
-      "firma",
-      "watermark",
-      "brand",
-      "studio",
-      "nome dello studio"
-     ],
-     "ios": "99d97b98-432c-48dd-9619-1889bd3cde4d",
-     "android": "99d97b98-432c-48dd-9619-1889bd3cde4d"
-    },
-    {
-     "codice": "G2",
-     "titolo": "Esporta un evento",
-     "durata": 31,
-     "parole": [
-      "esporta",
-      "consegna",
-      "zip",
-      "archivio",
-      "cartella",
-      "backup",
-      "invia tutto",
-      "cliente"
-     ],
-     "ios": "ff68811c-dae8-4884-affa-15baae33da6a",
-     "android": "ff68811c-dae8-4884-affa-15baae33da6a"
-    },
-    {
-     "codice": "G3",
-     "titolo": "«Esporta tutto» e gli eventi da mettere al sicuro",
-     "durata": 60,
-     "parole": [
-      "esporta tutto",
-      "backup",
-      "al sicuro",
-      "avviso",
-      "solo su questo telefono",
-      "copia di sicurezza"
-     ],
-     "ios": "",
-     "android": ""
-    },
-    {
-     "codice": "G4",
-     "titolo": "Dove trovo i miei file",
-     "durata": 50,
-     "parole": [
-      "file",
-      "cartella",
-      "dove sono",
-      "computer",
-      "Finder",
-      "trasferisci",
-      "spazio"
-     ],
-     "ios": "",
-     "android": "",
-     "piattaforme": [
-      "ios"
-     ]
-    },
-    {
-     "codice": "G5",
-     "titolo": "Lasciare una recensione e chiedere aiuto",
-     "durata": 60,
-     "parole": [
-      "aiuto",
-      "supporto",
-      "contatti",
-      "problema",
-      "versione",
-      "licenze",
-      "recensione"
-     ],
-     "ios": "",
-     "android": ""
-    }
-   ]
-  }
- ]
+  ]
 }
