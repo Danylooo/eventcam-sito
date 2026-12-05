@@ -458,7 +458,7 @@
     {
      "codice": "E4",
      "titolo": "Il gancio prima del montaggio",
-     "durata": 90,
+     "durata": 72,
      "parole": [
       "gancio",
       "hook",
@@ -467,8 +467,8 @@
       "prime parole",
       "stile del testo"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "7dc44b5c-33e8-4110-829c-658979351f55",
+     "android": "7dc44b5c-33e8-4110-829c-658979351f55"
     },
     {
      "codice": "E5",
