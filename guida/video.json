@@ -357,7 +357,7 @@
     {
      "codice": "D6",
      "titolo": "Taglia una ripresa",
-     "durata": 75,
+     "durata": 53,
      "parole": [
       "taglia",
       "accorcia",
@@ -367,8 +367,8 @@
       "pezzo di video",
       "ritaglia video"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "99ffb433-f106-4084-b214-d7b9be43a289",
+     "android": "99ffb433-f106-4084-b214-d7b9be43a289"
     },
     {
      "codice": "D7",
