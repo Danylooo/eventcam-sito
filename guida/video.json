@@ -409,7 +409,7 @@
     {
      "codice": "E1",
      "titolo": "Il pulsante «Monta»: cosa scegliere",
-     "durata": 45,
+     "durata": 51,
      "parole": [
       "monta",
       "montaggio",
@@ -418,8 +418,8 @@
       "edita",
       "editing automatico"
      ],
-     "ios": "8156b269-02ca-43d8-934a-d61ea17ef5bb",
-     "android": "8156b269-02ca-43d8-934a-d61ea17ef5bb"
+     "ios": "91512adf-7047-44bf-bcab-0ec4cb558981",
+     "android": "91512adf-7047-44bf-bcab-0ec4cb558981"
     },
     {
      "codice": "E2",
