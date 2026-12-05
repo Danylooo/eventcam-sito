@@ -641,7 +641,7 @@
     {
      "codice": "F3",
      "titolo": "Velocità e rallentatore",
-     "durata": 60,
+     "durata": 51,
      "parole": [
       "velocità",
       "rallentatore",
@@ -650,8 +650,8 @@
       "veloce",
       "time lapse"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "d51ce472-6772-4775-b9c9-0994a5d9e925",
+     "android": "d51ce472-6772-4775-b9c9-0994a5d9e925"
     },
     {
      "codice": "F4",
