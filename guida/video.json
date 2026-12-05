@@ -754,7 +754,7 @@
     {
      "codice": "F10",
      "titolo": "La voce fuori campo",
-     "durata": 90,
+     "durata": 58,
      "parole": [
       "voce fuori campo",
       "voiceover",
@@ -764,7 +764,7 @@
       "commento",
       "microfono"
      ],
-     "ios": "",
+     "ios": "16318f56-ed45-4b08-af69-04ab956085fe",
      "android": "",
      "piattaforme": [
       "ios"
