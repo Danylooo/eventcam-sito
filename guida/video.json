@@ -305,7 +305,7 @@
     {
      "codice": "D3",
      "titolo": "Giornate e formato",
-     "durata": 60,
+     "durata": 52,
      "parole": [
       "giornata",
       "giorno",
@@ -318,8 +318,8 @@
       "verticale",
       "orizzontale"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "5476bac4-db35-45a3-bb98-4ef331b15972",
+     "android": "5476bac4-db35-45a3-bb98-4ef331b15972"
     },
     {
      "codice": "D4",
