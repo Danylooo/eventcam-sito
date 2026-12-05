@@ -821,7 +821,7 @@
     {
      "codice": "F14",
      "titolo": "Effetti sonori",
-     "durata": 60,
+     "durata": 50,
      "parole": [
       "effetti sonori",
       "suoni",
@@ -830,8 +830,8 @@
       "rumori",
       "transizione sonora"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "6f24eb4b-bb50-4203-af46-43da7b6dd461",
+     "android": "6f24eb4b-bb50-4203-af46-43da7b6dd461"
     },
     {
      "codice": "F15",
