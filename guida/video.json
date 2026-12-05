@@ -609,7 +609,7 @@
     {
      "codice": "F1",
      "titolo": "La sala e la linea del tempo",
-     "durata": 135,
+     "durata": 104,
      "parole": [
       "sala di montaggio",
       "editor",
@@ -620,8 +620,8 @@
       "sposta",
       "duplica"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "29eb2b62-a30a-4785-8ecb-86c524ac15ee",
+     "android": "29eb2b62-a30a-4785-8ecb-86c524ac15ee"
     },
     {
      "codice": "F2",
