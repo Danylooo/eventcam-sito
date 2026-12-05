@@ -674,7 +674,7 @@
     {
      "codice": "F5",
      "titolo": "Le scritte",
-     "durata": 90,
+     "durata": 69,
      "parole": [
       "scritte",
       "testo",
@@ -684,8 +684,8 @@
       "font",
       "sposta testo"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5",
+     "android": "af5e9a36-dbf9-42a0-8988-9746ccf4c8d5"
     },
     {
      "codice": "F6",
