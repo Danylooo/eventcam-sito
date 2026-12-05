@@ -98,7 +98,7 @@
     {
      "codice": "B3",
      "titolo": "Formato: 16:9, 4:3 e 4:5",
-     "durata": 60,
+     "durata": 46,
      "parole": [
       "formato",
       "proporzioni",
@@ -109,8 +109,8 @@
       "feed Instagram",
       "verticale"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "3bb75cae-cd63-4fce-a287-f53aa4494984",
+     "android": "3bb75cae-cd63-4fce-a287-f53aa4494984"
     },
     {
      "codice": "B4",
