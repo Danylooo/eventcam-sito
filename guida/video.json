@@ -441,7 +441,7 @@
     {
      "codice": "E3",
      "titolo": "Brani di EventCam e i tuoi brani",
-     "durata": 90,
+     "durata": 57,
      "parole": [
       "musica",
       "brano",
@@ -452,8 +452,8 @@
       "brani gratis",
       "copyright"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "41853cf8-c4fa-46cb-bf50-1c09ecfb0b9e",
+     "android": "41853cf8-c4fa-46cb-bf50-1c09ecfb0b9e"
     },
     {
      "codice": "E4",
