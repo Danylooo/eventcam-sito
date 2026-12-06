@@ -236,7 +236,7 @@
     {
      "codice": "C4",
      "titolo": "Crea un gancio",
-     "durata": 90,
+     "durata": 74,
      "parole": [
       "gancio",
       "hook",
@@ -246,8 +246,8 @@
       "AI",
       "intelligenza artificiale"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "a47b364b-d96f-4f48-a7f1-19e3c89f0e45",
+     "android": "a47b364b-d96f-4f48-a7f1-19e3c89f0e45"
     },
     {
      "codice": "C5",
