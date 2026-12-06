@@ -656,7 +656,7 @@
     {
      "codice": "F4",
      "titolo": "Inquadratura del pezzo e transizioni",
-     "durata": 105,
+     "durata": 77,
      "parole": [
       "transizione",
       "dissolvenza",
@@ -668,8 +668,8 @@
       "a tempo",
       "ritmo"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "e7d08ec0-e8d9-481b-9d1d-4a53a5822cab",
+     "android": "e7d08ec0-e8d9-481b-9d1d-4a53a5822cab"
     },
     {
      "codice": "F5",
