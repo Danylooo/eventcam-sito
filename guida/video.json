@@ -966,7 +966,7 @@
     {
      "codice": "G4",
      "titolo": "Dove trovo i miei file",
-     "durata": 50,
+     "durata": 42,
      "parole": [
       "file",
       "cartella",
@@ -976,7 +976,7 @@
       "trasferisci",
       "spazio"
      ],
-     "ios": "",
+     "ios": "d7dcecd3-eb7f-417b-916d-97d9a643f43d",
      "android": "",
      "piattaforme": [
       "ios"
