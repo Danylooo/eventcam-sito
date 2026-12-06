@@ -789,7 +789,7 @@
     {
      "codice": "F12",
      "titolo": "Lo stile dei sottotitoli e «Parola per parola»",
-     "durata": 75,
+     "durata": 46,
      "parole": [
       "stile sottotitoli",
       "colore",
@@ -799,8 +799,8 @@
       "evidenzia",
       "giallo"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "b4cdea73-7653-4391-957d-a2b70928f754",
+     "android": "b4cdea73-7653-4391-957d-a2b70928f754"
     },
     {
      "codice": "F13",
