@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://iframe.mediadelivery.net; img-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Video guide di EventCam: come si usa, passo per passo</title>
+<meta name="description" content="Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici, sottotitoli e marchio. Si guardano senza l'app.">
+<link rel="canonical" href="https://eventcam.media/guida/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eventcam.media/guida/">
+<meta property="og:site_name" content="EventCam">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Video guide di EventCam">
+<meta property="og:description" content="Un video corto per ogni passo. Cerca, guarda e condividi il link a una guida.">
+<meta property="og:image" content="https://eventcam.media/guida/og-guida.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Video guide di EventCam: un video per ogni passo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eventcam.media/guida/og-guida.jpg">
+<meta name="apple-itunes-app" content="app-id=6812399766">
+<meta name="theme-color" content="#5238F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B20" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/font/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<script>window._vj=fetch('/guida/video.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)</script>
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"EventCam","item":"https://eventcam.media/"},{"@type":"ListItem","position":2,"name":"Video guide","item":"https://eventcam.media/guida/"}]},
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Video guide di EventCam","description":"Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici, sottotitoli e marchio.","url":"https://eventcam.media/guida/","inLanguage":"it","isPartOf":{"@type":"WebSite","name":"EventCam","url":"https://eventcam.media/"}}]
+</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(/font/bricolage-grotesque.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:100 700;font-display:swap;src:url(/font/ibm-plex-sans.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(/font/ibm-plex-mono-500.woff2) format("woff2")}
+:root{color-scheme:light dark;
+ --bg:#F6F5FB;--surface:#FFFFFF;--surface-2:#EFECFB;--text:#14122B;--text-dim:#4A4868;--text-faint:#626388;
+ --line:rgba(20,18,43,.08);--accent:#5238F2;--accent-ink:#4127D9;
+ --deep-bg:#0D0B20;--deep-text:#F2F0FF;--deep-dim:#B4B0D8;--deep-faint:#8F8BB8;--deep-line:rgba(255,255,255,.09);
+ --f-sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+ --f-disp:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+ --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;--r-s:14px;--r-l:24px;--t-ui:220ms;
+ --line-strong:rgba(20,18,43,.16);--accent-soft:rgba(82,56,242,.10);--accent-edge:rgba(82,56,242,.30);--bordo:transparent}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0A17;--surface:#13122A;--surface-2:#1B1938;--text:#F2F0FF;--text-dim:#B9B6D9;--text-faint:#9A97C0;--line:rgba(255,255,255,.08);--accent:#A88FFF;--accent-ink:#C2B0FF;
+ --line-strong:rgba(255,255,255,.16);--accent-soft:rgba(168,143,255,.14);--accent-edge:rgba(168,143,255,.34);--bordo:rgba(255,255,255,.08)}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--f-sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent-ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip{position:fixed;left:16px;top:-60px;z-index:100;background:#5238F2;color:#fff;padding:10px 16px;border-radius:var(--r-s);font-weight:600;text-decoration:none;transition:top var(--t-ui)}
+.skip:focus{top:12px;color:#fff}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:clamp(20px,5vw,40px)}
+.testata{position:fixed;inset:0 0 auto;z-index:50;height:64px;color:var(--deep-text);background:rgba(13,11,32,.96);-webkit-backdrop-filter:saturate(1.4) blur(16px);backdrop-filter:saturate(1.4) blur(16px);border-bottom:1px solid var(--deep-line)}
+.testata .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px/1 var(--f-disp);letter-spacing:-.02em;text-decoration:none;color:var(--deep-text);min-height:44px}
+.logo:hover{color:var(--deep-text)}
+.logo img{width:28px;height:28px}
+.nav{display:none;gap:28px;font-size:15px}
+.nav a{color:var(--deep-dim);text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size var(--t-ui),color var(--t-ui);padding-block:4px}
+.nav a:hover{color:var(--deep-text);background-size:100% 1px}
+@media (min-width:960px){.nav{display:flex}.testata .wrap{display:grid;grid-template-columns:1fr auto 1fr}.testata .azioni{justify-self:end}}
+.azioni{display:flex;align-items:center;gap:8px}
+.menu-b{display:grid;place-content:center;gap:6px;width:44px;height:44px;margin-right:-8px;border:0;border-radius:12px;background:transparent;color:var(--deep-text);cursor:pointer}
+.menu-b i{display:block;width:20px;height:1.75px;border-radius:2px;background:currentColor;transition:translate var(--t-ui) cubic-bezier(.16,1,.3,1),rotate var(--t-ui) cubic-bezier(.16,1,.3,1)}
+.menu-b[aria-expanded=true] i:first-of-type{translate:0 3.9px;rotate:45deg}.menu-b[aria-expanded=true] i:last-of-type{translate:0 -3.9px;rotate:-45deg}
+.menu{position:absolute;top:64px;left:0;right:0;background:#0D0B20;border-bottom:1px solid var(--deep-line);box-shadow:0 24px 48px -24px rgba(0,0,0,.6);max-height:calc(100svh - 64px);overflow-y:auto;opacity:0;translate:0 -8px;transition:opacity .28s cubic-bezier(.16,1,.3,1),translate .28s cubic-bezier(.16,1,.3,1),display .28s allow-discrete}
+.menu.aperto{opacity:1;translate:0 0}
+@starting-style{.menu.aperto{opacity:0;translate:0 -8px}}
+.testata .menu ul{display:grid;height:auto;justify-content:stretch;gap:0;padding-block:8px 20px}
+.menu li+li{border-top:1px solid var(--deep-line)}
+.menu a{display:flex;align-items:baseline;justify-content:space-between;gap:16px;min-height:56px;padding-block:16px;font:600 19px/1.2 var(--f-disp);letter-spacing:-.01em;color:var(--deep-text);text-decoration:none}
+.menu a:hover{color:var(--deep-text)}
+.menu small{font:500 12px/1.2 var(--f-mono);color:var(--deep-faint);letter-spacing:.02em;text-align:right}
+@media (min-width:960px){.menu-b,.menu{display:none!important}}
+.btn{position:relative;display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:var(--r-s);background:#5238F2;color:#fff;font:600 15px/1 var(--f-sans);text-decoration:none;transition:background-color var(--t-ui)}
+.btn::after{content:"";position:absolute;inset:-2px}
+.btn:hover{background:#4127D9;color:#fff}
+/* griglia come privacy */
+.pagina{display:grid;gap:0 64px;max-width:1040px;margin-inline:auto;padding:120px clamp(20px,5vw,40px) 96px}
+.foglio{max-width:680px;min-width:0}
+.indice{display:none}
+@media (min-width:1100px){.pagina{grid-template-columns:232px 680px;column-gap:52px;justify-content:center}.indice{display:block}
+.indice ol{position:sticky;top:104px;margin:0;padding:0;display:grid;gap:2px;border-left:1px solid var(--line)}
+.indice a{display:block;padding:6px 0 6px 16px;margin-left:-1px;border-left:1px solid transparent;font:500 12px/1.45 var(--f-mono);color:var(--text-faint);text-decoration:none;letter-spacing:0}
+.indice a:hover,.indice a[aria-current]{color:var(--accent);border-left-color:var(--accent)}
+.indice b{font-weight:500;color:var(--accent);margin-right:6px}.indice a{text-wrap:balance}}
+.occhiello{font:500 12px/1.4 var(--f-mono);text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 16px}
+h1,h2{font-family:var(--f-disp);color:var(--text);text-wrap:balance}
+h1{font-weight:800;font-size:clamp(36px,3vw + 20px,56px);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px}
+h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:0 0 12px}
+@media (min-width:600px){h2{font-size:28px}}
+.sommario{font-size:clamp(17px,.4vw + 15.5px,20px);line-height:1.55;color:var(--text-dim);margin:0;text-wrap:pretty}
+/* separatore · mai a inizio o fine riga */
+.punti{display:flex;flex-wrap:wrap;margin-left:-22px;clip-path:inset(0 0 0 22px)}
+.punti>span{white-space:nowrap}
+.punti>span::before{content:"·";display:inline-block;width:22px;text-align:center}
+.metariga{font:500 13px/1.5 var(--f-mono);color:var(--text-faint);letter-spacing:.02em;margin:18px 0 0 -22px;min-height:20px}
+.invito{margin:22px 0 0;color:var(--text-dim);text-wrap:pretty}
+.invito strong{color:var(--text);font-weight:600}
+.badges{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:14px}
+.badge{position:relative;display:block;border-radius:10px}
+.badge img{position:relative;height:44px;width:auto}
+.badge::before{content:"";position:absolute;inset:-6px;border-radius:16px;background:radial-gradient(closest-side,rgba(124,92,245,.45),transparent);opacity:0;transition:opacity var(--t-ui)}
+@media (hover:hover){.badge:hover::before{opacity:1}}
+/* ricerca */
+.cerca{margin:40px 0 0}
+.cerca label{display:block;font-weight:600;margin:0 0 8px}
+.campo{position:relative}
+.campo input{-webkit-appearance:none;appearance:none;width:100%;height:52px;padding:0 52px 0 46px;border-radius:var(--r-s);border:1px solid var(--line-strong);background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23898AAE' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") no-repeat 16px 50%;color:var(--text);font:400 17px/1.2 var(--f-sans);transition:border-color var(--t-ui)}
+.campo input::placeholder{color:var(--text-faint)}
+.campo input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.campo input::-webkit-search-cancel-button{display:none}
+.cancella{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--text-faint);cursor:pointer;display:grid;place-content:center}
+.cancella[hidden]{display:none}
+.cancella:hover{color:var(--text)}
+.cancella svg{width:18px;height:18px}
+.conta{font:500 13px/1.5 var(--f-mono);color:var(--text-faint);margin:10px 0 0;min-height:20px}
+/* card generiche */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:20px}
+.card2{background:var(--surface-2);border-radius:var(--r-l);padding:20px 22px;margin:24px 0 0}
+#avviso .card2{margin-top:32px}
+.card2 p{margin:0;color:var(--text-dim);text-wrap:pretty}
+.card2 .riga-b{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;margin-top:12px}
+.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.bsec{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--r-s);border:1px solid var(--line-strong);background:var(--surface);color:var(--text);font:600 15px/1.2 var(--f-sans);cursor:pointer;transition:background-color var(--t-ui),border-color var(--t-ui)}
+.bsec:hover{border-color:var(--accent)}
+/* indice nella pagina */
+.capitoli{margin:32px 0 0}
+.capitoli .occhiello{margin-bottom:6px}
+.capitoli ol{display:grid}
+.capitoli a{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 0;text-decoration:none;color:var(--text);border-top:1px solid var(--line)}
+.capitoli li:first-child a{border-top:0}
+.capitoli a:hover .ct{color:var(--accent)}
+.capitoli .cl{font:500 13px/1 var(--f-mono);color:var(--accent);width:18px;flex:none}
+.capitoli .ct{flex:1;min-width:0;font-weight:500;line-height:1.3;text-wrap:balance;transition:color var(--t-ui)}
+.capitoli .cn{font:500 12px/1 var(--f-mono);color:var(--text-faint);white-space:nowrap}
+@media (max-width:374px){.capitoli .cn{display:none}}
+@media (min-width:600px){.capitoli ol{grid-template-columns:1fr 1fr;column-gap:28px}.capitoli li:nth-child(2) a{border-top:0}}
+@media (min-width:1100px){.capitoli{display:none}}
+/* novità */
+.novita{margin:32px 0 0;border-color:var(--accent-edge)}
+.novita>.punti{margin-top:18px}.novita>.punti:first-child{margin-top:0}
+.novita h2{margin-bottom:8px}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font:500 12px/1.3 var(--f-mono);letter-spacing:.02em;white-space:nowrap;text-transform:none;vertical-align:2px}
+.pill.new{background:#5238F2;color:#fff}
+.pill.nov{background:var(--accent-soft);color:var(--accent-ink)}
+.pill.neu{background:var(--surface-2);color:var(--text-dim);box-shadow:inset 0 0 0 1px var(--bordo)}
+.nov-r{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 12px;margin:0 -12px;width:calc(100% + 24px);border:0;border-radius:var(--r-s);background:transparent;text-align:left;cursor:pointer;transition:background-color var(--t-ui)}
+.nov-r:hover{background:var(--accent-soft)}
+.nov-r .nt{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;flex:1}
+.nov-r .tondo{width:32px;height:32px}.nov-r .tondo::before{width:10px;height:12px;margin-left:2px}
+.nov-r:hover .tondo{background:var(--accent-soft)}
+.nov-r b{font-weight:600;line-height:1.35;text-wrap:pretty}
+.nov-r .punti{font:500 12.5px/1.5 var(--f-mono);color:var(--text-faint)}
+.nov-r .punti>span:first-child{white-space:normal;text-wrap:pretty}
+.novita li+li{border-top:1px solid var(--line)}
+/* capitoli */
+.cap{margin:56px 0 0}
+.cap>.punti,.novita>.punti{font:500 12px/1.4 var(--f-mono);text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:10px}
+.righe{margin-top:16px;border-bottom:1px solid var(--line)}
+.v{border-top:1px solid var(--line);transition:background-color var(--t-ui),box-shadow var(--t-ui)}
+.v h3{margin:0;font-size:inherit}
+.v-b{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:10px 12px;border:0;background:transparent;text-align:left;cursor:pointer}
+@media (min-width:960px){.v-b{min-height:72px}}
+@media (max-width:399px){.v-b{padding-inline:8px;gap:10px}.v-t{font-size:16px}}
+.tondo{flex:none;display:grid;place-content:center;width:40px;height:40px;border-radius:50%;background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--bordo);transition:background-color var(--t-ui)}
+.tondo::before{content:"";width:12px;height:14px;margin-left:3px;background:var(--accent);clip-path:polygon(0 0,100% 50%,0 100%)}
+.v-b:hover .tondo{background:var(--accent-soft)}
+.v-t{flex:1;min-width:0;font:600 17px/1.35 var(--f-sans);color:var(--text);text-wrap:pretty}
+@media (min-width:600px){.v-t{font-size:18px}}
+.v-t .pill{margin-left:2px}
+@media (max-width:599px){.v-t .pill{display:table;margin:4px 0 0}}
+.dur{flex:none;font:500 13px/1 var(--f-mono);color:var(--text-faint);white-space:nowrap}
+.v[data-aperta]{background:var(--surface);border-top-color:transparent;box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--r-l);margin:10px 0;padding:0 0 12px}
+@media (prefers-color-scheme:dark){.v[data-aperta]{box-shadow:inset 0 0 0 1px var(--bordo)}}
+.v[data-aperta]+.v{border-top-color:transparent}
+.v[data-aperta] .tondo{background:#5238F2}
+.v[data-aperta] .tondo::before{background:#fff}
+@media (min-width:600px){.v[data-aperta]{padding-bottom:24px}}
+.v.evid{box-shadow:inset 0 0 0 2px var(--accent)}
+.nov-r.evid{box-shadow:inset 0 0 0 2px var(--accent)}
+.v.lampo,.nov-r.lampo{animation:lampo 1.6s ease-out}
+@keyframes lampo{0%,35%{background-color:var(--accent-soft)}}
+/* card aperta */
+.pann{padding:6px 12px 0}
+@media (max-width:399px){.pann{padding-inline:8px}}
+@media (min-width:600px){.pann{display:grid;grid-template-columns:min(320px,max(220px,calc((100svh - 284px) * 9 / 16))) 1fr;gap:32px;align-items:start}.pann .lettore{width:100%}}
+.pann[hidden]{display:none}
+.lettore{position:relative;width:min(100%,340px,max(220px,calc((100svh - 284px) * 9 / 16)));aspect-ratio:9/16;margin-inline:auto;border-radius:var(--r-s);overflow:hidden;background:#0D0B20}
+.cop{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px 20px;border:0;width:100%;text-align:left;cursor:pointer;color:#F2F0FF;background:radial-gradient(70% 50% at 50% 55%,rgba(82,56,242,.42),transparent 70%),#0D0B20;border-radius:var(--r-s)}
+.cop .cm{font:500 12px/1.4 var(--f-mono);color:#B4B0D8;letter-spacing:.04em}
+.cop .pl{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#5238F2;display:grid;place-content:center;box-shadow:0 12px 32px -8px rgba(82,56,242,.7);transition:transform var(--t-ui)}
+.cop .pl::before{content:"";width:20px;height:24px;margin-left:5px;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+.cop:hover .pl{transform:scale(1.06)}
+.lettore iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity 220ms}
+.lettore iframe.su{opacity:1}
+.azi{margin-top:16px;min-width:0}
+@media (min-width:600px){.azi{margin-top:0}}
+.seg{display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:var(--r-s);background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--bordo);margin:0 0 14px}
+.seg button{min-height:44px;border:0;border-radius:11px;background:transparent;font-weight:600;font-size:15px;color:var(--text-dim);cursor:pointer;transition:background-color var(--t-ui),color var(--t-ui)}
+.seg button[aria-pressed=true]{background:var(--surface);color:var(--text);box-shadow:0 1px 3px rgba(20,18,43,.12),inset 0 0 0 1px var(--bordo)}
+.solo{margin:0 0 14px;color:var(--text-dim);font-size:15px;text-wrap:pretty}
+.bott{display:flex;flex-wrap:wrap;gap:10px;width:100%}
+.bott .bsec{flex:1 1 120px;background:var(--surface-2);white-space:nowrap}
+@media (min-width:600px){.bott{flex-direction:column}.bott .bsec{flex:none;width:100%}}
+@media (min-width:1100px){.azi{position:sticky;top:104px;align-self:start}}
+.bsec .ok{color:var(--accent)}
+.nolink{margin:12px 0 0;font-size:15px;color:var(--text-dim);text-wrap:pretty}
+.nolink input{display:block;width:100%;margin-top:6px;padding:10px 12px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface);color:var(--text);font:500 16px/1.4 var(--f-mono)}
+.bunny{margin:16px 0 0;font:500 12.5px/1.6 var(--f-mono);color:var(--text-faint);text-wrap:pretty}
+.bunny a{display:inline-block;padding-block:12px;margin-block:-12px;color:var(--text-faint)}
+.cose{margin:18px 0 0;padding:16px;border-radius:var(--r-s);background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--bordo)}
+.cose p{margin:0;font-size:15px;line-height:1.55;color:var(--text-dim);text-wrap:pretty}
+.cose .occhiello{margin:0 0 8px;font-size:12px;color:var(--accent)}
+.cose .badges{gap:8px;margin-top:14px}
+.cose .badge{padding-block:2px}.cose .badge img{height:40px}
+.attesa{min-height:100svh}
+body:has(#vuoto:not([hidden])) .pagina{padding-bottom:24px}
+.stato{font:500 13px/1.5 var(--f-mono);color:var(--text-faint);margin:32px 0 0}
+/* chiusura */
+.scarica{padding:clamp(80px,9vw,120px) 0;background:radial-gradient(60% 55% at 50% 45%,rgba(82,56,242,.38),transparent 70%),var(--deep-bg);color:var(--deep-text);text-align:center;border-bottom:1px solid var(--deep-line)}
+.scarica h2{color:var(--deep-text);margin:0 auto 14px}
+.scarica p{max-width:560px;margin:0 auto;color:var(--deep-dim);text-wrap:pretty}
+.scarica .badges{justify-content:center;gap:14px;margin-top:28px}
+.scarica .badge img{height:48px}
+.scarica .lnk{color:var(--deep-text);margin-top:14px}
+.scarica .lnk:hover{color:#fff}
+@media (max-width:599px){.scarica{text-align:left}.scarica h2,.scarica p{margin-inline:0}.scarica .badges{justify-content:flex-start}}
+.piede{padding-block:64px 40px;font-size:15px;background:radial-gradient(60% 50% at 70% 20%,rgba(82,56,242,.35),transparent 70%),var(--deep-bg);color:var(--deep-text)}
+.piede-g{display:grid;grid-template-columns:1fr 1fr;gap:40px 24px}
+@media (min-width:960px){.piede-g{grid-template-columns:2fr 1fr 1fr 1fr}}
+.piede h2{font:500 12px/1.4 var(--f-mono);text-transform:uppercase;letter-spacing:.14em;color:var(--deep-faint);margin:0 0 14px}
+.piede li a{display:inline-flex;min-height:44px;align-items:center;color:var(--deep-dim);text-decoration:none}
+.piede li a:hover{color:var(--deep-text)}
+.piede .logo+p{margin:8px 0 0;color:var(--deep-dim)}
+.copy{margin:56px 0 0;padding-top:24px;border-top:1px solid var(--deep-line);color:var(--deep-faint);font-size:13.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:320ms}
+@media print{.testata,.skip,.indice{display:none}.pagina{padding-top:24px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="testata">
+ <div class="wrap">
+  <a class="logo" href="/"><img src="/favicon.svg" width="28" height="28" alt="">EventCam</a>
+  <nav class="nav" aria-label="Sezioni">
+   <a href="/#come-funziona">Come funziona</a><a href="/#monta">Monta</a><a href="/#fotocamera">Fotocamera</a><a href="/#archivio">Archivio</a><a href="/#prezzo">Prezzo</a><a href="/#domande">Domande</a>
+  </nav>
+  <div class="azioni">
+   <a class="btn" id="scarica-top" href="#scarica">Scarica</a>
+   <button class="menu-b" type="button" aria-expanded="false" aria-controls="menu"><span class="sr-only">Menu</span><i></i><i></i></button>
+  </div>
+ </div>
+ <nav class="menu" id="menu" aria-label="Sezioni" hidden>
+  <ul class="wrap">
+   <li><a href="/#come-funziona">Come funziona<small>Tre passi</small></a></li>
+   <li><a href="/#monta">Monta<small>Reel, vlog e discorsi</small></a></li>
+   <li><a href="/#fotocamera">Fotocamera<small>Due fotocamere insieme</small></a></li>
+   <li><a href="/#archivio">Archivio<small>Raccolte, persone, ZIP</small></a></li>
+   <li><a href="/#prezzo">Prezzo<small>3 giorni gratis</small></a></li>
+   <li><a href="/#domande">Domande<small>Prima di installarla</small></a></li>
+  </ul>
+ </nav>
+</header>
+<div class="pagina">
+ <nav class="indice" aria-label="Capitoli delle guide"><ol id="indice-l"></ol></nav>
+ <main class="foglio" id="main">
+  <p class="occhiello">Video guide</p>
+  <h1>EventCam,&nbsp;un video per ogni&nbsp;passo.</h1>
+  <p class="sommario"><span id="breve">Video brevi, tutti sotto i due&nbsp;minuti. </span>Cerca quello che ti serve e guardalo qui, anche senza&nbsp;l'app.</p>
+  <p class="metariga punti" id="metariga"></p>
+  <p class="invito"><strong>Non hai ancora EventCam?</strong> 3 giorni gratis, poi 9,99&nbsp;€ al&nbsp;mese.</p>
+  <div class="badges">
+   <a class="badge" href="https://apps.apple.com/app/eventcam/id6812399766"><img src="/loghi/app-store-it-nero.svg" width="144" height="48" alt="Scarica su App Store"></a>
+   <a class="badge gp" href="https://play.google.com/store/apps/details?id=media.eventcam"><img src="/loghi/google-play-it-nero.png" width="162" height="48" alt="Disponibile su Google Play"></a>
+  </div>
+  <noscript><style>.cerca,#lista{display:none}</style><div class="card2"><p>Per vedere le video guide attiva JavaScript.</p></div></noscript>
+  <div class="cerca" id="cerca">
+   <label for="q">Cerca una guida</label>
+   <div class="campo">
+    <input id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Es. sottotitoli, musica, logo">
+    <button class="cancella" id="cancella" type="button" hidden><span class="sr-only">Cancella</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
+   </div>
+   <p class="conta" id="conta" aria-live="polite"></p>
+  </div>
+  <div id="lista" class="attesa"><p class="stato">Carico le guide…</p></div>
+ </main>
+</div>
+<section class="scarica" id="scarica" aria-labelledby="scarica-t">
+ <div class="wrap">
+  <h2 id="scarica-t">Provala tre giorni. Gratis.</h2>
+  <p>9,99&nbsp;€ al mese o 79&nbsp;€ all'anno. Se disdici durante i tre giorni non paghi niente. L'abbonamento lo gestisce l'App Store o Google&nbsp;Play.</p>
+  <div class="badges">
+   <a class="badge" href="https://apps.apple.com/app/eventcam/id6812399766"><img src="/loghi/app-store-it-nero.svg" width="144" height="48" alt="Scarica su App Store" loading="lazy"></a>
+   <a class="badge gp" href="https://play.google.com/store/apps/details?id=media.eventcam"><img src="/loghi/google-play-it-nero.png" width="162" height="48" alt="Disponibile su Google Play" loading="lazy"></a>
+  </div>
+  <a class="lnk" href="/">Scopri tutto quello che fa&nbsp;EventCam</a>
+ </div>
+</section>
+<footer class="deep piede">
+ <div class="wrap">
+  <div class="piede-g">
+   <div><a class="logo" href="/"><img src="/favicon.svg" width="28" height="28" alt="">EventCam</a><p>La fotocamera degli&nbsp;eventi.</p></div>
+   <div><h2>Prodotto</h2><ul><li><a href="/#come-funziona">Come funziona</a></li><li><a href="/#monta">Monta</a></li><li><a href="/#fotocamera">Fotocamera</a></li><li><a href="/#archivio">Archivio</a></li><li><a href="/#prezzo">Prezzo</a></li><li><a href="/#domande">Domande</a></li></ul></div>
+   <div><h2>Legale</h2><ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/condizioni.html">Condizioni d'uso</a></li><li><a href="/crediti.html">Crediti fotografici</a></li></ul></div>
+   <div><h2>Supporto</h2><ul><li><a id="scrivici" href="mailto:86andro@gmail.com">Scrivici</a></li><li><a href="/#requisiti">Requisiti di&nbsp;sistema</a></li></ul></div>
+  </div>
+  <p class="copy">© 2026 Lascia il Tuo Segno LLC. Tutti i diritti&nbsp;riservati.</p>
+ </div>
+</footer>
+<div class="sr-only" id="annuncio" aria-live="polite"></div>
+<script>
+(()=>{const mb=document.querySelector('.menu-b'),mn=document.getElementById('menu');if(!mb)return;const apri=o=>{mb.setAttribute('aria-expanded',o);if(o){mn.hidden=false;requestAnimationFrame(()=>mn.classList.add('aperto'))}else{mn.classList.remove('aperto');setTimeout(()=>{if(!mn.classList.contains('aperto'))mn.hidden=true},280)}};mb.addEventListener('click',()=>apri(mb.getAttribute('aria-expanded')!='true'));document.addEventListener('keydown',e=>{if(e.key=='Escape'&&mb.getAttribute('aria-expanded')=='true'){apri(false);mb.focus()}});matchMedia('(min-width:960px)').addEventListener('change',e=>e.matches&&apri(false))})();
+
+(()=>{const u=navigator.userAgent,t=document.getElementById('scarica-top');if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))t.href='https://apps.apple.com/app/eventcam/id6812399766';else if(/Android/.test(u))t.href='https://play.google.com/store/apps/details?id=media.eventcam'})();
+</script>
+<script>
+(()=>{
+const $=s=>document.getElementById(s),TITOLO=document.title,BASE=location.pathname,
+ ANDROID=/Android/i.test(navigator.userAgent),RIDOTTO=matchMedia('(prefers-reduced-motion: reduce)').matches,
+ APPSTORE='https://apps.apple.com/app/eventcam/id6812399766',PLAY='https://play.google.com/store/apps/details?id=media.eventcam';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const mmss=d=>Math.floor(d/60)+':'+String(d%60).padStart(2,'0');
+const durA=d=>{const m=Math.floor(d/60),s=d%60,a=[];if(m)a.push(m+(m==1?' minuto':' minuti'));if(s)a.push(s+(s==1?' secondo':' secondi'));return 'durata '+a.join(' e ')};
+// &nbsp; dopo le parole di 1-2 lettere, dentro i nomi di prodotto e di modalità e fra le ultime due parole;
+// se poi la prima riga resta di una parola sola, soli() li toglie uno alla volta da sinistra
+const NOMI=['EventCam Pro','Due file','Parlato Reaction'];
+const tit=t=>{let e=esc(t).replace(/(?<=^| )([a-zàèéìòù]{1,2}) (?=\S)/gi,'$1&nbsp;');for(const n of NOMI)e=e.split(n).join(n.replace(/ /g,'&nbsp;'));const i=e.lastIndexOf(' ');return '<span class="tt">'+(i>0?e.slice(0,i)+'&nbsp;'+e.slice(i+1):e)+'</span>'};
+const capCorto=t=>t.replace(/\s*\(.*\)\s*$/,'');
+const ver=v=>String(v).replace(/(\.0)+$/,'');
+const linkDi=c=>location.origin+'/guida/?v='+encodeURIComponent(c);
+let D,LIB,videos=[],perCod={},aperto=null,piat=ANDROID?'android':'ios';
+const guid=(v,p)=>v[p]||v[p=='ios'?'android':'ios'];
+const doppio=v=>v.ios&&v.android&&v.ios!=v.android;
+const solo=v=>{const p=v.piattaforme||[];return p.length==1?p[0]:''};
+
+function disegna(){
+ const caps=[],ind=[],novR={};let tot=0;videos=[];perCod={};
+ for(const c of D.capitoli||[]){
+  const vis=(c.video||[]).filter(v=>v&&v.codice&&(v.ios||v.android));
+  if(!vis.length)continue;
+  const sec=vis.reduce((a,v)=>a+(+v.durata||0),0);tot+=sec;
+  let r='';
+  for(const v of vis){
+   v._cap=c;videos.push(v);perCod[String(v.codice).toUpperCase()]=v;
+   v._h=norm([v.titolo,(v.parole||[]).join(' '),c.titolo,v.codice].join(' '));
+   const s=solo(v),pS=s=='ios'?' <span class="pill neu">Solo su iPhone</span>':s=='android'?' <span class="pill neu">Solo su Android</span>':'';
+   const nov='';
+   if(v.novita)(novR[ver(v.novita)]=novR[ver(v.novita)]||[]).push(v);
+   const k=esc(v.codice);
+   r+='<li class="v" id="v-'+k+'" data-c="'+k+'"><h3><button class="v-b" type="button" aria-expanded="false" aria-controls="p-'+k+'"><span class="tondo" aria-hidden="true"></span><span class="v-t">'+tit(v.titolo)+nov+pS+'</span><span class="dur" aria-label="'+durA(+v.durata||0)+'">'+mmss(+v.durata||0)+'</span></button></h3><div class="pann" id="p-'+k+'" hidden></div></li>';
+  }
+  const k=esc(c.codice);
+  caps.push('<section class="cap" id="cap-'+k+'" aria-labelledby="h-'+k+'"><p class="punti"><span>Capitolo '+k+'</span><span>'+vis.length+' video</span><span>circa '+Math.max(1,Math.round(sec/60))+' min</span></p><h2 id="h-'+k+'">'+tit(c.titolo)+'</h2><ul class="righe">'+r+'</ul></section>');
+  ind.push([c.codice,c.titolo,vis.length]);
+ }
+ // novità: per versione, la più alta prima
+ const vers=Object.keys(novR).sort((a,b)=>b.localeCompare(a,undefined,{numeric:true})).slice(0,1);
+ let nov='';
+ for(const ve of vers){
+  const n=novR[ve].length;
+  nov+='<p class="punti"><span>Appena arrivati</span><span>'+n+' video</span></p><h2 id="nov-t">Novità</h2><ul>';
+  for(const v of novR[ve])nov+='<li><button class="nov-r" type="button" data-c="'+esc(v.codice)+'"><span class="tondo" aria-hidden="true"></span><span class="nt"><b>'+tit(v.titolo)+'</b><span class="punti"><span>'+esc(capCorto(v._cap.titolo))+'</span><span>'+mmss(+v.durata||0)+'</span></span></span></button></li>';
+  nov+='</ul>';
+ }
+ const ci=ind.map(([c,t,n])=>'<li><a href="#cap-'+esc(c)+'"><span class="cl">'+esc(c)+'</span><span class="ct">'+tit(capCorto(t))+'</span><span class="cn">'+n+' video</span></a></li>').join('');
+ const ignoto=cod&&!perCod[cod.toUpperCase()];
+ $('lista').innerHTML='<div id="avviso">'+(ignoto?'<div class="card2" role="status"><p>Questo video non è ancora online. Qui sotto trovi tutte le altre guide.</p></div>':'')+'</div>'+(ind.length?'<nav class="card capitoli" id="capitoli" aria-labelledby="cap-t"><p class="occhiello" id="cap-t">Capitoli</p><ol>'+ci+'</ol></nav>':'')+
+  (nov?'<section class="card novita" id="novita" aria-labelledby="nov-t">'+nov+'</section>':'')+caps.join('')+
+  '<div class="card2" id="vuoto" hidden><p id="vuoto-t"></p><div class="riga-b"><button class="bsec" type="button" id="tutte">Mostra tutte le guide</button><a class="lnk" id="scrivici2" href="#">Scrivici</a></div></div>';
+ $('scrivici2').href=$('scrivici').href;
+ $('lista').classList.remove('attesa');
+ $('indice-l').innerHTML=(nov?'<li><a href="#novita">Novità</a></li>':'')+ind.map(([c,t])=>'<li><a href="#cap-'+esc(c)+'"><b>'+esc(c)+'</b>'+esc(capCorto(t))+'</a></li>').join('');
+ // riga meta e sommario calcolati dal json
+ if(Math.max(0,...videos.map(v=>+v.durata||0))>=120)$('breve').remove();
+ const ip=videos.some(v=>v.ios),an=videos.some(v=>v.android);
+ $('metariga').innerHTML='<span>'+videos.length+' video</span><span>circa '+Math.max(1,Math.round(tot/60))+' minuti</span><span>'+(ip&&an?'iPhone e Android':ip?'iPhone':'Android')+'</span>';
+ osserva();
+ (document.fonts?document.fonts.ready:Promise.resolve()).then(soli);
+}
+
+// indice laterale: l'ultima sezione cominciata sopra la linea dei 120 px
+function osserva(){
+ const links=[...document.querySelectorAll('#indice-l a')],sez=[...document.querySelectorAll('#novita,.cap')];let att=null,rf=0;
+ const segna=()=>{rf=0;if(!matchMedia('(min-width:1100px)').matches)return;
+  const cur=sez.filter(s=>!s.hidden&&s.getBoundingClientRect().top<=120).pop()||null;if(cur==att)return;att=cur;
+  for(const a of links)a.getAttribute('href')=='#'+(cur&&cur.id)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')};
+ addEventListener('scroll',()=>{if(!rf)rf=requestAnimationFrame(segna)},{passive:true});segna();
+}
+
+// parola sola in prima riga: si tolgono gli &nbsp; di quel titolo uno alla volta, da sinistra (misurato dopo i font, rifatto al cambio di larghezza)
+function primaRiga(tn){
+ const r=document.createRange(),re=/[^ \u00a0]+/g;let m,top=null,n=0;
+ while(m=re.exec(tn.data)){r.setStart(tn,m.index);r.setEnd(tn,m.index+m[0].length);const t=r.getClientRects()[0];if(!t)continue;if(top==null)top=t.top;if(Math.abs(t.top-top)<4)n++;else return n}
+ return 0;
+}
+function soli(){
+ for(const el of document.querySelectorAll('.tt')){
+  const tn=el.firstChild;if(!tn||tn.nodeType!=3)continue;
+  if(el._o==null)el._o=tn.data;else if(tn.data!=el._o)tn.data=el._o;
+  if(!el.offsetParent)continue;
+  while(primaRiga(tn)==1&&tn.data.includes('\u00a0'))tn.data=tn.data.replace('\u00a0',' ');
+ }
+}
+let _sw=innerWidth;addEventListener('resize',()=>{if(innerWidth!=_sw){_sw=innerWidth;soli()}});
+
+function pannello(v,daLink){
+ const dop=doppio(v);
+ const unico=!dop&&!(v.ios&&v.android)&&!solo(v)?'<p class="solo">Per ora c\'è solo la versione per '+(v.ios?'iPhone':'Android')+'.</p>':'';
+ return '<div class="lettore"><button class="cop" type="button"><span class="sr-only">Guarda il video: '+esc(v.titolo)+'</span><span class="pl" aria-hidden="true"></span><span class="cm">EventCam · '+mmss(+v.durata||0)+'</span></button></div>'+
+ '<div class="azi">'+(dop?'<div class="seg" role="group" aria-label="Versione del video"><button type="button" data-p="ios" aria-pressed="'+(piat=='ios')+'">iPhone</button><button type="button" data-p="android" aria-pressed="'+(piat=='android')+'">Android</button></div>':'')+unico+
+ '<div class="bott"><button class="bsec copia" type="button">Copia link</button>'+(navigator.share?'<button class="bsec cond" type="button">Condividi</button>':'')+'</div>'+
+ '<p class="nolink" hidden>Non riesco a copiare. Tieni premuto il link qui&nbsp;sotto<input type="text" readonly value="'+esc(linkDi(v.codice))+'" aria-label="Link del video"></p>'+
+ '<p class="bunny">Il video arriva da Bunny Stream quando premi play. Niente cookie. <a href="/privacy.html#questo-sito">Privacy</a></p>'+
+ (daLink?'<div class="cose"><p class="occhiello">Cos\'è EventCam</p><p>Foto e video di ogni evento fuori dal rullino. Reel a tempo di musica, vlog con sottotitoli e discorsi che si montano da soli. iPhone e Android, 3 giorni gratis.</p><div class="badges"><a class="badge" href="'+APPSTORE+'"><img src="/loghi/app-store-it-nero.svg" width="120" height="40" alt="Scarica su App Store"></a><a class="badge gp" href="'+PLAY+'"><img src="/loghi/google-play-it-nero.png" width="135" height="40" alt="Disponibile su Google Play"></a></div></div>':'')+
+ '</div>';
+}
+
+const togliEvid=()=>document.querySelectorAll('.evid,.lampo').forEach(e=>e.classList.remove('evid','lampo'));
+
+function chiudi(li,url){
+ if(!li)return;
+ const p=li.querySelector('.pann');p.innerHTML='';p.hidden=true;
+ li.removeAttribute('data-aperta');li.querySelector('.v-b').setAttribute('aria-expanded','false');
+ if(aperto==li)aperto=null;
+ if(url){history.replaceState(null,'',BASE);document.title=TITOLO}
+}
+
+function apri(cod,{daLink=false,porta=true}={}){
+ const v=perCod[String(cod).toUpperCase()];if(!v)return;
+ const li=$('v-'+v.codice);if(aperto==li)return li;
+ togliEvid();
+ const prima=li.getBoundingClientRect().top;
+ if(aperto)chiudi(aperto,false);
+ const p=li.querySelector('.pann');p.innerHTML=pannello(v,daLink);p.hidden=false;
+ li.setAttribute('data-aperta','');li.querySelector('.v-b').setAttribute('aria-expanded','true');aperto=li;
+ history.replaceState(null,'',BASE+'?v='+encodeURIComponent(v.codice));
+ document.title=v.titolo+' – Video guide di EventCam';
+ if(porta){
+  // prima si compensa la card chiusa sopra, poi si porta in vista la nuova
+  const d=li.getBoundingClientRect().top-prima;
+  if(d)scrollBy({top:d,behavior:'instant'});
+  const r=li.getBoundingClientRect();
+  if(r.top<72||r.bottom>innerHeight)scrollTo({top:scrollY+r.top-88,behavior:RIDOTTO?'instant':'smooth'});
+ }
+ return li;
+}
+
+function play(li){
+ const v=perCod[li.dataset.c.toUpperCase()],box=li.querySelector('.lettore');
+ box.querySelector('iframe')?.remove();
+ const f=document.createElement('iframe');
+ f.src='https://iframe.mediadelivery.net/embed/'+encodeURIComponent(LIB)+'/'+encodeURIComponent(guid(v,piat))+'?autoplay=true&preload=true';
+ f.allow='accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen';
+ f.title=v.titolo+' – video guida EventCam';
+ f.addEventListener('load',()=>f.classList.add('su'),{once:true});
+ setTimeout(()=>f.classList.add('su'),900);
+ box.appendChild(f);
+}
+
+function evidenzia(v){
+ togliEvid();
+ for(const e of [$('v-'+v.codice),document.querySelector('.nov-r[data-c="'+v.codice+'"]')])if(e){e.classList.add('evid');if(!RIDOTTO)e.classList.add('lampo')}
+}
+
+async function copia(li,btn){
+ const url=linkDi(li.dataset.c);let ok=false;
+ try{await navigator.clipboard.writeText(url);ok=true}catch(e){
+  try{const t=document.createElement('textarea');t.value=url;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(e2){}
+ }
+ if(ok){
+  btn.style.minWidth=btn.offsetWidth+'px';
+  btn.innerHTML='<span class="ok" aria-hidden="true">✓</span>Copiato';$('annuncio').textContent='';setTimeout(()=>$('annuncio').textContent='Link copiato',30);
+  clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.textContent='Copia link'},2000);
+ }else{const n=li.querySelector('.nolink');n.hidden=false;const i=n.querySelector('input');i.focus();i.select()}
+}
+
+async function condividi(li){
+ const v=perCod[li.dataset.c.toUpperCase()];
+ try{await navigator.share({title:v.titolo+' – EventCam',text:'Video guida di EventCam: '+v.titolo,url:linkDi(v.codice)})}catch(e){}
+}
+
+// ricerca: titolo, parole, capitolo e codice; senza accenti; più parole insieme
+function filtra(){
+ const q=$('q').value,tok=norm(q).split(/\s+/).filter(Boolean),attiva=tok.length>0;
+ $('cancella').hidden=!q;
+ let n=0;
+ for(const v of videos){const ok=!attiva||tok.every(t=>v._h.includes(t)),li=$('v-'+v.codice);li.hidden=!ok;if(ok)n++;else if(aperto==li){togliEvid();chiudi(li,true)}}
+ document.querySelectorAll('.cap').forEach(s=>s.hidden=attiva&&!s.querySelector('.v:not([hidden])'));
+ for(const id of ['novita','capitoli']){const e=$(id);if(e)e.hidden=attiva}
+ if(attiva&&$('avviso'))$('avviso').innerHTML='';
+ $('vuoto').hidden=!(attiva&&!n);
+ if(attiva&&!n)$('vuoto-t').textContent='Nessun video per «'+q.trim()+'». Prova con una parola più semplice, per esempio «musica» o «logo».';
+ $('conta').textContent=attiva?(n==1?'1 video trovato':n+' video trovati'):'';
+ soli();
+}
+
+function errore(){
+ $('lista').classList.remove('attesa');
+ $('lista').innerHTML='<div class="card2" role="alert"><p>Le guide non si sono caricate. Controlla la connessione e riprova.</p><div class="riga-b"><button class="bsec" type="button" id="riprova">Riprova</button><a class="lnk" href="/">Vai a EventCam</a></div></div>';
+}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.id=='riprova'){$('lista').innerHTML='<p class="stato">Carico le guide…</p>';avvia(fetch('/guida/video.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null));return}
+ if(t.id=='tutte'||t.id=='cancella'){$('q').value='';filtra();$('q').focus();return}
+ const li=t.closest('.v');
+ if(t.classList.contains('v-b')){if(li==aperto){togliEvid();chiudi(li,true)}else{apri(li.dataset.c);li.querySelector('.cop').focus({preventScroll:true})}return}
+ if(t.classList.contains('nov-r')){const l=apri(t.dataset.c,{porta:false});if(l){l.scrollIntoView({block:'start',behavior:RIDOTTO?'instant':'smooth'});l.querySelector('.cop').focus({preventScroll:true})}return}
+ if(!li)return;
+ if(t.classList.contains('cop'))return play(li);
+ if(t.classList.contains('copia'))return copia(li,t);
+ if(t.classList.contains('cond'))return condividi(li);
+ if(t.dataset.p){piat=t.dataset.p;li.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b==t));if(li.querySelector('iframe'))play(li)}
+});
+$('q').addEventListener('input',filtra);
+$('q').addEventListener('keydown',e=>{if(e.key=='Escape'&&$('q').value){e.preventDefault();$('q').value='';filtra()}});
+
+// link diretto ?v=CODICE
+const cod=(new URLSearchParams(location.search).get('v')||'').replace(/\s+/g,'');
+if(cod&&'scrollRestoration' in history)history.scrollRestoration='manual';
+
+async function avvia(pr){
+ const d=await pr;
+ if(!d||!Array.isArray(d.capitoli)){errore();return}
+ D=d;LIB=String(d.libreria||'');
+ try{disegna()}catch(e){errore();return}
+ if(!cod)return;
+ const v=perCod[cod.toUpperCase()];
+ // codice sconosciuto o video non ancora online: l'avviso è nato insieme alla lista (disegna)
+ try{await document.fonts.ready}catch(e){}
+ if(!v){history.replaceState(null,'',BASE);$('avviso').scrollIntoView({block:'start',behavior:'instant'});return}
+ const li=apri(v.codice,{daLink:true,porta:false});
+ // la card si apre fuori dallo schermo; si scorre solo al fotogramma dopo (niente spostamenti visibili)
+ await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+ li.scrollIntoView({block:'start',behavior:'instant'});
+ requestAnimationFrame(()=>{const r=li.getBoundingClientRect();if(Math.abs(r.top-88)>4)scrollTo({top:scrollY+r.top-88,behavior:'instant'});
+  evidenzia(v);li.querySelector('.cop').focus({preventScroll:true})});
+}
+avvia(window._vj);
+})();
+</script>
+</body>
+</html>
