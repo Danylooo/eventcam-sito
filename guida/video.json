@@ -603,7 +603,7 @@
     {
      "codice": "E13",
      "titolo": "Parlato: tu che parli, senza pause e senza errori",
-     "durata": 69,
+     "durata": 99,
      "parole": [
       "parlato",
       "parlo in camera",
@@ -617,8 +617,8 @@
       "sopra e sotto",
       "commentare un video"
      ],
-     "ios": "003aeaee-6e3a-488d-9152-4dd44135eec4",
-     "android": "003aeaee-6e3a-488d-9152-4dd44135eec4",
+     "ios": "70ece1fc-cb01-4fbe-b12e-745f5b8a1477",
+     "android": "70ece1fc-cb01-4fbe-b12e-745f5b8a1477",
      "novita": "1.10.0"
     }
    ]
