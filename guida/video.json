@@ -738,7 +738,7 @@
     {
      "codice": "F9",
      "titolo": "Il suono delle riprese",
-     "durata": 43,
+     "durata": 47,
      "parole": [
       "audio originale",
       "suono della clip",
@@ -748,8 +748,8 @@
       "togli audio",
       "mixer"
      ],
-     "ios": "8bca31fd-ecff-4a46-8af3-bb227df58622",
-     "android": "8bca31fd-ecff-4a46-8af3-bb227df58622"
+     "ios": "810649a4-6d66-489f-b0d8-877fb4bf3cc7",
+     "android": "810649a4-6d66-489f-b0d8-877fb4bf3cc7"
     },
     {
      "codice": "F10",
