@@ -373,7 +373,7 @@
     {
      "codice": "D7",
      "titolo": "Persone: dai un nome ai volti",
-     "durata": 105,
+     "durata": 67,
      "parole": [
       "persone",
       "volti",
@@ -383,8 +383,8 @@
       "trova una persona",
       "tag"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "dc48e4d4-f708-4dab-985e-a84c0a415252",
+     "android": "dc48e4d4-f708-4dab-985e-a84c0a415252"
     },
     {
      "codice": "D8",
