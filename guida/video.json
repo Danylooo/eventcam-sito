@@ -620,6 +620,25 @@
      "ios": "70ece1fc-cb01-4fbe-b12e-745f5b8a1477",
      "android": "70ece1fc-cb01-4fbe-b12e-745f5b8a1477",
      "novita": "1.10.0"
+    },
+    {
+     "codice": "E14",
+     "titolo": "Modificare il montaggio Parlato",
+     "durata": 0,
+     "parole": [
+      "parlato",
+      "frasi",
+      "spegni frase",
+      "riaccendi",
+      "titolo",
+      "gancio",
+      "sottotitoli",
+      "sala",
+      "montaggio parlato"
+     ],
+     "ios": "",
+     "android": "",
+     "novita": "1.10.0"
     }
    ]
   },
