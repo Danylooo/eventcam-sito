@@ -553,7 +553,7 @@
     {
      "codice": "E10",
      "titolo": "Il discorso: chi parla e il riempimento",
-     "durata": 78,
+     "durata": 68,
      "parole": [
       "discorso",
       "intervento",
@@ -564,8 +564,8 @@
       "applausi",
       "talk"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "de7d4a4e-93e7-42df-9554-28c268dadaf4",
+     "android": "de7d4a4e-93e7-42df-9554-28c268dadaf4"
     },
     {
      "codice": "E11",
