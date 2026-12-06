@@ -40,7 +40,7 @@
     {
      "codice": "A3",
      "titolo": "Prova gratuita, EventCam Pro e abbonamento",
-     "durata": 57,
+     "durata": 50,
      "parole": [
       "abbonamento",
       "Pro",
@@ -51,8 +51,8 @@
       "disdici",
       "rinnovo"
      ],
-     "ios": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c",
-     "android": "7dc8f9ba-8170-48c8-9268-66ad8f737c2c"
+     "ios": "7a83a450-e616-4d78-b121-ca064050b6be",
+     "android": "7a83a450-e616-4d78-b121-ca064050b6be"
     }
    ]
   },
