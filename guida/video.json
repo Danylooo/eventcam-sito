@@ -858,7 +858,7 @@
     {
      "codice": "G1",
      "titolo": "Il mio marchio",
-     "durata": 47,
+     "durata": 58,
      "parole": [
       "marchio",
       "logo",
@@ -868,8 +868,8 @@
       "studio",
       "nome dello studio"
      ],
-     "ios": "ecbe4559-78a5-4e56-8115-78e2b9588e15",
-     "android": "ecbe4559-78a5-4e56-8115-78e2b9588e15",
+     "ios": "123f7c02-b93d-4c64-9cbb-eabd005c354b",
+     "android": "123f7c02-b93d-4c64-9cbb-eabd005c354b",
      "novita": "1.10.0"
     },
     {
