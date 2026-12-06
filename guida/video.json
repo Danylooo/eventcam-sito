@@ -639,6 +639,25 @@
      "ios": "b3ae6548-5eb4-4719-a62a-f3d7a54d5793",
      "android": "b3ae6548-5eb4-4719-a62a-f3d7a54d5793",
      "novita": "1.10.0"
+    },
+    {
+     "codice": "E15",
+     "titolo": "Parlato Reaction: sistemare il video dell'altro",
+     "durata": 0,
+     "parole": [
+      "reaction",
+      "parlato",
+      "video dell'altro",
+      "commento",
+      "velocità",
+      "riquadro",
+      "schermo diviso",
+      "scambia",
+      "suono sotto la voce"
+     ],
+     "ios": "",
+     "android": "",
+     "novita": "1.10.0"
     }
    ]
   },
