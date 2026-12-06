@@ -722,7 +722,7 @@
     {
      "codice": "F8",
      "titolo": "La musica nella sala",
-     "durata": 75,
+     "durata": 69,
      "parole": [
       "musica",
       "volume musica",
@@ -732,8 +732,8 @@
       "sottofondo",
       "togli musica"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "5c2b3d7f-80e0-46ad-b8e6-f0ece697de8f",
+     "android": "5c2b3d7f-80e0-46ad-b8e6-f0ece697de8f"
     },
     {
      "codice": "F9",
