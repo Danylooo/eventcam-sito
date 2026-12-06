@@ -643,7 +643,7 @@
     {
      "codice": "E15",
      "titolo": "Parlato Reaction: sistemare il video dell'altro",
-     "durata": 0,
+     "durata": 48,
      "parole": [
       "reaction",
       "parlato",
@@ -655,8 +655,8 @@
       "scambia",
       "suono sotto la voce"
      ],
-     "ios": "",
-     "android": "",
+     "ios": "cf764152-8e6b-4e36-a74e-7886657749dd",
+     "android": "cf764152-8e6b-4e36-a74e-7886657749dd",
      "novita": "1.10.0"
     }
    ]
