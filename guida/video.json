@@ -505,7 +505,7 @@
     {
      "codice": "E7",
      "titolo": "Il vlog di viaggio per YouTube",
-     "durata": 88,
+     "durata": 77,
      "parole": [
       "vlog",
       "YouTube",
@@ -516,8 +516,8 @@
       "srt",
       "racconto"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "f7e9ccec-a3d8-4bda-aa23-8572aa624b39",
+     "android": "f7e9ccec-a3d8-4bda-aa23-8572aa624b39"
     },
     {
      "codice": "E8",
