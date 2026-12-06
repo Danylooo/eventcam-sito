@@ -389,7 +389,7 @@
     {
      "codice": "D8",
      "titolo": "Esporta le foto di una persona",
-     "durata": 45,
+     "durata": 33,
      "parole": [
       "esporta persona",
       "foto di una persona",
@@ -397,8 +397,8 @@
       "cartella persona",
       "consegna a un ospite"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "e15a16f3-db75-4d04-915d-d916f3149765",
+     "android": "e15a16f3-db75-4d04-915d-d916f3149765"
     }
    ]
   },
