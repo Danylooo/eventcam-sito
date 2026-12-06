@@ -599,6 +599,27 @@
      ],
      "ios": "bca229e1-744b-4641-a907-c0f60303deaf",
      "android": "bca229e1-744b-4641-a907-c0f60303deaf"
+    },
+    {
+     "codice": "E13",
+     "titolo": "Parlato: tu che parli, senza pause e senza errori",
+     "durata": 0,
+     "parole": [
+      "parlato",
+      "parlo in camera",
+      "talking head",
+      "senza pause",
+      "errori",
+      "ripetuta",
+      "reaction",
+      "io sopra le immagini",
+      "tu nell'angolo",
+      "sopra e sotto",
+      "commentare un video"
+     ],
+     "ios": "",
+     "android": "",
+     "novita": "1.10.0"
     }
    ]
   },
