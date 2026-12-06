@@ -587,7 +587,7 @@
     {
      "codice": "E12",
      "titolo": "Montaggio libero",
-     "durata": 58,
+     "durata": 61,
      "parole": [
       "montaggio libero",
       "a mano",
@@ -597,8 +597,8 @@
       "video da zero",
       "presentazione foto"
      ],
-     "ios": "d61ae92e-10fa-40ac-863d-b96847de9b01",
-     "android": "d61ae92e-10fa-40ac-863d-b96847de9b01"
+     "ios": "bca229e1-744b-4641-a907-c0f60303deaf",
+     "android": "bca229e1-744b-4641-a907-c0f60303deaf"
     }
    ]
   },
