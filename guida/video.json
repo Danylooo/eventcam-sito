@@ -705,7 +705,7 @@
     {
      "codice": "F7",
      "titolo": "«Sopra»: immagini e video sopra il video",
-     "durata": 45,
+     "durata": 63,
      "parole": [
       "sopra",
       "copertura",
@@ -716,8 +716,8 @@
       "schermo diviso",
       "immagine sopra"
      ],
-     "ios": "c2eba050-23dc-4c79-b1ee-315b421a1b1d",
-     "android": "c2eba050-23dc-4c79-b1ee-315b421a1b1d"
+     "ios": "26975beb-d3a2-492b-8a30-8f401e391da7",
+     "android": "26975beb-d3a2-492b-8a30-8f401e391da7"
     },
     {
      "codice": "F8",
