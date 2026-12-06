@@ -222,7 +222,7 @@
     {
      "codice": "C3",
      "titolo": "Segui la voce",
-     "durata": 58,
+     "durata": 61,
      "parole": [
       "segui la voce",
       "scorre da solo",
@@ -230,8 +230,8 @@
       "automatico",
       "parla e scorre"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "67d5ec2b-cbb1-4980-b035-be98a8028f48",
+     "android": "67d5ec2b-cbb1-4980-b035-be98a8028f48"
     },
     {
      "codice": "C4",
