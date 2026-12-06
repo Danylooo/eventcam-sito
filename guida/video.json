@@ -23,7 +23,7 @@
     {
      "codice": "A2",
      "titolo": "Crea, rinomina ed elimina un evento",
-     "durata": 49,
+     "durata": 55,
      "parole": [
       "nuovo evento",
       "crea",
@@ -34,8 +34,8 @@
       "cancella",
       "progetto"
      ],
-     "ios": "115cb23a-e029-4a4d-9d36-b407db71e19b",
-     "android": "115cb23a-e029-4a4d-9d36-b407db71e19b"
+     "ios": "380bf3cb-94d0-4e95-8261-60a703965969",
+     "android": "380bf3cb-94d0-4e95-8261-60a703965969"
     },
     {
      "codice": "A3",
