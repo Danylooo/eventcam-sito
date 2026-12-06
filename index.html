@@ -12,12 +12,12 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Riprendi l'evento. Il video si monta da solo.">
 <meta property="og:description" content="Foto e video di ogni evento fuori dal rullino. Reel a tempo di musica, vlog con sottotitoli e discorsi che si montano da soli. iPhone e Android, 3 giorni gratis.">
-<meta property="og:image" content="https://eventcam.media/og.jpg">
+<meta property="og:image" content="https://eventcam.media/og-workshop.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="EventCam: due iPhone, uno con l'evento «Nozze Chiara e Luca» e uno con il video degli sposi all'altare">
+<meta property="og:image:alt" content="EventCam: due iPhone, uno con l'evento «Workshop di marketing» e uno con il video del relatore con il microfono">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://eventcam.media/og.jpg">
+<meta name="twitter:image" content="https://eventcam.media/og-workshop.jpg">
 <meta name="theme-color" content="#5238F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B20" media="(prefers-color-scheme: dark)">
 <meta name="apple-itunes-app" content="app-id=6812399766">
@@ -35,6 +35,7 @@
 {"@type":"Question","name":"Quanto costa?","acceptedAnswer":{"@type":"Answer","text":"Tre giorni gratis, poi 9,99 € al mese o 79 € all'anno. Se disdici durante i tre giorni non paghi niente. L'abbonamento lo gestisce l'App Store o Google Play."}},
 {"@type":"Question","name":"Che cosa succede se disdico?","acceptedAnswer":{"@type":"Answer","text":"Tutto quello che hai fatto resta: lo guardi, lo condividi e lo esporti quando vuoi. Si fermano solo nuovi eventi, riprese, importazioni e montaggi. Riattivando, riparte tutto com'era."}},
 {"@type":"Question","name":"Devo saper montare?","acceptedAnswer":{"@type":"Answer","text":"No. Scegli il tipo di video e il brano: le clip le sceglie l'app. Il reel dura da 15 secondi a 10 minuti (fino a 5 su Android); il discorso esce intero o in 30-60 secondi. Poi, se vuoi, togli un'inquadratura o aggiungi una scritta. Nel reel e nel vlog entrano i video; nel discorso anche le foto."}},
+{"@type":"Question","name":"Se sbaglio una frase devo rifare il video?","acceptedAnswer":{"@type":"Answer","text":"No: la ripeti e vai avanti. Con Parlato (dalla 1.10) l'app toglie le pause e tiene la presa migliore. Prima di esportare riaccendi o spegni ogni frase con un tocco."}},
 {"@type":"Question","name":"Che musica posso usare?","acceptedAnswer":{"@type":"Answer","text":"Un brano dai tuoi file, oppure uno dei 20 brani strumentali fatti per EventCam, che trovi nell'app: puoi usarli nei tuoi video. Se scegli un brano tuo, i diritti dipendono da quel brano."}},
 {"@type":"Question","name":"Il testo del teleprompter finisce nel video?","acceptedAnswer":{"@type":"Answer","text":"No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi."}},
 {"@type":"Question","name":"Dove finiscono foto e video?","acceptedAnswer":{"@type":"Answer","text":"Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi."}},
@@ -193,6 +194,8 @@ h2{font-weight:800;font-size:clamp(32px,2.6vw + 18px,56px);line-height:1.06;lett
 @media (min-width:600px){.duo{grid-template-columns:1fr 1fr}}
 .duo .card{padding:20px}
 .duo .card p{font-size:15px}
+@media (min-width:600px){#parlato .duo .card:last-child{grid-column:1/-1}}
+@media (min-width:960px) and (max-width:1599px){#parlato .duo .card:not(:last-child) h4{min-height:2lh}}
 .fmt-wrap{text-align:center}
 .fmt-wrap .eyebrow{justify-content:center}
 .fmt-wrap .h3,.fmt-wrap .lead{margin-inline:auto}
@@ -332,6 +335,11 @@ details.spec summary{font-size:16px}
 .spec a{color:var(--accent)}
 /* ---------- chiusura e piede ---------- */
 #scarica{--alone:radial-gradient(60% 55% at 50% 45%,rgba(82,56,242,.38),transparent 70%)}
+/* #monta si è allungato con Parlato e Marchio: l'alone resta grande e alto com'era (raggio = metà, centro = un quinto dell'altezza di prima) */
+#monta{--alone:radial-gradient(60% var(--ar) at 70% var(--ay),rgba(82,56,242,.35),transparent 70%);--ar:calc(2752px - 95.7vw);--ay:calc(1101px - 38.28vw)}
+@media (min-width:600px){#monta{--ar:calc(1603px + 95.8vw);--ay:calc(641px + 38.32vw)}}
+@media (min-width:960px){#monta{--ar:1750px;--ay:700px}}
+@media (min-width:1280px){#monta{--ar:1705px;--ay:682px}}
 .chiusura{text-align:center;padding-block:var(--band) 96px}
 .chiusura h2{font-size:clamp(38px,4vw + 18px,72px);max-width:14ch;margin-inline:auto}
 .chiusura .lead{margin-inline:auto}
@@ -381,7 +389,7 @@ details.spec summary{font-size:16px}
 .dop .mono{margin:0 0 12px}
 .dop-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .dop-g figure{display:grid;gap:8px;position:relative;align-content:start}
-.dop .th{aspect-ratio:4/5;border-radius:10px;--m:url(immagini/m-sposi-4x5-300.webp);background-position:var(--x,50%) 50%}
+.dop .th{aspect-ratio:4/5;border-radius:10px;--m:url(immagini/m-raffica-4x5-300.webp);background-position:var(--x,50%) 50%}
 .dop-g figure:not(:first-child) .th{opacity:.5}
 .dop-g figure:first-child .th{box-shadow:0 0 0 2px var(--surface-2),0 0 0 4px var(--accent)}
 .dop-g figcaption{font:500 12px/1.35 var(--f-mono);color:var(--text-faint)}
@@ -558,7 +566,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <p class="micro mono"><span class="nw">3 giorni gratis, poi 9,99&nbsp;€ al mese</span><br><span class="nw">Nessun account</span> · <span class="nw">I file restano sul telefono</span></p>
   </div>
   <figure class="hero-vis">
-   <picture><source type="image/avif" srcset="immagini/testata-600.avif 600w, immagini/testata-900.avif 900w, immagini/testata-1200.avif 1200w" sizes="(min-width:1600px) 600px, (min-width:960px) 580px, (min-width:600px) 480px, 92vw"><source type="image/webp" srcset="immagini/testata-600.webp 600w, immagini/testata-900.webp 900w, immagini/testata-1200.webp 1200w" sizes="(min-width:1600px) 600px, (min-width:960px) 580px, (min-width:600px) 480px, 92vw"><img src="immagini/testata-900.webp" width="1200" height="1440" alt="Due iPhone con EventCam: a sinistra l'evento «Nozze Chiara e Luca» con le raccolte Tutto, Foto, Video, Uniti e Montaggi e la griglia delle riprese; a destra il video degli sposi all'altare, visti di spalle tra gli ospiti" fetchpriority="high"></picture>
+   <picture><source type="image/avif" srcset="immagini/testata-600.avif 600w, immagini/testata-900.avif 900w, immagini/testata-1200.avif 1200w" sizes="(min-width:1600px) 600px, (min-width:960px) 580px, (min-width:600px) 480px, 92vw"><source type="image/webp" srcset="immagini/testata-600.webp 600w, immagini/testata-900.webp 900w, immagini/testata-1200.webp 1200w" sizes="(min-width:1600px) 600px, (min-width:960px) 580px, (min-width:600px) 480px, 92vw"><img src="immagini/testata-900.webp" width="1200" height="1440" alt="Due iPhone con EventCam: a sinistra l'evento «Workshop di marketing» con le raccolte Tutto, Foto, Video, Uniti e Montaggi e la griglia delle riprese; a destra il video del relatore che parla al microfono, visto di profilo" fetchpriority="high"></picture>
   </figure>
  </div>
  <div class="wrap fatti">
@@ -571,7 +579,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   <p class="mono">* Su Android fino a 5 minuti.</p>
   <p class="per">Per creator, formatori e imprenditori digitali: viaggi, eventi, corsi, conferenze e contenuti per i social.</p>
   <ul class="tipi">
-   <li><figure><picture><source type="image/avif" srcset="immagini/tipo-matrimoni-360.avif 360w, immagini/tipo-matrimoni-720.avif 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><source type="image/webp" srcset="immagini/tipo-matrimoni-360.webp 360w, immagini/tipo-matrimoni-720.webp 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><img src="immagini/tipo-matrimoni-720.jpg" srcset="immagini/tipo-matrimoni-360.jpg 360w, immagini/tipo-matrimoni-720.jpg 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw" width="720" height="960" alt="Due sposi che ballano in controluce al tramonto" loading="lazy" decoding="async"></picture><figcaption>Matrimoni</figcaption></figure></li>
+   <li><figure><picture><source type="image/avif" srcset="immagini/tipo-workshop-360.avif 360w, immagini/tipo-workshop-720.avif 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><source type="image/webp" srcset="immagini/tipo-workshop-360.webp 360w, immagini/tipo-workshop-720.webp 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><img src="immagini/tipo-workshop-720.jpg" srcset="immagini/tipo-workshop-360.jpg 360w, immagini/tipo-workshop-720.jpg 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw" width="720" height="960" alt="Un formatore attacca i post-it su una lavagna durante un workshop" loading="lazy" decoding="async"></picture><figcaption>Workshop e corsi</figcaption></figure></li>
    <li><figure><picture><source type="image/avif" srcset="immagini/tipo-concerti-360.avif 360w, immagini/tipo-concerti-720.avif 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><source type="image/webp" srcset="immagini/tipo-concerti-360.webp 360w, immagini/tipo-concerti-720.webp 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><img src="immagini/tipo-concerti-720.jpg" srcset="immagini/tipo-concerti-360.jpg 360w, immagini/tipo-concerti-720.jpg 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw" width="720" height="960" alt="Pubblico di spalle con le braccia alzate davanti al palco illuminato" loading="lazy" decoding="async"></picture><figcaption>Feste e concerti</figcaption></figure></li>
    <li><figure><picture><source type="image/avif" srcset="immagini/tipo-discorsi-360.avif 360w, immagini/tipo-discorsi-720.avif 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><source type="image/webp" srcset="immagini/tipo-discorsi-360.webp 360w, immagini/tipo-discorsi-720.webp 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><img src="immagini/tipo-discorsi-720.jpg" srcset="immagini/tipo-discorsi-360.jpg 360w, immagini/tipo-discorsi-720.jpg 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw" width="720" height="960" alt="Un uomo che legge al microfono su un piccolo palco, con luce calda" loading="lazy" decoding="async"></picture><figcaption>Discorsi e conferenze</figcaption></figure></li>
    <li><figure><picture><source type="image/avif" srcset="immagini/tipo-viaggi-360.avif 360w, immagini/tipo-viaggi-720.avif 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><source type="image/webp" srcset="immagini/tipo-viaggi-360.webp 360w, immagini/tipo-viaggi-720.webp 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw"><img src="immagini/tipo-viaggi-720.jpg" srcset="immagini/tipo-viaggi-360.jpg 360w, immagini/tipo-viaggi-720.jpg 720w" sizes="(min-width:1600px) 310px, (min-width:960px) 270px, (min-width:600px) 45vw, 44vw" width="720" height="960" alt="Positano al tramonto, sulla Costiera Amalfitana" loading="lazy" decoding="async"></picture><figcaption>Viaggi</figcaption></figure></li>
@@ -589,7 +597,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   </div>
   <ol class="steps">
    <li class="card"><span class="num">01</span>
-    <figure class="passo"><picture><source type="image/avif" srcset="immagini/tel-eventi-400.avif 400w, immagini/tel-eventi-800.avif 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><source type="image/webp" srcset="immagini/tel-eventi-400.webp 400w, immagini/tel-eventi-800.webp 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><img src="immagini/tel-eventi-800.webp" width="800" height="1501" alt="La schermata «I miei eventi» di EventCam, con le copertine di Nozze Chiara e Luca, Concerto in piazza, Gala dei dieci anni e Viaggio in Italia" loading="lazy" decoding="async"></picture></figure>
+    <figure class="passo"><picture><source type="image/avif" srcset="immagini/tel-eventi-400.avif 400w, immagini/tel-eventi-800.avif 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><source type="image/webp" srcset="immagini/tel-eventi-400.webp 400w, immagini/tel-eventi-800.webp 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><img src="immagini/tel-eventi-800.webp" width="800" height="1501" alt="La schermata «I miei eventi» di EventCam, con le copertine di Workshop di marketing, Concerto in piazza, Gala dei dieci anni, Viaggio in Italia e Lancio del corso" loading="lazy" decoding="async"></picture></figure>
     <h3 class="h4">Crea l'evento</h3><p class="small">Dagli un nome. Da qui in poi foto e video entrano solo lì.</p></li>
    <li class="card"><span class="num">02</span>
     <figure class="passo giu"><picture><source type="image/avif" srcset="immagini/tel-fotocamera-400.avif 400w, immagini/tel-fotocamera-800.avif 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><source type="image/webp" srcset="immagini/tel-fotocamera-400.webp 400w, immagini/tel-fotocamera-800.webp 800w" sizes="(min-width:960px) 220px, (min-width:600px) 30vw, 62vw"><img src="immagini/tel-fotocamera-800.webp" width="800" height="1501" alt="La fotocamera di EventCam: i due pulsanti di scatto, bianco per la foto e rosso per il video, e gli zoom 0,5×, 1× e 4×" loading="lazy" decoding="async"></picture></figure>
@@ -607,7 +615,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   <div class="head c">
    <p class="eyebrow">Monta</p>
    <h2>Tre video che si montano da soli.</h2>
-   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto. Poi, se vuoi, ritocchi.</p>
+   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto. Poi, se vuoi, ritocchi. Dalla 1.10, anche il&nbsp;parlato.</p>
   </div>
   <div class="blocchi">
    <article class="split" id="reel">
@@ -624,12 +632,12 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
      </ul>
      <div class="duo">
       <div class="card"><h4 class="h4">Scegli il montaggio</h4><p class="small">Due versioni dalle stesse riprese: in ordine, o con il meglio in apertura. Crei solo quella che&nbsp;scegli.</p></div>
-      <div class="card"><h4 class="h4">Il mio marchio</h4><p class="small">Logo e nome dello studio, scelti una volta: come firma alla fine o nell'angolo del&nbsp;video.</p></div>
+      <div class="card"><h4 class="h4">Il mio marchio</h4><p class="small">Logo e nome dell'azienda, scelti una volta: come firma alla fine o nell'angolo del&nbsp;video.</p></div>
      </div>
     </div>
     <figure class="vis coppia">
      <picture><source type="image/avif" srcset="immagini/tel-brano-400.avif 400w, immagini/tel-brano-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-brano-400.webp 400w, immagini/tel-brano-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-brano-800.webp" width="800" height="1501" alt="Crea reels, passo 2: il brano «Luci d'estate» con il ritmo rilevato a 124 BPM, la battuta e l'andamento del pezzo" loading="lazy" decoding="async"></picture>
-     <picture><source type="image/avif" srcset="immagini/tel-sala-reel-400.avif 400w, immagini/tel-sala-reel-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-sala-reel-400.webp 400w, immagini/tel-sala-reel-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-sala-reel-800.webp" width="800" height="1501" alt="La sala del reels: l'anteprima degli sposi, la linea del tempo con le inquadrature e il brano «Luci d'estate», e sotto i comandi Media, Testo, Sopra, Musica, Voce e Sottotitoli" loading="lazy" decoding="async"></picture>
+     <picture><source type="image/avif" srcset="immagini/tel-sala-reel-400.avif 400w, immagini/tel-sala-reel-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-sala-reel-400.webp 400w, immagini/tel-sala-reel-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-sala-reel-800.webp" width="800" height="1501" alt="La sala del reels: l'anteprima di una partecipante seduta fra il pubblico del workshop, la linea del tempo con le inquadrature e il brano «Luci d'estate», e sotto i comandi Media, Testo, Gancio, Sopra, Musica e Suoni" loading="lazy" decoding="async"></picture>
     </figure>
    </article>
    <article class="split inv" id="vlog">
@@ -643,7 +651,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
       <li><svg class="ico"><use href="#i-ok"/></svg>16:9 per YouTube o in verticale, con fino a 4&nbsp;brani che cambiano ai&nbsp;capitoli</li>
       <li><svg class="ico"><use href="#i-ok"/></svg>Due versioni tra cui scegliere: in ordine, o con un'anteprima dei momenti migliori prima del&nbsp;titolo</li>
       <li><svg class="ico"><use href="#i-ok"/></svg>Trailer verticale per YouTube e teaser da 8&nbsp;secondi per&nbsp;Instagram</li>
-      <li><svg class="ico"><use href="#i-ok"/></svg>Capitoli, file dei sottotitoli e miniatura per YouTube pronti da&nbsp;caricare</li>
+      <li><svg class="ico"><use href="#i-ok"/></svg>Capitoli da copiare nella descrizione, testi per Instagram e YouTube, file dei sottotitoli e&nbsp;miniatura pronti da&nbsp;caricare</li>
      </ul>
      <p class="small foot">Le riprese verticali entrano intere, con i lati sfocati: mai bande nere.</p>
     </div>
@@ -651,7 +659,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    </article>
    <article class="split" id="discorso">
     <div class="txt">
-     <p class="eyebrow">Discorsi e brindisi <span class="new">Novità</span></p>
+     <p class="eyebrow">Discorsi e conferenze <span class="new">Novità</span></p>
      <h3 class="h3">Un discorso, due video pronti.</h3>
      <p class="lead">Riprendi chi parla, anche per mezz'ora. L'app monta come se avessi due camere: chi parla, il pubblico quando applaude o ride, i dettagli e le foto dell'evento nelle pause. La voce non viene mai tagliata.</p>
      <div class="duo">
@@ -662,14 +670,47 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     </div>
     <figure class="vis foto"><picture><source type="image/avif" srcset="immagini/discorso-700.avif 700w, immagini/discorso-1400.avif 1400w" sizes="(min-width:960px) 640px, 92vw"><source type="image/webp" srcset="immagini/discorso-700.webp 700w, immagini/discorso-1400.webp 1400w" sizes="(min-width:960px) 640px, 92vw"><img src="immagini/discorso-1400.jpg" srcset="immagini/discorso-700.jpg 700w, immagini/discorso-1400.jpg 1400w" sizes="(min-width:960px) 640px, 92vw" width="1400" height="1400" alt="La sala del Discorso su un iPhone: un uomo che parla al microfono, le versioni «Tutto il discorso» e «Momenti migliori», i formati 9:16, 4:5 e 16:9, Voce pulita, Sottotitoli e la trascrizione da cui togliere le frasi" loading="lazy" decoding="async"></picture></figure>
    </article>
+   <article class="split inv" id="parlato">
+    <div class="txt">
+     <p class="eyebrow">Parlato <span class="new">Novità</span></p>
+     <h3 class="h3">Sbagli, ripeti, riparti. Nel&nbsp;video resta la presa&nbsp;buona.</h3>
+     <p class="lead">Giri parlando, anche in più riprese. L'app&nbsp;toglie le&nbsp;pause e le partenze false e, quando ripeti una frase, tiene la presa migliore. Esce un video verticale 9:16, con&nbsp;tagli netti e i&nbsp;sottotitoli.</p>
+     <div class="duo">
+      <div class="card"><h4 class="h4">Solo io che&nbsp;parlo</h4><p class="small">Titolo fisso in alto e sottotitoli. Il&nbsp;titolo lo propone l'app: lo cambi nella sala, prima di&nbsp;esportare.</p></div>
+      <div class="card"><h4 class="h4">Io sopra le&nbsp;immagini</h4><p class="small">Tu scontornato in&nbsp;basso. Dietro passano le&nbsp;foto e i video dell'evento, mentre&nbsp;parli.</p></div>
+      <div class="card"><h4 class="h4">Reaction</h4><p class="small">Il video di un altro sopra e tu sotto che&nbsp;commenti, oppure tu&nbsp;nell'angolo. Il&nbsp;suo&nbsp;video lo&nbsp;velocizzi o lo&nbsp;rallenti, da&nbsp;0,5×&nbsp;a&nbsp;2×.</p></div>
+     </div>
+     <p class="small foot">Arriva con l'aggiornamento 1.10 dell'app. Prima di&nbsp;esportare, nella sala riaccendi una frase tolta, cambi titolo e immagini, aggiungi la&nbsp;musica. Dalla&nbsp;galleria, con&nbsp;Condividi&nbsp;→&nbsp;EventCam, il video arriva già nel Parlato; se il video arriva da un link, l'app scrive sul video la&nbsp;fonte, per esempio «Video&nbsp;di&nbsp;@nome».</p>
+    </div>
+    <figure class="vis coppia">
+     <picture><source type="image/avif" srcset="immagini/tel-parlato-formati-400.avif 400w, immagini/tel-parlato-formati-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-parlato-formati-400.webp 400w, immagini/tel-parlato-formati-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-parlato-formati-800.webp" width="800" height="1501" alt="Il foglio «Parlato» di EventCam su un iPhone: in cima le sue riprese, con quella scelta segnata, sotto i tre formati Solo io che parlo, Io sopra le immagini e Reaction, e in fondo il pulsante «Monta il parlato»" loading="lazy" decoding="async"></picture>
+     <picture><source type="image/avif" srcset="immagini/tel-parlato-sala-400.avif 400w, immagini/tel-parlato-sala-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-parlato-sala-400.webp 400w, immagini/tel-parlato-sala-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-parlato-sala-800.webp" width="800" height="1501" alt="La sala del Parlato su un iPhone: la creator che parla in camera con il titolo fisso in alto «Ho lanciato il mio primo corso online in 30 giorni…» e il sottotitolo «ho fatto tre errori» con la parola detta in giallo, e sotto la linea del tempo con le frasi" loading="lazy" decoding="async"></picture>
+    </figure>
+   </article>
+   <article class="split" id="marchio">
+    <div class="txt">
+     <p class="eyebrow">Il mio marchio <span class="new">Novità</span></p>
+     <h3 class="h3">La tua firma a fine&nbsp;video.</h3>
+     <p class="lead">Negli ultimi 2 secondi il video si sfoca e il logo entra a tutta pagina, con il nome dell'azienda sotto. Il&nbsp;video non si&nbsp;allunga.</p>
+     <ul class="ticks">
+      <li><svg class="ico"><use href="#i-ok"/></svg>Logo dalla galleria o da File, scelto una volta</li>
+      <li><svg class="ico"><use href="#i-ok"/></svg>Senza logo, il nome da solo fa da&nbsp;marchio</li>
+     </ul>
+     <p class="small foot">Nei reel, nei teaser, nei trailer e nei momenti migliori del discorso. La&nbsp;firma nuova e il logo da&nbsp;File arrivano con&nbsp;l'aggiornamento 1.10&nbsp;dell'app.</p>
+    </div>
+    <figure class="vis coppia">
+     <picture><source type="image/avif" srcset="immagini/tel-marchio-foglio-400.avif 400w, immagini/tel-marchio-foglio-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-marchio-foglio-400.webp 400w, immagini/tel-marchio-foglio-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-marchio-foglio-800.webp" width="800" height="1501" alt="Il foglio «Il mio marchio»: il logo RM scelto, con Cambia il logo, Scegli da File e Togli il logo, il nome dell'azienda «Rossi Media», la scelta fra Firma alla fine e Logo nell'angolo, l'interruttore Metti il marchio nei video e l'anteprima della firma" loading="lazy" decoding="async"></picture>
+     <picture><source type="image/avif" srcset="immagini/tel-marchio-firma-400.avif 400w, immagini/tel-marchio-firma-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-marchio-firma-400.webp 400w, immagini/tel-marchio-firma-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-marchio-firma-800.webp" width="800" height="1501" alt="La firma alla fine di un reel esportato: dietro, sfocata, la creator che parla in camera; sopra, a tutta pagina, il logo RM nel cerchio con sotto il nome ROSSI MEDIA in maiuscolo spaziato" loading="lazy" decoding="async"></picture>
+    </figure>
+   </article>
    <div class="fmt-wrap" id="formati">
     <p class="eyebrow">Formati</p>
     <h3 class="h3">Un formato per ogni social.</h3>
     <p class="lead">Giri già nel formato giusto e non ritagli dopo. Nell'evento trovi le riprese per formato. E un reel già montato lo rifai negli altri formati con «Crea anche in…», con le scritte dove i social non le&nbsp;coprono.</p>
     <div class="fmts">
-     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-9x16-360.avif 360w, immagini/formato-9x16-720.avif 720w" sizes="(min-width:960px) 124px, 90px"><source type="image/webp" srcset="immagini/formato-9x16-360.webp 360w, immagini/formato-9x16-720.webp 720w" sizes="(min-width:960px) 124px, 90px"><img src="immagini/formato-9x16-720.jpg" srcset="immagini/formato-9x16-360.jpg 360w, immagini/formato-9x16-720.jpg 720w" sizes="(min-width:960px) 124px, 90px" width="720" height="1280" alt="Foto verticale 9:16: due sposi in un cerchio di luce dorata" loading="lazy" decoding="async"></picture><figcaption><b>9:16</b>Reels e Storie</figcaption></figure>
-     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-4x5-400.avif 400w, immagini/formato-4x5-800.avif 800w" sizes="(min-width:960px) 176px, 130px"><source type="image/webp" srcset="immagini/formato-4x5-400.webp 400w, immagini/formato-4x5-800.webp 800w" sizes="(min-width:960px) 176px, 130px"><img src="immagini/formato-4x5-800.jpg" srcset="immagini/formato-4x5-400.jpg 400w, immagini/formato-4x5-800.jpg 800w" sizes="(min-width:960px) 176px, 130px" width="800" height="1000" alt="Foto 4:5: le mani degli sposi con le fedi sopra il bouquet di rose bianche" loading="lazy" decoding="async"></picture><figcaption><b>4:5</b>Feed di Instagram</figcaption></figure>
-     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-16x9-640.avif 640w, immagini/formato-16x9-1280.avif 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw"><source type="image/webp" srcset="immagini/formato-16x9-640.webp 640w, immagini/formato-16x9-1280.webp 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw"><img src="immagini/formato-16x9-1280.jpg" srcset="immagini/formato-16x9-640.jpg 640w, immagini/formato-16x9-1280.jpg 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw" width="1280" height="720" alt="Foto 16:9: gli sposi ballano di spalle tra gli ospiti con le stelline accese" loading="lazy" decoding="async"></picture><figcaption><b>16:9</b>YouTube</figcaption></figure>
+     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-9x16-360.avif 360w, immagini/formato-9x16-720.avif 720w" sizes="(min-width:960px) 124px, 90px"><source type="image/webp" srcset="immagini/formato-9x16-360.webp 360w, immagini/formato-9x16-720.webp 720w" sizes="(min-width:960px) 124px, 90px"><img src="immagini/formato-9x16-720.jpg" srcset="immagini/formato-9x16-360.jpg 360w, immagini/formato-9x16-720.jpg 720w" sizes="(min-width:960px) 124px, 90px" width="720" height="1280" alt="Foto verticale 9:16: una creator sistema il telefono sul treppiede della luce ad anello per riprendersi" loading="lazy" decoding="async"></picture><figcaption><b>9:16</b>Reels e Storie</figcaption></figure>
+     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-4x5-400.avif 400w, immagini/formato-4x5-800.avif 800w" sizes="(min-width:960px) 176px, 130px"><source type="image/webp" srcset="immagini/formato-4x5-400.webp 400w, immagini/formato-4x5-800.webp 800w" sizes="(min-width:960px) 176px, 130px"><img src="immagini/formato-4x5-800.jpg" srcset="immagini/formato-4x5-400.jpg 400w, immagini/formato-4x5-800.jpg 800w" sizes="(min-width:960px) 176px, 130px" width="800" height="1000" alt="Foto 4:5: una creator parla al microfono nel suo studio di casa" loading="lazy" decoding="async"></picture><figcaption><b>4:5</b>Feed di Instagram</figcaption></figure>
+     <figure class="fmt"><picture><source type="image/avif" srcset="immagini/formato-16x9-640.avif 640w, immagini/formato-16x9-1280.avif 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw"><source type="image/webp" srcset="immagini/formato-16x9-640.webp 640w, immagini/formato-16x9-1280.webp 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw"><img src="immagini/formato-16x9-1280.jpg" srcset="immagini/formato-16x9-640.jpg 640w, immagini/formato-16x9-1280.jpg 1280w" sizes="(min-width:960px) 391px, (min-width:600px) 285px, 92vw" width="1280" height="720" alt="Foto 16:9: un relatore parla con il microfono sul palco di un panel, davanti al pubblico" loading="lazy" decoding="async"></picture><figcaption><b>16:9</b>YouTube</figcaption></figure>
     </div>
    </div>
   </div>
@@ -694,7 +735,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    </div>
    <figure class="coppia">
     <picture><source type="image/avif" srcset="immagini/tel-uniti-400.avif 400w, immagini/tel-uniti-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-uniti-400.webp 400w, immagini/tel-uniti-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-uniti-800.webp" width="800" height="1501" alt="La raccolta «Uniti» dell'evento: le riprese delle due fotocamere già messe insieme, con il riquadro della seconda fotocamera" loading="lazy" decoding="async"></picture>
-    <picture><source type="image/avif" srcset="immagini/tel-fotocamera-400.avif 400w, immagini/tel-fotocamera-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-fotocamera-400.webp 400w, immagini/tel-fotocamera-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-fotocamera-800.webp" width="800" height="1501" alt="La fotocamera di EventCam a tutto schermo: due sposi in controluce al tramonto nel mirino, i pulsanti FOTO e VIDEO e gli zoom 0,5×, 1× e 4×" loading="lazy" decoding="async"></picture>
+    <picture><source type="image/avif" srcset="immagini/tel-fotocamera-400.avif 400w, immagini/tel-fotocamera-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-fotocamera-400.webp 400w, immagini/tel-fotocamera-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-fotocamera-800.webp" width="800" height="1501" alt="La fotocamera di EventCam a tutto schermo: la sala del workshop nel mirino, con la relatrice in piedi davanti al pubblico, i pulsanti FOTO e VIDEO e gli zoom 0,5×, 1× e 4×" loading="lazy" decoding="async"></picture>
    </figure>
   </div>
   <ul class="tiles">
@@ -703,24 +744,23 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <li class="tile"><svg class="ico"><use href="#i-4k"/></svg><h3>4K a&nbsp;120&nbsp;fps</h3><p>Fin dove arriva il telefono, per i rallenty. E pausa senza spezzare la ripresa.</p></li>
    <li class="tile"><svg class="ico"><use href="#i-45"/></svg><h3>Già in 4:5</h3><p>Foto e video pronti per il feed, senza ritagliare&nbsp;dopo.</p></li>
   </ul>
-  <!-- TELEPROMPTER: uscirà con la versione 1.8.1 (NON è nella 1.8.0 inviata ad Apple): pubblicare questa parte solo quando la 1.8.1 è sugli store.
-       "Segui la voce" (il testo che avanza mentre leggi) non è ancora pronto: non scriverlo finché non esce. -->
   <div class="split inv tp" id="teleprompter">
    <div class="txt">
     <p class="eyebrow">Teleprompter <span class="new">Novità</span></p>
     <h2>Parli in camera. Il&nbsp;testo scorre vicino all'obiettivo.</h2>
-    <p class="lead">Per chi gira video parlando: un brindisi, un discorso, una presentazione, un contenuto per i social. Leggi guardando in camera, senza abbassare gli occhi.</p>
+    <p class="lead">Per chi gira video parlando: un reel, una lezione, una presentazione, un intervento sul palco. Leggi guardando in camera, senza abbassare&nbsp;gli&nbsp;occhi.</p>
     <ul class="ticks">
      <li><svg class="ico"><use href="#i-ok"/></svg>Un tocco su Teleprompter, in alto nella fotocamera, e il testo compare sotto l'obiettivo</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>Scrivi o incolla i tuoi testi: restano in «I tuoi testi», pronti per tutti gli eventi</li>
-     <li><svg class="ico"><use href="#i-ok"/></svg>Parte quando registri e si ferma con la pausa. La parola da leggere è in giallo; velocità e grandezza le scegli nelle impostazioni</li>
+     <li><svg class="ico"><use href="#i-ok"/></svg>«Segui la voce»: il testo va alla tua velocità. Se leggi piano rallenta, se leggi veloce accelera. Non devi impostare&nbsp;niente</li>
+     <li><svg class="ico"><use href="#i-ok"/></svg>Parte quando registri e si ferma con la pausa. La parola da leggere è in giallo; grandezza e&nbsp;posto del testo li scegli nelle impostazioni</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>Un tocco lo ferma, con il dito torni indietro</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>«Crea un gancio»: dal tuo testo nasce la prima frase che ferma chi scorre il feed. La scegli, la correggi e la metti all'inizio</li>
     </ul>
     <p class="mono foot">Il testo resta sullo schermo: nel video non finisce. Su iPhone e Android.</p>
    </div>
    <figure class="coppia tp-vis">
-    <picture><source type="image/avif" srcset="immagini/tel-teleprompter-400.avif 400w, immagini/tel-teleprompter-800.avif 800w" sizes="(max-width:599px) 64vw, (min-width:960px) 360px, 300px"><source type="image/webp" srcset="immagini/tel-teleprompter-400.webp 400w, immagini/tel-teleprompter-800.webp 800w" sizes="(max-width:599px) 64vw, (min-width:960px) 360px, 300px"><img src="immagini/tel-teleprompter-800.webp" width="800" height="1501" alt="La fotocamera di EventCam con il teleprompter acceso: sopra gli sposi nel mirino scorre il brindisi «Buonasera a tutti, e grazie di essere qui. Sono Marco, il testimone di Luca», con la parola da leggere in giallo e i comandi per i testi, le impostazioni, la prova e le frasi" loading="lazy" decoding="async"></picture>
+    <picture><source type="image/avif" srcset="immagini/tel-teleprompter-400.avif 400w, immagini/tel-teleprompter-800.avif 800w" sizes="(max-width:599px) 64vw, (min-width:960px) 360px, 300px"><source type="image/webp" srcset="immagini/tel-teleprompter-400.webp 400w, immagini/tel-teleprompter-800.webp 800w" sizes="(max-width:599px) 64vw, (min-width:960px) 360px, 300px"><img src="immagini/tel-teleprompter-800.webp" width="800" height="1501" alt="La fotocamera di EventCam con il teleprompter acceso: sopra la creator nel mirino scorre il testo «Oggi ti porto dietro le quinte del workshop…», con la parola da leggere in giallo e i comandi per i testi, le impostazioni, la prova e le frasi" loading="lazy" decoding="async"></picture>
    </figure>
   </div>
  </div>
@@ -737,7 +777,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <article class="card b1">
     <h3 class="h4">Raccolte con copertina <span class="new">Novità</span></h3>
     <p class="small">Apri l'evento e trovi tutto diviso: Tutto, Foto, Video, Uniti, Montaggi. Sotto scegli la giornata e il formato: 9:16, 4:5 o 16:9.</p>
-    <figure class="art"><div class="vetrina"><picture><source type="image/avif" srcset="immagini/tel-evento-400.avif 400w, immagini/tel-evento-800.avif 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><source type="image/webp" srcset="immagini/tel-evento-400.webp 400w, immagini/tel-evento-800.webp 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><img src="immagini/tel-evento-800.webp" width="800" height="1501" alt="L'evento «Nozze Chiara e Luca»: in cima le raccolte con copertina Tutto, Foto, Video, Uniti e Montaggi, il menu Formato e la giornata di sabato 12 settembre con la griglia delle riprese" loading="lazy" decoding="async"></picture></div></figure>
+    <figure class="art"><div class="vetrina"><picture><source type="image/avif" srcset="immagini/tel-evento-400.avif 400w, immagini/tel-evento-800.avif 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><source type="image/webp" srcset="immagini/tel-evento-400.webp 400w, immagini/tel-evento-800.webp 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><img src="immagini/tel-evento-800.webp" width="800" height="1501" alt="L'evento «Workshop di marketing»: in cima le raccolte con copertina Tutto, Foto, Video, Uniti e Montaggi, il menu Formato e la giornata di sabato 12 settembre con la griglia delle riprese" loading="lazy" decoding="async"></picture></div></figure>
    </article>
    <article class="card b2">
     <h3 class="h4">Persone <span class="new">Novità</span></h3>
@@ -746,7 +786,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     <figure class="art"><div class="soft" aria-hidden="true">
      <div class="volti"><figure><div class="av" style="--a:#F0627A;--b:#FFB36B">G</div>Giulia</figure><figure><div class="av" style="--a:#3D8FC9;--b:#9FE3F0">M</div>Marco</figure><figure><div class="av" style="--a:#7C5CF5;--b:#C7B6FF">R</div>Rosa</figure><figure><div class="av" style="--a:#2F8F6B;--b:#B5E39A">L</div>Luca</figure><figure><div class="piu">+6</div></figure></div>
      <div class="sel-p"><b>Giulia</b><span>38 foto · 6 video</span></div>
-     <div class="gp6 lz"><i class="th" style="--m:url(immagini/m-champagne-240.webp)"></i><i class="th" style="--m:url(immagini/m-anelli-240.webp)"></i><i class="th" style="--m:url(immagini/m-torta-240.webp)"></i><i class="th" style="--m:url(immagini/m-candele-240.webp)"></i><i class="th" style="--m:url(immagini/m-ballo-240.webp)"></i><i class="th" style="--m:url(immagini/m-sala-240.webp)"></i><i class="th" style="--m:url(immagini/m-navata-240.webp)"></i><i class="th" style="--m:url(immagini/m-brindisi-240.webp)"></i></div>
+     <div class="gp6 lz"><i class="th" style="--m:url(immagini/m-persona-1-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-2-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-3-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-4-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-5-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-6-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-7-240.webp)"></i><i class="th" style="--m:url(immagini/m-persona-8-240.webp)"></i></div>
      <span class="zipb"><svg class="ico"><use href="#i-zip"/></svg>Esporta (ZIP)</span>
     </div><figcaption class="sr-only">Una fila di volti con i nomi Giulia, Marco, Rosa, Luca e altre sei persone, con le foto di Giulia selezionate e il pulsante Esporta (ZIP).</figcaption></figure>
    </article>
@@ -864,6 +904,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <details class="faq" open><summary>Quanto costa?<svg class="ico"><use href="#i-down"/></svg></summary><p>Tre giorni gratis, poi 9,99&nbsp;€ al mese o 79&nbsp;€ all'anno. Se disdici durante i tre giorni non paghi niente. L'abbonamento lo gestisce l'App Store o Google Play.</p></details>
    <details class="faq"><summary>Che cosa succede se disdico?<svg class="ico"><use href="#i-down"/></svg></summary><p>Tutto quello che hai fatto resta: lo guardi, lo condividi e lo esporti quando vuoi. Si fermano solo nuovi eventi, riprese, importazioni e montaggi. Riattivando, riparte tutto com'era.</p></details>
    <details class="faq"><summary>Devo saper montare?<svg class="ico"><use href="#i-down"/></svg></summary><p>No. Scegli il tipo di video e il brano: le clip le sceglie l'app. Il reel dura da 15&nbsp;secondi a 10&nbsp;minuti (fino a 5 su Android); il discorso esce intero o in <span class="nw">30-60 secondi</span>. Poi, se vuoi, togli un'inquadratura o aggiungi una scritta. Nel reel e nel vlog entrano i video; nel discorso anche le&nbsp;foto.</p></details>
+   <details class="faq"><summary>Se sbaglio una frase devo rifare il&nbsp;video?<svg class="ico"><use href="#i-down"/></svg></summary><p>No: la ripeti e vai avanti. Con&nbsp;Parlato (dalla 1.10) l'app toglie le&nbsp;pause e tiene la presa migliore. Prima di&nbsp;esportare riaccendi o&nbsp;spegni ogni frase con un&nbsp;tocco.</p></details>
    <details class="faq"><summary>Che musica posso&nbsp;usare?<svg class="ico"><use href="#i-down"/></svg></summary><p>Un brano dai tuoi file, oppure uno dei 20&nbsp;brani strumentali fatti per EventCam, che trovi nell'app: puoi usarli nei tuoi video. Se scegli un brano tuo, i diritti dipendono da quel&nbsp;brano.</p></details>
    <details class="faq"><summary>Il testo del teleprompter finisce nel video?<svg class="ico"><use href="#i-down"/></svg></summary><p>No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi.</p></details>
    <details class="faq"><summary>Dove finiscono foto e video?<svg class="ico"><use href="#i-down"/></svg></summary><p>Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi.</p></details>
@@ -876,9 +917,9 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <dl>
     <div id="requisiti"><dt>Dispositivi</dt><dd>iPhone con iOS 17 o successivo, iPad con iPadOS 17 o successivo, Android 8 o successivo.</dd></div>
     <div><dt>Fotocamera</dt><dd>Foto JPEG o HEIF (iPhone); 4:3, 16:9, 4:5; video fino a 4K a 120 fps dove disponibile; zoom fino a 8×, con gli obiettivi che il telefono ha; due fotocamere sui telefoni che lo supportano; teleprompter con i tuoi testi, solo sullo schermo e non nel video.</dd></div>
-    <div><dt>Formati di uscita</dt><dd><span class="nw">Reel 9:16, 4:5, 16:9 ·</span> <span class="nw">Vlog 16:9 o 9:16 ·</span> Discorso: intero e momenti migliori in 9:16, 4:5 o 16:9.</dd></div>
+    <div><dt>Formati di uscita</dt><dd><span class="nw">Reel 9:16, 4:5, 16:9 ·</span> <span class="nw">Vlog 16:9 o 9:16 ·</span> Discorso: intero e momenti migliori in 9:16, 4:5 o <span class="nw">16:9 ·</span> <span class="nw">Parlato 9:16</span> (dalla&nbsp;1.10).</dd></div>
     <div><dt>Sottotitoli</dt><dd>Riconoscimento sul telefono, traduzione in italiano, file .srt e capitoli. Stile «Parola per parola», con la parola detta in giallo, nei reel, nei trailer e nei momenti migliori in 9:16 e&nbsp;4:5.</dd></div>
-    <div><dt>Montaggio</dt><dd>Reel da 15&nbsp;secondi a 10&nbsp;minuti (5 su Android), velocità di ogni pezzo da 0,25× a&nbsp;2×. Due versioni tra cui scegliere per reel e vlog. «Crea anche in…» rifà un reel in 9:16, 4:5 e&nbsp;16:9. Trailer del vlog in 9:16 con l'invito «Guardalo su YouTube», copertina del reel e miniatura del vlog a&nbsp;1280×720.</dd></div>
+    <div><dt>Montaggio</dt><dd>Reel da 15&nbsp;secondi a 10&nbsp;minuti (5 su Android), velocità di ogni pezzo da 0,25× a&nbsp;2×. Due versioni tra cui scegliere per reel e vlog. «Crea anche in…» rifà un reel in 9:16, 4:5 e&nbsp;16:9. Trailer del vlog in 9:16 con l'invito «Guardalo su YouTube», teaser da 8&nbsp;secondi, copertina del reel e miniatura del vlog a&nbsp;1280×720. Dopo il vlog: «Copia capitoli per YouTube», «Testi per Instagram e YouTube» e «Crea anche l'altra versione». Parlato (dalla 1.10) in tre formati: Solo io che parlo; Io sopra le immagini, se nell'evento ci sono altre foto o video; Reaction, con video che hai il diritto di&nbsp;usare.</dd></div>
     <div><dt>Musica e audio</dt><dd>Un brano tuo, anche lento o un valzer, o uno dei 20&nbsp;brani di EventCam; fino a 4&nbsp;brani nel vlog. Tutti i video escono allo stesso volume (−14&nbsp;LUFS). 12&nbsp;effetti sonori fatti per EventCam, spenti di&nbsp;partenza.</dd></div>
     <div><dt>Importazione</dt><dd>Dal selettore di EventCam, che nasconde il già importato, con ricerca per luogo, mese e anno e scelta strisciando; tre alla volta, con ripresa automatica e doppioni identici saltati.</dd></div>
     <div><dt>Persone</dt><dd>Volti trovati e riconosciuti sul telefono, allo stesso modo su iPhone e Android.</dd></div>
@@ -910,9 +951,9 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <div><a class="logo" href="#top"><img src="favicon.svg" width="28" height="28" alt="">EventCam</a><p>La fotocamera degli&nbsp;eventi.</p></div>
    <div><h2>Prodotto</h2><ul><li><a href="#come-funziona">Come funziona</a></li><li><a href="#monta">Monta</a></li><li><a href="#fotocamera">Fotocamera</a></li><li><a href="#archivio">Archivio</a></li><li><a href="#prezzo">Prezzo</a></li><li><a href="#domande">Domande</a></li></ul></div>
    <div><h2>Legale</h2><ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/condizioni.html">Condizioni d'uso</a></li><li><a href="/crediti.html">Crediti fotografici</a></li></ul></div>
-   <div><h2>Supporto</h2><ul><li><a href="mailto:86andro@gmail.com">Scrivici</a></li><li><a href="#requisiti">Requisiti di sistema</a></li></ul></div>
+   <div><h2>Supporto</h2><ul><li><a href="mailto:86andro@gmail.com">Scrivici</a></li><li><a href="/guida/">Video guide</a></li><li><a href="#requisiti">Requisiti di sistema</a></li></ul></div>
   </div>
-  <p class="copy">© 2026 Lascia il Tuo Segno LLC. Tutti i diritti riservati.<br><span class="cred">Foto degli eventi da <a href="https://unsplash.com/">Unsplash</a> e <a href="https://www.pexels.com/">Pexels</a>, di Alexander Mass, Pedro Pulido, Céline Druguet, Fotógrafo Samuel Cruz, Tijs van Leur, Viktorya Sergeeva, Reiseuhu, Elisabeth Arnold e altri: <a href="/crediti.html">tutti&nbsp;i&nbsp;crediti</a>.</span></p>
+  <p class="copy">© 2026 Lascia il Tuo Segno LLC. Tutti i diritti riservati.<br><span class="cred">Foto degli eventi da <a href="https://unsplash.com/">Unsplash</a> e <a href="https://www.pexels.com/">Pexels</a>, di Pavel Danilyuk, Max Medyk, Alena Darmel, Antoni Shkraba, Kampus Production, Tijs van Leur, Viktorya Sergeeva, Reiseuhu e&nbsp;altri: <a href="/crediti.html">tutti&nbsp;i&nbsp;crediti</a>.</span></p>
  </div>
 </footer>
 
