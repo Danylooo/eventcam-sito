@@ -624,7 +624,7 @@
     {
      "codice": "E14",
      "titolo": "Modificare il montaggio Parlato",
-     "durata": 0,
+     "durata": 65,
      "parole": [
       "parlato",
       "frasi",
@@ -636,8 +636,8 @@
       "sala",
       "montaggio parlato"
      ],
-     "ios": "",
-     "android": "",
+     "ios": "b3ae6548-5eb4-4719-a62a-f3d7a54d5793",
+     "android": "b3ae6548-5eb4-4719-a62a-f3d7a54d5793",
      "novita": "1.10.0"
     }
    ]
