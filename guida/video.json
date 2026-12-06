@@ -794,7 +794,7 @@
     {
      "codice": "F11",
      "titolo": "Sottotitoli: dalla voce e dalle riprese",
-     "durata": 150,
+     "durata": 48,
      "parole": [
       "sottotitoli",
       "didascalie",
@@ -804,8 +804,8 @@
       "correggi",
       "srt"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "2fb13c36-c020-4afb-8d07-5352dd624479",
+     "android": "2fb13c36-c020-4afb-8d07-5352dd624479"
     },
     {
      "codice": "F12",
