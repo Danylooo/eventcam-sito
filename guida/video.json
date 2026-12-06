@@ -891,7 +891,7 @@
     {
      "codice": "G3",
      "titolo": "«Esporta tutto» e gli eventi da mettere al sicuro",
-     "durata": 60,
+     "durata": 39,
      "parole": [
       "esporta tutto",
       "backup",
@@ -900,8 +900,8 @@
       "solo su questo telefono",
       "copia di sicurezza"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "6d306835-1bd1-45e8-8788-c53587902531",
+     "android": "6d306835-1bd1-45e8-8788-c53587902531"
     },
     {
      "codice": "G4",
