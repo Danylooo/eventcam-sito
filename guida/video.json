@@ -324,7 +324,7 @@
     {
      "codice": "D4",
      "titolo": "Guardare a schermo intero",
-     "durata": 45,
+     "durata": 41,
      "parole": [
       "schermo intero",
       "ingrandisci",
@@ -333,8 +333,8 @@
       "guarda video",
       "riproduci"
      ],
-     "ios": "d16909cf-7d80-4b32-8875-f2e72798bb6d",
-     "android": "d16909cf-7d80-4b32-8875-f2e72798bb6d"
+     "ios": "de1c65cf-ef49-49ee-9e0f-ceb17c49f477",
+     "android": "de1c65cf-ef49-49ee-9e0f-ceb17c49f477"
     },
     {
      "codice": "D5",
