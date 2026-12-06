@@ -537,7 +537,7 @@
     {
      "codice": "E9",
      "titolo": "Teaser, trailer e miniatura per YouTube",
-     "durata": 105,
+     "durata": 85,
      "parole": [
       "trailer",
       "teaser",
@@ -547,8 +547,8 @@
       "thumbnail",
       "copertina YouTube"
      ],
-     "ios": "",
-     "android": ""
+     "ios": "c342b90d-d674-4cce-8092-4e5a6bb0ae6f",
+     "android": "c342b90d-d674-4cce-8092-4e5a6bb0ae6f"
     },
     {
      "codice": "E10",
