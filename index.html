@@ -39,8 +39,8 @@
 {"@type":"Question","name":"Che musica posso usare?","acceptedAnswer":{"@type":"Answer","text":"Un brano dai tuoi file, oppure uno dei 20 brani strumentali fatti per EventCam, che trovi nell'app: puoi usarli nei tuoi video. Se scegli un brano tuo, i diritti dipendono da quel brano."}},
 {"@type":"Question","name":"Il testo del teleprompter finisce nel video?","acceptedAnswer":{"@type":"Answer","text":"No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi."}},
 {"@type":"Question","name":"Dove finiscono foto e video?","acceptedAnswer":{"@type":"Answer","text":"Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi."}},
-{"@type":"Question","name":"Funziona senza internet?","acceptedAnswer":{"@type":"Answer","text":"Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca e per scaricare le foto che stanno solo su iCloud."}},
-{"@type":"Question","name":"iPhone e Android hanno le stesse funzioni?","acceptedAnswer":{"@type":"Answer","text":"Quasi tutte. Su Android per ora il reel arriva a 5 minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano, la scelta della risoluzione delle foto, il Parlato in 16:9, l'importazione dall'app File e la velocità regolabile su tutto il video."}},
+{"@type":"Question","name":"Funziona senza internet?","acceptedAnswer":{"@type":"Answer","text":"Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca, per scaricare le foto che stanno solo su iCloud e per il copione da un link."}},
+{"@type":"Question","name":"iPhone e Android hanno le stesse funzioni?","acceptedAnswer":{"@type":"Answer","text":"Quasi tutte. Su Android per ora il reel arriva a 5 minuti e fra i momenti forti le risate le riconosce meno bene, e mancano i sottotitoli della voce registrata nella sala, la riduzione del rumore, il mixer a mano e la scelta della risoluzione delle foto. Nell'intro non contano ancora il viso, i tuoi gusti e l'AI del telefono."}},
 {"@type":"Question","name":"Posso usarla anche sull'iPad?","acceptedAnswer":{"@type":"Answer","text":"Sì, si scarica dall'App Store con lo stesso Apple ID: l'abbonamento vale anche lì. Ogni dispositivo ha il suo archivio: le riprese si passano con AirDrop e si importano."}},
 {"@type":"Question","name":"E se disinstallo l'app?","acceptedAnswer":{"@type":"Answer","text":"Sparisce anche l'archivio, come per ogni app. Per gli eventi importanti esporta lo ZIP e tienine una copia su computer, disco esterno o iCloud Drive. L'app ti avvisa quando un evento non è ancora al sicuro."}}]}
 </script>
@@ -194,12 +194,14 @@ h2{font-weight:800;font-size:clamp(32px,2.6vw + 18px,56px);line-height:1.06;lett
 @media (min-width:600px){.duo{grid-template-columns:1fr 1fr}}
 .duo .card{padding:20px}
 .duo .card p{font-size:15px}
-@media (min-width:600px){#parlato .duo .card:last-child{grid-column:1/-1}}
+@media (min-width:600px){#parlato .duo .card:last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:960px) and (max-width:1599px){#parlato .duo .card:not(:last-child) h4{min-height:2lh}}
 .fmt-wrap{text-align:center}
 .fmt-wrap .eyebrow{justify-content:center}
 .fmt-wrap .h3,.fmt-wrap .lead{margin-inline:auto}
-@media (max-width:599px){.fmt-wrap{text-align:left}.fmt-wrap .eyebrow{justify-content:flex-start}.fmt-wrap .h3,.fmt-wrap .lead{margin-inline:0}}
+#intro .duo{text-align:left;max-width:760px;margin-inline:auto}
+#intro .foot{max-width:640px;margin-inline:auto}
+@media (max-width:599px){.fmt-wrap{text-align:left}#intro .foot{margin-inline:0}.fmt-wrap .eyebrow{justify-content:flex-start}.fmt-wrap .h3,.fmt-wrap .lead{margin-inline:0}}
 .fmts{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;align-items:end;gap:24px 40px;margin-top:48px}
 .fmt{display:grid;gap:12px;justify-items:center}
 
@@ -615,7 +617,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   <div class="head c">
    <p class="eyebrow">Monta</p>
    <h2>Tre video che si montano da soli.</h2>
-   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto, anche mentre fai&nbsp;altro. Poi, se vuoi, ritocchi. Dalla 1.10, anche il&nbsp;parlato.</p>
+   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto, anche mentre fai&nbsp;altro. Poi, se vuoi, ritocchi. Dalla 1.10, anche il&nbsp;parlato e il voice&nbsp;over.</p>
   </div>
   <div class="blocchi">
    <article class="split" id="reel">
@@ -631,7 +633,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
       <li><svg class="ico"><use href="#i-ok"/></svg>Ogni montaggio resta come bozza: lo riapri, togli un'inquadratura, cambi la velocità, aggiungi una scritta o un suono. Le riprese originali non si&nbsp;toccano.</li>
      </ul>
      <div class="duo">
-      <div class="card"><h4 class="h4">Scegli il montaggio</h4><p class="small">Due versioni dalle stesse riprese: in ordine, o con il meglio in apertura. Crei solo quella che&nbsp;scegli.</p></div>
+      <div class="card"><h4 class="h4">Sempre in&nbsp;ordine</h4><p class="small">I pezzi restano nell'ordine in cui li hai girati. Anche una clip aggiunta nella sala entra al suo&nbsp;posto. Dalla&nbsp;1.10.</p></div>
       <div class="card"><h4 class="h4">Il mio marchio</h4><p class="small">Logo e nome dell'azienda, scelti una volta: come firma alla fine o nell'angolo del&nbsp;video.</p></div>
      </div>
     </div>
@@ -674,10 +676,10 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     <div class="txt">
      <p class="eyebrow">Parlato <span class="new">Novità</span></p>
      <h3 class="h3">Sbagli, ripeti, riparti. Nel&nbsp;video resta la presa&nbsp;buona.</h3>
-     <p class="lead">Giri parlando, anche in più riprese. L'app&nbsp;toglie le&nbsp;pause e le partenze false e, quando ripeti una frase, tiene la presa migliore. Esce in verticale 9:16 o, su&nbsp;iPhone, anche in&nbsp;16:9 per YouTube, con&nbsp;tagli netti e i&nbsp;sottotitoli.</p>
+     <p class="lead">Giri parlando, anche in più riprese. L'app&nbsp;toglie le&nbsp;pause e le partenze false e, quando ripeti una frase, tiene la presa migliore. Esce in verticale 9:16 o in&nbsp;16:9 per YouTube, con&nbsp;tagli netti e i&nbsp;sottotitoli.</p>
      <div class="duo">
       <div class="card"><h4 class="h4">Solo io che&nbsp;parlo</h4><p class="small">Titolo fisso in alto e sottotitoli. Il&nbsp;titolo lo propone l'app: lo cambi nella sala, prima di&nbsp;esportare.</p></div>
-      <div class="card"><h4 class="h4">Io sopra le&nbsp;immagini</h4><p class="small">Tu scontornato in&nbsp;basso. Dietro passano le&nbsp;foto e i video dell'evento, mentre&nbsp;parli.</p></div>
+      <div class="card"><h4 class="h4">Io sopra le&nbsp;immagini</h4><p class="small">Tu scontornato in&nbsp;basso. Dietro passano le&nbsp;foto e i video dell'evento, mentre&nbsp;parli. Scegli tu cosa si&nbsp;sente: la&nbsp;tua voce, il&nbsp;suono delle immagini o tutti e&nbsp;due.</p></div>
       <div class="card"><h4 class="h4">Reaction</h4><p class="small">Il tuo gancio, poi il video da&nbsp;commentare, poi le&nbsp;tue risposte già ripulite. L'app ti&nbsp;consiglia la&nbsp;durata; tu&nbsp;tieni solo le&nbsp;frasi che&nbsp;servono.</p></div>
      </div>
      <p class="small foot">Arriva con l'aggiornamento 1.10 dell'app. Prima di&nbsp;esportare, nella sala riaccendi una frase tolta, cambi titolo e immagini, aggiungi la&nbsp;musica. Dalla&nbsp;galleria, con&nbsp;Condividi&nbsp;→&nbsp;EventCam, il video arriva già nel Parlato; se il video arriva da un link, l'app scrive sul video la&nbsp;fonte, per esempio «Video&nbsp;di&nbsp;@nome».</p>
@@ -687,6 +689,21 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
      <picture><source type="image/avif" srcset="immagini/tel-parlato-sala-400.avif 400w, immagini/tel-parlato-sala-800.avif 800w" sizes="(max-width:599px) 54vw, 270px"><source type="image/webp" srcset="immagini/tel-parlato-sala-400.webp 400w, immagini/tel-parlato-sala-800.webp 800w" sizes="(max-width:599px) 54vw, 270px"><img src="immagini/tel-parlato-sala-800.webp" width="800" height="1501" alt="La sala del Parlato su un iPhone: la creator che parla in camera con il titolo fisso in alto «Ho lanciato il mio primo corso online in 30 giorni…» e il sottotitolo «ho fatto tre errori» con la parola detta in giallo, e sotto la linea del tempo con le frasi" loading="lazy" decoding="async"></picture>
     </figure>
    </article>
+   <div class="fmt-wrap" id="voice-over">
+    <p class="eyebrow">Voice over <span class="new">Novità</span></p>
+    <h3 class="h3">Apri tu. Poi parlano le&nbsp;immagini, con la tua&nbsp;voce.</h3>
+    <p class="lead">Ti si vede nei primi secondi, poi scorrono le&nbsp;foto e i video che scegli, in ordine di ripresa, mentre la tua voce continua. Sotto, una musica leggera che non la&nbsp;copre. Lo trovi nel menu Monta, come montaggio a&nbsp;sé. Arriva con l'aggiornamento&nbsp;1.10.</p>
+   </div>
+   <div class="fmt-wrap" id="intro">
+    <p class="eyebrow">Intro <span class="new">Novità</span></p>
+    <h3 class="h3">Il video si apre con il tuo momento più&nbsp;forte.</h3>
+    <p class="lead">L'app cerca dove la voce sale, dove parli più veloce, dove si sente stupore o tensione, dove una frase accende la curiosità e dove si vede sul tuo viso. Ti propone fino a tre momenti da guardare col suono: scegli quello che ti piace, o il tratto che vuoi tu. Poi un lampo, e il video riparte dall'inizio: quel pezzo si rivede al suo&nbsp;posto.</p>
+    <div class="duo">
+     <div class="card"><h4 class="h4">Tre proposte, da guardare</h4><p class="small">Ognuna è un pezzo del tuo video, da 3 a 10&nbsp;secondi. «Usa questa», oppure «Scelgo io»: sposti le maniglie sulla striscia di tutto il video, da 1 a 10&nbsp;secondi.</p></div>
+     <div class="card"><h4 class="h4">Impara dai tuoi gusti</h4><p class="small">Le intro che scegli insegnano all'app che cosa ti piace. Dove c'è Apple Intelligence, l'AI del telefono mette in ordine le proposte. Tutto sul telefono, senza&nbsp;rete.</p></div>
+    </div>
+    <p class="small foot">Se la vuoi, c'è nel Parlato, nel Voice over, nella Reaction, nel discorso, nei reel e nei vlog. Il suono del lampo lo ritrovi sulla linea del tempo: lo sposti o lo togli. Arriva con l'aggiornamento 1.10; il viso, i gusti e l'AI per ora solo su&nbsp;iPhone.</p>
+   </div>
    <article class="split" id="marchio">
     <div class="txt">
      <p class="eyebrow">Il mio marchio <span class="new">Novità</span></p>
@@ -756,6 +773,8 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
      <li><svg class="ico"><use href="#i-ok"/></svg>Parte quando registri e si ferma con la pausa. La parola da leggere è in giallo; grandezza e&nbsp;posto del testo li scegli nelle impostazioni</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>Un tocco lo ferma, con il dito torni indietro</li>
      <li><svg class="ico"><use href="#i-ok"/></svg>«Crea un gancio»: dal tuo testo nasce la prima frase che ferma chi scorre il feed. La scegli, la correggi e la metti all'inizio</li>
+     <li><svg class="ico"><use href="#i-ok"/></svg>«Copione da un video o da un link»: scegli un video salvato sul telefono e l'app ne scrive le parole in un testo nuovo, tutto sul telefono. Oppure incolla il link di un video pubblico di TikTok, Instagram, Facebook o YouTube: il video passa dal nostro server, poi si trascrive sul telefono e si cancella (dalla&nbsp;1.10)</li>
+     <li><svg class="ico"><use href="#i-ok"/></svg>«Riscrivi con l'AI»: le stesse cose con parole diverse. Vedi la proposta e scegli tu se usarla. Serve l'AI del telefono (Apple Intelligence o Gemini&nbsp;Nano). Dalla&nbsp;1.10</li>
     </ul>
     <p class="mono foot">Il testo resta sullo schermo: nel video non finisce. Su iPhone e Android.</p>
    </div>
@@ -776,7 +795,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   <div class="bento">
    <article class="card b1">
     <h3 class="h4">Raccolte con copertina <span class="new">Novità</span></h3>
-    <p class="small">Apri l'evento e trovi tutto diviso: Tutto, Foto, Video, Uniti, Montaggi. Sotto scegli la giornata e il formato: 9:16, 4:5 o 16:9.</p>
+    <p class="small">Apri l'evento e trovi tutto diviso: Tutto, Foto, Video, Uniti, Montaggi. Sotto scegli la giornata e il formato: 9:16, 4:5 o 16:9. In&nbsp;Montaggi ogni video dice com'è fatto, Reels, Parlato, Vlog, e l'app ti avvisa prima di salvare due volte lo stesso&nbsp;montaggio.</p>
     <figure class="art"><div class="vetrina"><picture><source type="image/avif" srcset="immagini/tel-evento-400.avif 400w, immagini/tel-evento-800.avif 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><source type="image/webp" srcset="immagini/tel-evento-400.webp 400w, immagini/tel-evento-800.webp 800w" sizes="(min-width:960px) 340px, (min-width:600px) 38vw, 72vw"><img src="immagini/tel-evento-800.webp" width="800" height="1501" alt="L'evento «Workshop di marketing»: in cima le raccolte con copertina Tutto, Foto, Video, Uniti e Montaggi, il menu Formato e la giornata di sabato 12 settembre con la griglia delle riprese" loading="lazy" decoding="async"></picture></div></figure>
    </article>
    <article class="card b2">
@@ -909,8 +928,8 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <details class="faq"><summary>Che musica posso&nbsp;usare?<svg class="ico"><use href="#i-down"/></svg></summary><p>Un brano dai tuoi file, oppure uno dei 20&nbsp;brani strumentali fatti per EventCam, che trovi nell'app: puoi usarli nei tuoi video. Se scegli un brano tuo, i diritti dipendono da quel&nbsp;brano.</p></details>
    <details class="faq"><summary>Il testo del teleprompter finisce nel video?<svg class="ico"><use href="#i-down"/></svg></summary><p>No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi.</p></details>
    <details class="faq"><summary>Dove finiscono foto e video?<svg class="ico"><use href="#i-down"/></svg></summary><p>Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi.</p></details>
-   <details class="faq"><summary>Funziona senza internet?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca e per scaricare le foto che stanno solo su iCloud.</p></details>
-   <details class="faq"><summary>iPhone e Android hanno le stesse funzioni?<svg class="ico"><use href="#i-down"/></svg></summary><p>Quasi tutte. Su Android per ora il reel arriva a 5&nbsp;minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano, la scelta della risoluzione delle foto, il Parlato in&nbsp;16:9, l'importazione dall'app File e la velocità regolabile su tutto il&nbsp;video.</p></details>
+   <details class="faq"><summary>Funziona senza internet?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca, per scaricare le foto che stanno solo su iCloud e per il copione da un link.</p></details>
+   <details class="faq"><summary>iPhone e Android hanno le stesse funzioni?<svg class="ico"><use href="#i-down"/></svg></summary><p>Quasi tutte. Su Android per ora il reel arriva a 5&nbsp;minuti e fra i momenti forti le risate le riconosce meno bene, e mancano i sottotitoli della voce registrata nella sala, la riduzione del rumore, il mixer a mano e la scelta della risoluzione delle foto. Nell'intro non contano ancora il viso, i tuoi gusti e l'AI del&nbsp;telefono.</p></details>
    <details class="faq"><summary>Posso usarla anche sull'iPad?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sì, si scarica dall'App Store con lo stesso Apple ID: l'abbonamento vale anche lì. Ogni dispositivo ha il suo archivio: le riprese si passano con AirDrop e si importano.</p></details>
    <details class="faq"><summary>E se disinstallo l'app?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sparisce anche l'archivio, come per ogni app. Per gli eventi importanti esporta lo ZIP e tienine una copia su computer, disco esterno o iCloud Drive. L'app ti avvisa quando un evento non è ancora al sicuro.</p></details>
   </div>
@@ -918,14 +937,14 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <dl>
     <div id="requisiti"><dt>Dispositivi</dt><dd>iPhone con iOS 17 o successivo, iPad con iPadOS 17 o successivo, Android 8 o successivo.</dd></div>
     <div><dt>Fotocamera</dt><dd>Foto JPEG o HEIF (iPhone); 4:3, 16:9, 4:5; video fino a 4K a 120 fps dove disponibile; zoom fino a 8×, con gli obiettivi che il telefono ha; due fotocamere sui telefoni che lo supportano; teleprompter con i tuoi testi, solo sullo schermo e non nel video.</dd></div>
-    <div><dt>Formati di uscita</dt><dd><span class="nw">Reel 9:16, 4:5, 16:9 ·</span> <span class="nw">Vlog 16:9 o 9:16 ·</span> Discorso: intero e momenti migliori in 9:16, 4:5 o <span class="nw">16:9 ·</span> <span class="nw">Parlato 9:16</span> (dalla&nbsp;1.10).</dd></div>
+    <div><dt>Formati di uscita</dt><dd><span class="nw">Reel 9:16, 4:5, 16:9 ·</span> <span class="nw">Vlog 16:9 o 9:16 ·</span> Discorso: intero e momenti migliori in 9:16, 4:5 o <span class="nw">16:9 ·</span> <span class="nw">Parlato 9:16 o 16:9</span> (dalla&nbsp;1.10) · <span class="nw">Voice over 9:16</span> (dalla&nbsp;1.10).</dd></div>
     <div><dt>Sottotitoli</dt><dd>Riconoscimento sul telefono, traduzione in italiano, file .srt e capitoli. Stile «Parola per parola», con la parola detta in giallo, nei reel, nei trailer e nei momenti migliori in 9:16 e&nbsp;4:5.</dd></div>
-    <div><dt>Montaggio</dt><dd>Reel da 15&nbsp;secondi a 10&nbsp;minuti (5 su Android), velocità di ogni pezzo da 0,25× a&nbsp;2×. Due versioni tra cui scegliere per reel e vlog. «Crea anche in…» rifà un reel in 9:16, 4:5 e&nbsp;16:9. Trailer del vlog in 9:16 con l'invito «Guardalo su YouTube», teaser da 8&nbsp;secondi, copertina del reel e miniatura del vlog a&nbsp;1280×720. Dopo il vlog: «Copia capitoli per YouTube», «Testi per Instagram e YouTube» e «Crea anche l'altra versione». Parlato (dalla 1.10) in tre formati: Solo io che parlo; Io sopra le immagini, se nell'evento ci sono altre foto o video; Reaction, con video che hai il diritto di&nbsp;usare.</dd></div>
+    <div><dt>Montaggio</dt><dd>Reel da 15&nbsp;secondi a 10&nbsp;minuti (5 su Android), velocità di ogni pezzo da 0,25× a&nbsp;2×. Pezzi sempre in ordine di ripresa. Due versioni tra cui scegliere per il vlog. «Crea anche in…» rifà un reel in 9:16, 4:5 e&nbsp;16:9. Trailer del vlog in 9:16 con l'invito «Guardalo su YouTube», teaser da 8&nbsp;secondi, copertina del reel e miniatura del vlog a&nbsp;1280×720. Dopo il vlog: «Copia capitoli per YouTube», «Testi per Instagram e YouTube» e «Crea anche l'altra versione». Parlato (dalla 1.10) in tre formati: Solo io che parlo; Io sopra le immagini, se nell'evento ci sono altre foto o video; Reaction, con video che hai il diritto di&nbsp;usare. Voice over (dalla 1.10): tu in apertura, poi foto e video con la tua voce e una musica&nbsp;sotto. Intro col momento più forte (dalla 1.10): tre proposte o un tratto scelto da te, da 1 a 10&nbsp;secondi. In «Montaggi» il tipo di ogni video, i filtri per tipo, un avviso prima di salvare un doppione e una bozza sola per&nbsp;tipo.</dd></div>
     <div><dt>Musica e audio</dt><dd>Un brano tuo, anche lento o un valzer, o uno dei 20&nbsp;brani di EventCam; fino a 4&nbsp;brani nel vlog. Tutti i video escono allo stesso volume (−14&nbsp;LUFS). 12&nbsp;effetti sonori fatti per EventCam, spenti di&nbsp;partenza.</dd></div>
     <div><dt>Importazione</dt><dd>Dal selettore di EventCam, che nasconde il già importato, con ricerca per luogo, mese e anno e scelta strisciando; tre alla volta, con ripresa automatica e doppioni identici saltati.</dd></div>
     <div><dt>Persone</dt><dd>Volti trovati e riconosciuti sul telefono, allo stesso modo su iPhone e Android.</dd></div>
     <div><dt>Esportazione</dt><dd>ZIP con cartelle Foto e Video, per evento, per selezione o per persona.</dd></div>
-    <div><dt>Rete</dt><dd>Solo per l'abbonamento, le lingue dei sottotitoli, i nomi dei luoghi e le foto che stanno solo su iCloud. Su Android, ML Kit di Google invia dati tecnici d'uso, mai foto, video o voci. Tutti i dettagli nella <a href="/privacy.html">pagina sulla privacy</a>.</dd></div>
+    <div><dt>Rete</dt><dd>Solo per l'abbonamento, le lingue dei sottotitoli, i nomi dei luoghi, le foto che stanno solo su iCloud e il copione da un link, che passa dal nostro server. Su Android, ML Kit di Google invia dati tecnici d'uso, mai foto, video o voci. Tutti i dettagli nella <a href="/privacy.html">pagina sulla privacy</a>.</dd></div>
    </dl>
   </details>
  </div>

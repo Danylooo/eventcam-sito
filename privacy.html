@@ -154,7 +154,7 @@ h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:
   <p class="sommario">I tuoi contenuti non li vediamo e non li riceviamo: è il motivo per cui l'app esiste. Due cose escono dal telefono senza passare da noi: per dare un nome ai luoghi delle foto, la loro posizione va al servizio di mappe di Apple o di Google; e su Android alcune funzioni usano un componente di Google che manda a Google dati tecnici. Qui sotto c'è scritto che cosa, e quando.</p>
 
   <div class="cartello">
-    <p><strong>In breve.</strong> EventCam non chiede un account e non ha un server: noi non riceviamo niente. Le foto, i video, i montaggi e le registrazioni della tua voce restano sul tuo telefono, dentro l'app, finché sei tu a decidere di consegnarli.</p>
+    <p><strong>In breve.</strong> EventCam non chiede un account e non ha un cloud per i tuoi contenuti. L'unica cosa che può arrivarci è il link di un video, solo se usi «Copione da un link» (vedi sotto). Le foto, i video, i montaggi e le registrazioni della tua voce restano sul tuo telefono, dentro l'app, finché sei tu a decidere di consegnarli.</p>
   </div>
 
   <h2 id="quello-che-resta-sul-telefono">Quello che resta sul telefono</h2>
@@ -188,6 +188,7 @@ h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:
     <li><strong>Abbonamento e recensioni</strong> — acquisto, rinnovo e richiesta di recensione li gestisce il negozio da cui hai scaricato l'app, App Store o Google Play, secondo la sua informativa.</li>
     <li><strong>Lingue per sottotitoli e traduzioni</strong> — il riconoscimento delle voci e la traduzione dei sottotitoli di un vlog avvengono sul telefono. La prima volta può servire scaricare una lingua: su iPhone la scarica iOS da Apple, su Android il sistema o Google. Escono solo le richieste di scaricamento: non escono né l'audio né il testo.</li>
     <li><strong>Nomi dei luoghi</strong> — quando apri il selettore dell'importazione, per poter cercare «Lisbona» o «Sicilia» l'app trasforma in un nome di posto la posizione salvata nelle foto e nei video. Lo fa il servizio di geocodifica del sistema: su iPhone quello di Apple, su Android quello del telefono, che di solito è di Google. Gli arriva la posizione di una foto per ogni zona di circa 10 km, senza la foto, senza il suo nome e senza niente che dica di chi è; la risposta si tiene sul telefono, e la stessa zona non si chiede più. Vale l'informativa di Apple o di Google. Noi non riceviamo niente. Le foto senza posizione non vanno da nessuna parte.</li>
+    <li id="copione-da-un-link"><strong>Copione da un link</strong> — nel teleprompter puoi incollare il link di un video pubblico di TikTok, Instagram, Facebook o YouTube per ricavarne le parole. Solo quando lo chiedi tu, il link va a una funzione del server di AlvinSchool, lo stesso sviluppatore di EventCam, ospitata su Supabase. Insieme al link l'app non manda il tuo nome, un account, identificativi del telefono o altri tuoi dati; come in ogni collegamento a internet, il server riceve l'indirizzo IP da cui arriva la richiesta. Il server chiede il video al social, per TikTok attraverso un servizio esterno che scarica i video pubblici, e lo restituisce all'app; per YouTube restituisce i sottotitoli. Il social riceve la richiesta dal server, non dal tuo telefono. Sull'app il video si trascrive sul telefono e si cancella subito: non entra nell'evento, non si mostra e non si condivide; resta solo il testo, nei tuoi testi del teleprompter. Il link serve solo a rispondere alla tua richiesta e non è legato a te: il nostro server non tiene un registro dei link né degli indirizzi IP. Il fornitore che lo ospita può tenere per poco tempo registri tecnici automatici delle richieste, come ogni servizio online. Se non usi questa funzione, non parte niente. Scegli solo video che hai il diritto di usare.</li>
     <li><strong>Foto su iCloud</strong> — se una foto o un video che importi è solo su iCloud, lo scarica Foto, con il tuo account iCloud, come farebbe aprendolo.</li>
   </ul>
 
@@ -209,9 +210,9 @@ h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:
     <li>Nessun account e nessuna registrazione.</li>
     <li>Nessuna statistica d'uso raccolta da noi, nessun identificatore pubblicitario.</li>
     <li>Nessuna pubblicità e nessun tracciamento, né nostro né di terzi.</li>
-    <li>Nessun servizio di terze parti, oltre a quelli del negozio, alla geocodifica del sistema per i nomi dei luoghi e, su Android, a ML Kit, come scritto sopra.</li>
+    <li>Nessun servizio di terze parti, oltre a quelli del negozio, alla geocodifica del sistema per i nomi dei luoghi, a quelli di «Copione da un link» quando lo usi e, su Android, a ML Kit, come scritto sopra.</li>
     <li>Nessun caricamento su cloud da parte dell'app. Su iPhone e iPad i file dell'app possono far parte del backup del dispositivo — iCloud o computer — se lo hai attivato: lo fa il sistema, secondo le tue impostazioni.</li>
-    <li>Nessuna vendita di dati: noi non ne riceviamo nessuno.</li>
+    <li>Nessuna vendita di dati, a nessuno.</li>
   </ul>
 
   <h2 id="quando-i-contenuti-escono-dal-telefono">Quando i contenuti escono dal telefono</h2>
@@ -221,7 +222,7 @@ h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:
   <p>Le pagine di eventcam.media non usano cookie né statistiche, e caratteri e immagini arrivano dallo stesso sito. L'unica eccezione sono le video guide della pagina <a href="/guida/">/guida/</a>: quando premi play su un video, il lettore lo carica da Bunny Stream (BunnyWay d.o.o., Slovenia), che riceve il tuo indirizzo IP e dati tecnici del browser per trasmettere il video e misurarne la visione e la velocità. Finché non premi play non parte nessuna richiesta verso Bunny.</p>
 
   <h2 id="bambini">Bambini</h2>
-  <p>EventCam è classificata 4+ e non contiene contenuti inappropriati, pubblicità o funzioni sociali; l'unico acquisto è l'abbonamento. Noi non raccogliamo dati da nessuno, e quindi nemmeno dai minori.</p>
+  <p>EventCam è classificata 4+ e non contiene contenuti inappropriati, pubblicità o funzioni sociali; l'unico acquisto è l'abbonamento. Noi non raccogliamo dati personali da nessuno, e quindi nemmeno dai minori.</p>
 
   <h2 id="se-cambia-qualcosa">Se cambia qualcosa</h2>
   <p>Se un aggiornamento dovesse introdurre una funzione che tratta dati in modo diverso — per esempio una sincronizzazione nel cloud facoltativa — questa pagina verrà aggiornata prima che quella funzione arrivi sul tuo telefono, e la scheda dell'app sul negozio lo dirà.</p>
@@ -233,7 +234,7 @@ h2{font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:
   <p>Per domande sull'app o su questa informativa: <a href="mailto:86andro@gmail.com">86andro@gmail.com</a></p>
   <p>Titolare: Lascia il Tuo Segno LLC.</p>
 
-  <p class="aggiornata">Ultimo aggiornamento: 6 dicembre 2026</p>
+  <p class="aggiornata">Ultimo aggiornamento: 20 dicembre 2026</p>
  </main>
 </div>
 <footer class="deep piede">
