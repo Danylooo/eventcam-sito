@@ -40,7 +40,7 @@
 {"@type":"Question","name":"Il testo del teleprompter finisce nel video?","acceptedAnswer":{"@type":"Answer","text":"No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi."}},
 {"@type":"Question","name":"Dove finiscono foto e video?","acceptedAnswer":{"@type":"Answer","text":"Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi."}},
 {"@type":"Question","name":"Funziona senza internet?","acceptedAnswer":{"@type":"Answer","text":"Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca e per scaricare le foto che stanno solo su iCloud."}},
-{"@type":"Question","name":"iPhone e Android hanno le stesse funzioni?","acceptedAnswer":{"@type":"Answer","text":"Quasi tutte. Su Android per ora il reel arriva a 5 minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano e la scelta della risoluzione delle foto."}},
+{"@type":"Question","name":"iPhone e Android hanno le stesse funzioni?","acceptedAnswer":{"@type":"Answer","text":"Quasi tutte. Su Android per ora il reel arriva a 5 minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano, la scelta della risoluzione delle foto, il Parlato in 16:9, l'importazione dall'app File e la velocità regolabile su tutto il video."}},
 {"@type":"Question","name":"Posso usarla anche sull'iPad?","acceptedAnswer":{"@type":"Answer","text":"Sì, si scarica dall'App Store con lo stesso Apple ID: l'abbonamento vale anche lì. Ogni dispositivo ha il suo archivio: le riprese si passano con AirDrop e si importano."}},
 {"@type":"Question","name":"E se disinstallo l'app?","acceptedAnswer":{"@type":"Answer","text":"Sparisce anche l'archivio, come per ogni app. Per gli eventi importanti esporta lo ZIP e tienine una copia su computer, disco esterno o iCloud Drive. L'app ti avvisa quando un evento non è ancora al sicuro."}}]}
 </script>
@@ -615,7 +615,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
   <div class="head c">
    <p class="eyebrow">Monta</p>
    <h2>Tre video che si montano da soli.</h2>
-   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto. Poi, se vuoi, ritocchi. Dalla 1.10, anche il&nbsp;parlato.</p>
+   <p class="lead">Non devi scegliere le clip né saper montare. Scegli cosa vuoi, l'app fa il resto, anche mentre fai&nbsp;altro. Poi, se vuoi, ritocchi. Dalla 1.10, anche il&nbsp;parlato.</p>
   </div>
   <div class="blocchi">
    <article class="split" id="reel">
@@ -674,11 +674,11 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     <div class="txt">
      <p class="eyebrow">Parlato <span class="new">Novità</span></p>
      <h3 class="h3">Sbagli, ripeti, riparti. Nel&nbsp;video resta la presa&nbsp;buona.</h3>
-     <p class="lead">Giri parlando, anche in più riprese. L'app&nbsp;toglie le&nbsp;pause e le partenze false e, quando ripeti una frase, tiene la presa migliore. Esce un video verticale 9:16, con&nbsp;tagli netti e i&nbsp;sottotitoli.</p>
+     <p class="lead">Giri parlando, anche in più riprese. L'app&nbsp;toglie le&nbsp;pause e le partenze false e, quando ripeti una frase, tiene la presa migliore. Esce in verticale 9:16 o, su&nbsp;iPhone, anche in&nbsp;16:9 per YouTube, con&nbsp;tagli netti e i&nbsp;sottotitoli.</p>
      <div class="duo">
       <div class="card"><h4 class="h4">Solo io che&nbsp;parlo</h4><p class="small">Titolo fisso in alto e sottotitoli. Il&nbsp;titolo lo propone l'app: lo cambi nella sala, prima di&nbsp;esportare.</p></div>
       <div class="card"><h4 class="h4">Io sopra le&nbsp;immagini</h4><p class="small">Tu scontornato in&nbsp;basso. Dietro passano le&nbsp;foto e i video dell'evento, mentre&nbsp;parli.</p></div>
-      <div class="card"><h4 class="h4">Reaction</h4><p class="small">Il video di un altro sopra e tu sotto che&nbsp;commenti, oppure tu&nbsp;nell'angolo. Il&nbsp;suo&nbsp;video lo&nbsp;velocizzi o lo&nbsp;rallenti, da&nbsp;0,5×&nbsp;a&nbsp;2×.</p></div>
+      <div class="card"><h4 class="h4">Reaction</h4><p class="small">Il tuo gancio, poi il video da&nbsp;commentare, poi le&nbsp;tue risposte già ripulite. L'app ti&nbsp;consiglia la&nbsp;durata; tu&nbsp;tieni solo le&nbsp;frasi che&nbsp;servono.</p></div>
      </div>
      <p class="small foot">Arriva con l'aggiornamento 1.10 dell'app. Prima di&nbsp;esportare, nella sala riaccendi una frase tolta, cambi titolo e immagini, aggiungi la&nbsp;musica. Dalla&nbsp;galleria, con&nbsp;Condividi&nbsp;→&nbsp;EventCam, il video arriva già nel Parlato; se il video arriva da un link, l'app scrive sul video la&nbsp;fonte, per esempio «Video&nbsp;di&nbsp;@nome».</p>
     </div>
@@ -830,6 +830,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
     <li><svg class="ico"><use href="#i-ok"/></svg>Se l'app si chiude, l'importazione riprende da sola da dove era rimasta</li>
     <li><svg class="ico"><use href="#i-ok"/></svg>Interrompi quando vuoi: quello che è già entrato resta</li>
     <li><svg class="ico"><use href="#i-ok"/></svg>Alla fine, se vuoi, togli dal rullino o dalla galleria i già importati e liberi spazio</li>
+    <li><svg class="ico"><use href="#i-ok"/></svg>Su iPhone anche dall'app File: iCloud&nbsp;Drive, dischi e&nbsp;schede di&nbsp;memoria</li>
     <li><svg class="ico"><use href="#i-ok"/></svg>Tre file alla volta, e continua anche a telefono bloccato (iOS 26) o con la notifica su Android</li>
    </ul>
   </div>
@@ -909,7 +910,7 @@ html:not(.mo) .th,.lz.on .th{background-image:var(--m)}
    <details class="faq"><summary>Il testo del teleprompter finisce nel video?<svg class="ico"><use href="#i-down"/></svg></summary><p>No. Scorre solo sullo schermo, subito sotto l'obiettivo: il video registra quello che vede l'obiettivo, senza scritte. I testi restano nell'app, in «I tuoi testi», e li ritrovi in tutti gli eventi.</p></details>
    <details class="faq"><summary>Dove finiscono foto e video?<svg class="ico"><use href="#i-down"/></svg></summary><p>Nell'app, sul tuo telefono, divisi per evento. Non entrano nel rullino o nella galleria e non vanno su nessun server. Quando vuoi li consegni con lo ZIP o li condividi.</p></details>
    <details class="faq"><summary>Funziona senza internet?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sì, per riprendere e montare. La rete serve per l'abbonamento, la prima volta per la lingua dei sottotitoli, per i nomi dei luoghi nella ricerca e per scaricare le foto che stanno solo su iCloud.</p></details>
-   <details class="faq"><summary>iPhone e Android hanno le stesse funzioni?<svg class="ico"><use href="#i-down"/></svg></summary><p>Quasi tutte. Su Android per ora il reel arriva a 5&nbsp;minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano e la scelta della risoluzione delle&nbsp;foto.</p></details>
+   <details class="faq"><summary>iPhone e Android hanno le stesse funzioni?<svg class="ico"><use href="#i-down"/></svg></summary><p>Quasi tutte. Su Android per ora il reel arriva a 5&nbsp;minuti e fra i momenti forti le risate le riconosce meno bene, e mancano la voce fuori campo sul montaggio con i suoi sottotitoli, la riduzione del rumore, il mixer a mano, la scelta della risoluzione delle foto, il Parlato in&nbsp;16:9, l'importazione dall'app File e la velocità regolabile su tutto il&nbsp;video.</p></details>
    <details class="faq"><summary>Posso usarla anche sull'iPad?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sì, si scarica dall'App Store con lo stesso Apple ID: l'abbonamento vale anche lì. Ogni dispositivo ha il suo archivio: le riprese si passano con AirDrop e si importano.</p></details>
    <details class="faq"><summary>E se disinstallo l'app?<svg class="ico"><use href="#i-down"/></svg></summary><p>Sparisce anche l'archivio, come per ogni app. Per gli eventi importanti esporta lo ZIP e tienine una copia su computer, disco esterno o iCloud Drive. L'app ti avvisa quando un evento non è ancora al sicuro.</p></details>
   </div>
