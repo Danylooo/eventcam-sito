@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://iframe.mediadelivery.net; img-src 'self' data:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Video guide di EventCam: come si usa, passo per passo</title>
-<meta name="description" content="Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici, sottotitoli e marchio. Si guardano senza l'app.">
+<meta name="description" content="Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici e sottotitoli. Si guardano senza l'app.">
 <link rel="canonical" href="https://eventcam.media/guida/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eventcam.media/guida/">
@@ -29,7 +29,7 @@
 <script>window._vj=fetch('/guida/video.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)</script>
 <script type="application/ld+json">
 [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"EventCam","item":"https://eventcam.media/"},{"@type":"ListItem","position":2,"name":"Video guide","item":"https://eventcam.media/guida/"}]},
-{"@context":"https://schema.org","@type":"CollectionPage","name":"Video guide di EventCam","description":"Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici, sottotitoli e marchio.","url":"https://eventcam.media/guida/","inLanguage":"it","isPartOf":{"@type":"WebSite","name":"EventCam","url":"https://eventcam.media/"}}]
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Video guide di EventCam","description":"Video brevi per usare EventCam su iPhone e Android: fotocamera, teleprompter, montaggi automatici e sottotitoli.","url":"https://eventcam.media/guida/","inLanguage":"it","isPartOf":{"@type":"WebSite","name":"EventCam","url":"https://eventcam.media/"}}]
 </script>
 <style>
 @font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(/font/bricolage-grotesque.woff2) format("woff2")}
@@ -289,7 +289,7 @@ body:has(#vuoto:not([hidden])) .pagina{padding-bottom:24px}
   <div class="cerca" id="cerca">
    <label for="q">Cerca una guida</label>
    <div class="campo">
-    <input id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Es. sottotitoli, musica, logo">
+    <input id="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="Es. sottotitoli, musica, copertina">
     <button class="cancella" id="cancella" type="button" hidden><span class="sr-only">Cancella</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button>
    </div>
    <p class="conta" id="conta" aria-live="polite"></p>
@@ -502,7 +502,7 @@ function filtra(){
  for(const id of ['novita','capitoli']){const e=$(id);if(e)e.hidden=attiva}
  if(attiva&&$('avviso'))$('avviso').innerHTML='';
  $('vuoto').hidden=!(attiva&&!n);
- if(attiva&&!n)$('vuoto-t').textContent='Nessun video per «'+q.trim()+'». Prova con una parola più semplice, per esempio «musica» o «logo».';
+ if(attiva&&!n)$('vuoto-t').textContent='Nessun video per «'+q.trim()+'». Prova con una parola più semplice, per esempio «musica» o «copertina».';
  $('conta').textContent=attiva?(n==1?'1 video trovato':n+' video trovati'):'';
  soli();
 }

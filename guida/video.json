@@ -912,25 +912,8 @@
   },
   {
    "codice": "G",
-   "titolo": "Il tuo marchio e la consegna",
+   "titolo": "La consegna",
    "video": [
-    {
-     "codice": "G1",
-     "titolo": "Il mio marchio",
-     "durata": 58,
-     "parole": [
-      "marchio",
-      "logo",
-      "firma",
-      "watermark",
-      "brand",
-      "studio",
-      "nome dello studio"
-     ],
-     "ios": "123f7c02-b93d-4c64-9cbb-eabd005c354b",
-     "android": "123f7c02-b93d-4c64-9cbb-eabd005c354b",
-     "novita": "1.10.0"
-    },
     {
      "codice": "G2",
      "titolo": "Esporta un evento",
